@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "error_type": "OpenAIRateLimitError",
+  "status_code": 429,
+  "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9j9v917e4k9cddbvgsrtn8d` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7164, Requested 2157. Please try again in 9.907499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+}

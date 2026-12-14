@@ -1,0 +1,730 @@
+{
+  "selected": {
+    "research": 1,
+    "analysis": 1,
+    "writing": 1
+  },
+  "selected_outputs": {
+    "research": {
+      "notes": {
+        "key_facts": [
+          {
+            "claim": "LangGraph is described as a low-level orchestration framework and runtime for long-running, stateful agents, where workflows are defined as graphs of shared state, nodes, and edges.",
+            "source_url": "https://langchain-ai.github.io/langgraph/docs"
+          },
+          {
+            "claim": "LangGraph can mix deterministic steps with LLM-driven steps in the same graph.",
+            "source_url": "https://langchain-ai.github.io/langgraph/docs"
+          },
+          {
+            "claim": "LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop.",
+            "source_url": "https://langchain-ai.github.io/langgraph/docs"
+          },
+          {
+            "claim": "Deep Agents is described as an agent harness with planning, subagents, filesystem tools, and context management on top of LangGraph; LangChain as the agent framework for models, tools, and agent loops; and LangGraph as the orchestration runtime for durable execution, streaming, human-in-the-loop, and persistence.",
+            "source_url": "https://langchain-ai.github.io/langgraph/docs"
+          },
+          {
+            "claim": "LangGraph does not prescribe prompts or agent architecture and does not require LangChain.",
+            "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+          },
+          {
+            "claim": "The high-level concepts snippet advises using LangGraph when explicit control over state and control flow is needed, and using Deep Agents or LangChain agents for a higher-level agent loop first.",
+            "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+          },
+          {
+            "claim": "LangGraph capabilities listed include persistence by checkpointing state and resuming after failures or pauses.",
+            "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+          },
+          {
+            "claim": "LangGraph capabilities listed include human-in-the-loop by pausing execution, inspecting or editing state, then continuing.",
+            "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+          },
+          {
+            "claim": "LangGraph capabilities listed include memory as short-term thread state and longer-term memory across sessions, and streaming of tokens, state updates, and other events as the graph runs.",
+            "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+          },
+          {
+            "claim": "StateGraph is described as the primary interface for building stateful, multi-actor applications with LangGraph, providing a declarative API for defining nodes, edges, and state schemas.",
+            "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+          },
+          {
+            "claim": "In StateGraph, nodes communicate by reading and writing to a shared state, and each node signature is State -> Partial.",
+            "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+          },
+          {
+            "claim": "StateGraph is a builder class and cannot be used directly for execution; .compile() must be called first to create a CompiledStateGraph supporting invoke(), stream(), astream(), and ainvoke().",
+            "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+          },
+          {
+            "claim": "For add_node destinations, the Mintlify snippet says the parameter is only used for graph rendering and does not affect graph execution, and is useful for edgeless graphs with nodes that return Command objects.",
+            "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+          },
+          {
+            "claim": "Each state key can optionally be annotated with a reducer function to aggregate values received from multiple nodes, with reducer signature (Value, Value) -> Value.",
+            "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+          },
+          {
+            "claim": "The compiled graph implements the Runnable interface and can be invoked, streamed, batched, and run asynchronously.",
+            "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+          },
+          {
+            "claim": "The config_schema parameter is deprecated in v0.6.0, support will be removed in v2.0.0, and context_schema should be used instead to specify the schema for run-scoped context.",
+            "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+          },
+          {
+            "claim": "A secondary Medium article describes StateGraph as representing an application as a state machine with nodes as tasks/functions and edges as transitions that operate on and modify shared state.",
+            "source_url": "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894"
+          },
+          {
+            "claim": "A secondary source describes LangGraph's primary purpose as adding cyclical processing and persistence to LLM applications requiring more than simple DAGs, which it says can already be achieved with LangChain Expression Language.",
+            "source_url": "https://flatteredwithflutter.com/what-is-langgraph"
+          },
+          {
+            "claim": "State updates can override an attribute by returning a new value replacing the current value, or add to an existing value, with the choice specified when creating the initial state definition.",
+            "source_url": "https://flatteredwithflutter.com/what-is-langgraph"
+          },
+          {
+            "claim": "StateGraph is LangGraph's builder: nodes and edges are added to it, then it is compiled into a runnable app.",
+            "source_url": "https://www.krishnaik.in/tutorials/langgraph/stategraph"
+          },
+          {
+            "claim": "The LangGraph JS reference states LangGraph is used by Replit, Uber, LinkedIn, GitLab and more, and describes it as a low-level orchestration framework for building controllable agents offering customizable architectures, long-term memory, and human-in-the-loop.",
+            "source_url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+          },
+          {
+            "claim": "The LangGraph JS reference says LangGraph is inspired by Pregel and Apache Beam, its public interface draws inspiration from NetworkX, and it is built by LangChain Inc but can be used without LangChain.",
+            "source_url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+          },
+          {
+            "claim": "Checkpointers persist a thread's graph state as checkpoints for short-term, thread-scoped memory, including conversation continuity, human-in-the-loop workflows, time travel, and fault tolerance.",
+            "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+          },
+          {
+            "claim": "Stores persist application-defined data outside the graph state for long-term, cross-thread memory, including user preferences, facts, and shared knowledge.",
+            "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+          },
+          {
+            "claim": "Most applications can use both a checkpointer to track the current thread and a store to track durable information across threads.",
+            "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+          },
+          {
+            "claim": "For production, the durable-execution docs snippet recommends a persistent checkpointer, naming PostgresSaver for PostgreSQL with async support and SqliteSaver for local file-based storage for development.",
+            "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+          },
+          {
+            "claim": "Checkpoints can grow unboundedly over long conversations, increasing latency and storage costs, and the docs snippet suggests pruning old checkpoints periodically or setting a retention policy.",
+            "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+          },
+          {
+            "claim": "Durable execution is described as keeping a run alive through failure, with the checkpointer letting a run resume from its last completed super-step after a crash, process restart, or deployment roll instead of starting over.",
+            "source_url": "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+          },
+          {
+            "claim": "When a graph is served by the LangGraph API server, langgraph dev, or LangGraph Platform, that server provides persistence and a graph must not compile a checkpointer of its own, according to the Threadplane guide.",
+            "source_url": "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+          },
+          {
+            "claim": "Durable execution is described in a blog as preserving workflow state so execution can recover and continue after interruptions or failures, with checkpoints organized by threads.",
+            "source_url": "https://www.skakarh.com/blog/langgraph-durable-execution"
+          },
+          {
+            "claim": "A CSDN demo article lists prerequisites for durable execution as enabling a checkpointer at compile time, specifying a thread_id for each invoke/stream/resume, and encapsulating non-deterministic or side-effect operations as tasks or nodes.",
+            "source_url": "https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+          }
+        ],
+        "examples": [
+          "Illustrative example (Medium snippet, not verified beyond snippet): class State(TypedDict): messages: Annotated[list, add_messages]; graph = StateGraph(State) — https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+          "Illustrative example (Flattered with Flutter snippet): class State(TypedDict): input: str; all_actions: Annotated[List[str], operator.add]; graph = StateGraph(State) — https://flatteredwithflutter.com/what-is-langgraph",
+          "Illustrative example (LangChain Reference snippet): custom reducer function, State with x: Annotated[list, reducer], Context TypedDict with r: float, graph = StateGraph(state_schema=State, context_schema=Context) — https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+          "Illustrative example (Krishnaik tutorial table): StateGraph(State); add_node greet; add_edge(START, greet); compile(); invoke({...}) — https://www.krishnaik.in/tutorials/langgraph/stategraph",
+          "Illustrative example (durable-execution docs snippet): InMemorySaver() and InMemoryStore() passed to builder.compile(checkpointer=..., store=...) — https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+          "Illustrative example (CSDN demo snippet, demo-specific flags): python durable_demo.py --thread t-42 --crash none --durability sync resuming and skipping plan+api to persist -> finalize, with an idempotent persist node — https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+        ],
+        "tradeoffs": [
+          "Tradeoff (inference from high_level snippet): LangGraph offers explicit state/control-flow control without prescribing prompts or architecture, versus Deep Agents/LangChain agents suggested first for a higher-level agent loop; greater explicit control may imply more design responsibility, which is inference not stated verbatim.",
+          "Tradeoff: Checkpointer = short-term thread-scoped graph state (continuity, human-in-the-loop, time travel, fault tolerance) vs Store = long-term cross-thread application data outside graph state (preferences, facts, shared knowledge); docs say most applications can use both.",
+          "Tradeoff: In-memory saver described for tests/development vs Postgres described for surviving restart/production and SqliteSaver for local file-based development; persistent options address restart survival, while external storage setup cost is inference.",
+          "Tradeoff: Retaining unbounded checkpoints can increase latency and storage over long conversations; pruning periodically or setting a retention policy is the suggested fix in the docs snippet.",
+          "Tradeoff: Self-hosted process requires choosing and compiling its own checkpointer, whereas LangGraph API server / langgraph dev / Platform provides persistence and, per Threadplane guide, rejects or ignores a graph-supplied checkpointer.",
+          "Tradeoff (demo-specific, CSDN snippet): durability sync described as highest reliability, async as compromise with very small window risk, exit as best performance but no mid-run resume after crash; do not generalize these demo flags to the official API without further evidence.",
+          "Tradeoff: Reducer choice determines override vs add/aggregate behavior for a state key when multiple nodes update it; specifying an Annotated reducer in the state definition controls aggregation vs replacement."
+        ],
+        "open_questions": [
+          "What is the current recommended LangGraph version and complete migration path from config_schema to context_schema beyond the v0.6.0 deprecation / v2.0.0 removal note in the reference snippet?",
+          "How does runtime routing work for edgeless graphs whose nodes return Command objects, given the snippet says add_node destinations are only for rendering and do not affect execution?",
+          "What are the exact APIs, defaults, and retention/pruning mechanisms for PostgresSaver, SqliteSaver, and other checkpointers, beyond the truncated import snippet?",
+          "Are the CSDN demo durability levels sync/async/exit part of the official LangGraph API, or only that demo's CLI flags, and what are their official semantics?",
+          "What benchmarks, cost, latency, and scaling limits apply to checkpointers and stores in production? No evidence provided.",
+          "How do LangGraph Platform / LangGraph API server persistence, pricing, and deployment differ from self-hosted checkpointer setups? Evidence mentions Platform benefits but gives no details.",
+          "What official patterns are recommended for making side-effecting nodes idempotent and encapsulating non-deterministic operations as tasks, beyond the CSDN prerequisite list and the blog's resume-vs-rerun discussion?",
+          "How are thread isolation, security, and multi-tenancy handled for checkpointers/stores? Not addressed in supplied snippets.",
+          "What is Python vs JavaScript feature parity? The JS reference snippet notes Python docs separately but provides no parity table in evidence."
+        ]
+      },
+      "sources": [
+        {
+          "title": "StateGraph - LangGraph",
+          "url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+          "content": "# StateGraph\nThe `StateGraph` class is the primary interface for building stateful, multi-actor applications with LangGraph. It provides a declarative API for defining nodes, edges, and state schemas. Defined in: `langgraph/graph/state.py:113`\n\n## ​ Overview\n\n`StateGraph` is a graph whose nodes communicate by reading and writing to a shared state. The signature of each node is `State -> Partial`. [...] Each state key can optionally be annotated with a reducer function that will be used to aggregate the values of that key received from multiple nodes. Warning: `StateGraph` is a builder class and cannot be used directly for execution. You must first call `.compile()` to create a `CompiledStateGraph` object that supports methods like `invoke()`, `stream()`, `astream()`, and `ainvoke()`. [...] \n## ​ Methods\n### ​ add\\_node\ndefault:\"None\"\n\nDestinations that indicate where a node can route to. Useful for edgeless graphs with nodes that return `Command` objects.If a `dict` is provided, the keys are target node names and values are edge labels. If a `tuple` is provided, the values are target node names.Note: This is only used for graph rendering and doesn’t affect graph execution.\n\n#### ​ Returns\n\n​\n\nSelf\n\nThe instance of the StateGraph, allowing for method chaining."
+        },
+        {
+          "title": "StateGraph | langgraph | LangChain Reference",
+          "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+          "content": "# StateGraph\n## Parameters\nThe compiled graph implements the `Runnable` interface and can be invoked, streamed, batched, and run asynchronously.\n\nA graph whose nodes communicate by reading and writing to a shared state.\n\nThe signature of each node is `State -> Partial`.\n\nEach state key can optionally be annotated with a reducer function that will be used to aggregate the values of that key received from multiple nodes. The signature of a reducer function is `(Value, Value) -> Value`. [...] `StateGraph` is a builder class and cannot be used directly for execution. You must first call `.compile()` to create an executable graph that supports methods like `invoke()`, `stream()`, `astream()`, and `ainvoke()`. See the `CompiledStateGraph` documentation for more details.\n\nThe `config_schema` parameter is deprecated in v0.6.0 and support will be removed in v2.0.0. Please use `context_schema` instead to specify the schema for run-scoped context. [...] \n```\n| None) -> list: def  reducer(a: list, b: int  |  None) -> list: if b is not None:  if  b is  not  None: return a + [b]  return  a + [b]  return a  return  a class State(TypedDict): class  State(TypedDict): x: Annotated[list, reducer] x: Annotated[list, reducer] class Context(TypedDict): class  Context(TypedDict): r: float r: float graph = StateGraph(state_schema=State, context_schema=Context) graph = StateGraph(state_schema =State, context_schema =Context) def node(state: State, runtime: "
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+          "content": "# Understanding LangGraph: Building Stateful Multi-Agent Applications\n## What is a StateGraph in LangGraph?\n## State Graph: The Core of LangGraph\n\nAt the heart of LangGraph lies the StateGraph — a class designed to build stateful, multi-actor applications using large language models (LLMs). A StateGraph represents your application as a state machine, allowing you to define nodes (representing tasks or functions) and edges (defining transitions between tasks) that collectively operate on and modify a shared state. [...] \n\n## Creating a StateGraph\nTo create a StateGraph, start by defining a `State` class that represents the structure of your application's state. Then, initialize the StateGraph with this state class. Here's a simple example:\n\n`from typing import Annotated, TypedDict from langgraph.graph import StateGraph from langgraph.graph.message import add_messages class State(TypedDict): messages: Annotated[list, add_messages] graph = StateGraph(State)`"
+        },
+        {
+          "title": "What is LangGraph? - Flattered with Flutter - LangGraph",
+          "url": "https://flatteredwithflutter.com/what-is-langgraph",
+          "content": "# LangGraph\n> Its primary purpose is to add cyclical processing and persistence capabilities to LLM applications, making it an ideal choice for applications that require more than simple Directed Acyclic Graphs (DAGs), which can already be achieved with LangChain Expression Language.\n\nLangGraph\n\n> LangGraph is a way to create these state machines by specifying them as graphs.\n\n### LangGraph – StateGraph\n\nThe `StateGraph` class represents a graph that manages a central state object, which evolves over time. [...] \n- Override: Nodes can return a new value for an attribute, replacing its current value. This is useful when nodes need to provide a new value for an attribute.\n- Add: Nodes can return a value that is added to the existing value of an attribute. This is useful when an attribute represents a collection, such as a list of actions, and nodes need to add new elements to it. [...] \nYou specify whether an attribute should be overridden or added to when creating the initial state definition.\n\n`from langgraph.graph import StateGraph from typing import TypedDict, List, Annotated import Operator class State(TypedDict): input: str all_actions: Annotated[List[str], operator.add] graph = StateGraph(State)`\n\n### Nodes\n\nOnce you’ve created a StateGraph, you can add nodes to it using the `graph.add_node()` method."
+        },
+        {
+          "title": "StateGraph · LangGraph tutorial",
+          "url": "https://www.krishnaik.in/tutorials/langgraph/stategraph",
+          "content": "# StateGraph\nA StateGraph is LangGraph's builder: you add nodes and edges to it, then compile it into a runnable app.\n\nLast updated: 29 Sep, 2026 · LangGraph 1.2\n\nIn the last lesson you called a function yourself. With a StateGraph you hand the function to LangGraph and let it run it. To do that you first describe the program, then run the description. [...] \n## The five lines, one at a time\n| Line | What it does |\n|---|---|\n| `StateGraph(State)` | Start describing a program whose dictionary has the shape `State`. |\n| `add_node(\"greet\", greet)` | Register the function `greet` under the name `greet`. |\n| `add_edge(START, \"greet\")` | Say the run begins at `greet`. |\n| `compile()` | Turn the description into a runnable graph. |\n| `invoke({...})` | Run it with a starting state and get the final state back. | [...] \n## StateGraph vs calling functions yourself\n| Plain Python | StateGraph |  |\n|---|---|---|\n| Who runs the function | You call it | LangGraph runs it |\n| Order of steps | The order you write the calls | The edges you add |\n| Loops and branches | You write loops and if-statements | Edges can branch and point backwards |\n| State between steps | You pass variables around | One state dictionary is carried for you |"
+        },
+        {
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://langchain-ai.github.io/langgraph/docs",
+          "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+        },
+        {
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://langchain-ai.github.io/langgraph/quickstart",
+          "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+        },
+        {
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://langchain-ai.github.io/langgraph/concepts/studio",
+          "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+        },
+        {
+          "title": "langgraph | LangGraph.js API Reference",
+          "url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html",
+          "content": "Looking for the Python version? See the Python repo and the Python docs.\n\nLangGraph — used by Replit, Uber, LinkedIn, GitLab and more — is a low-level orchestration framework for building controllable agents. While langchain provides integrations and composable components to streamline LLM application development, the LangGraph library enables agent orchestration — offering customizable architectures, long-term memory, and human-in-the-loop to reliably handle complex tasks. [...] While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents. To improve your LLM application development, pair LangGraph with:\n\nWhile LangGraph is our open-source agent orchestration framework, enterprises that need scalable agent deployment can benefit from LangGraph Platform.\n\nLangGraph Platform can help engineering teams: [...] LangGraph is inspired by Pregel and Apache Beam. The public interface draws inspiration from NetworkX. LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain."
+        },
+        {
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://langchain-ai.github.io/langgraph/concepts/high_level",
+          "content": "durable execution,\n\nstreaming, and\n\nhuman-in-the-loop. It does not prescribe prompts or agent architecture. Before you start, learn the building blocks agents use, especially\n\nmodelsand\n\ntools. Docs examples often use\n\nLangChainfor those integrations, but LangGraph does not require LangChain. If you want a higher-level agent loop first, use\n\nDeep Agentsor LangChain\n\nagents. Use LangGraph when you need explicit control over state and control flow.\n\n## Install\n\nLangGraph quickstart. [...] \n\n# Capabilities\nLangGraph provides the runtime primitives for stateful, long-running workflows. It does not abstract prompts or force a fixed agent architecture. [...] \n- Deterministic and agentic steps: Combine hand-coded nodes with model-driven nodes in one graph.\n- Persistence: Checkpoint state and resume after failures or pauses.\n- Human-in-the-loop: Pause execution, inspect or edit state, then continue.\n- Memory: Short-term thread state and longer-term memory across sessions.\n- Streaming: Stream tokens, state updates, and other events as the graph runs."
+        },
+        {
+          "title": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+          "url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+          "content": "LangGraph provides two complementary persistence systems:  \\\\\\Checkpointers\\ persist a thread's graph state as checkpoints. Use them for short-term, thread-scoped memory, including conversation continuity, human-in-the-loop workflows, time travel, and fault tolerance.  \\\\\\Stores\\ persist application-defined data outside the graph state. Use them for long-term, cross-thread memory, including user preferences, facts, and shared knowledge. [...] Most applications can use both: a \\checkpointer tracks the current thread, and a \\store tracks durable information across threads. ## Quickstart Compile your graph with a checkpointer, a store, or both: \\`\\`\\`python theme={\"theme\":{\"light\":\"catppuccin-latte\",\"dark\":\"catppuccin-mocha\"}} from langgraph.checkpoint.memory import InMemorySaver from langgraph.store.memory import InMemoryStore checkpointer = InMemorySaver() store = InMemoryStore() graph = builder.compile(checkpointer=checkpointer, [...] \\\\Fix:\\ Use a persistent checkpointer for production:  \\`PostgresSaver\\`: PostgreSQL with async support  \\`SqliteSaver\\`: Local file-based storage for development ### Checkpoints growing unboundedly Over long conversations, checkpoints accumulate. This can increase latency and storage costs. \\\\Fix:\\ Prune old checkpoints periodically or set a retention policy: \\`\\`\\`python theme={\"theme\":{\"light\":\"catppuccin-latte\",\"dark\":\"catppuccin-mocha\"}} from langgraph.checkpoint.postgres import"
+        },
+        {
+          "title": "Durable Execution — LangGraph Docs — Threadplane",
+          "url": "https://threadplane.ai/docs/langgraph/guides/durable-execution",
+          "content": "Page actions\n\n# Durable Execution\n\nPersistence keeps a thread's history; durable execution keeps a run alive through failure. When a step crashes, the process restarts, or a deployment rolls, the checkpointer lets the run resume from its last completed super-step instead of starting over, and the UI can offer a retry rather than a blank transcript. [...] \n## How it is built\n### Wiring the three nodes\n`compile()` is called with no checkpointer. That is not a gap: the LangGraph API server provides persistence for every thread it serves and either rejects or ignores a graph that brings its own, depending on whether it is `langgraph dev` or a deployment. The Persistence guide covers the checkpointer choices for a graph you run inside your own process. [...] \n## What durability covers\n### Where checkpointing comes from\nMove the same graph into a process you host and the checkpointer becomes yours to choose — an in-memory saver for tests, Postgres for anything that has to survive a restart. The Persistence guide covers the choice and the warning that comes with it: a graph served by `langgraph dev` or LangGraph Platform must not compile a checkpointer of its own.\n\n## What's Next\n\nPersistence\n\n→\n\nChoose a checkpointer and resume conversations across page reloads using thread IDs.Time Travel\n\n→"
+        },
+        {
+          "title": "Durable Execution — LangGraph Docs — Threadplane",
+          "url": "https://threadplane.ai/docs/angular/langgraph/guides/durable-execution",
+          "content": "# Durable Execution\nPersistence keeps a thread's history; durable execution keeps a run alive through failure. When a step crashes, the process restarts, or a deployment rolls, the checkpointer lets the run resume from its last completed super-step instead of starting over, and the UI can offer a status check, a retry, or a reconnect rather than a blank transcript. [...] \n## What durability covers\n### Where checkpointing comes from\nThe graph compiles without a checkpointer and the component asks for no recovery options, because the LangGraph API server checkpoints every thread it runs. Move the same graph into a process you host and the checkpointer becomes yours to choose — an in-memory saver for tests, Postgres for anything that has to survive a restart. [...] The Persistence guide covers the choice and the warning that comes with it: a graph served by `langgraph dev` or LangGraph Platform must not compile a checkpointer of its own.\n\n## What's Next\n\nPersistence→\n\nChoose a checkpointer and resume conversations across page reloads using thread IDs.\n\nTime Travel→\n\nBrowse the checkpoints a run leaves behind and fork the thread from any of them.\n\nInterrupts→\n\nPause a run for human input and answer it with `resume()`."
+        },
+        {
+          "title": "LangGraph Durable Execution: Resume Agents After Failures",
+          "url": "https://www.skakarh.com/blog/langgraph-durable-execution",
+          "content": "# What Is LangGraph Durable Execution?\nAt a high level, durable execution means that a workflow can preserve its state so that execution can recover and continue after interruptions or failures.\n\nLangGraph’s persistence layer saves graph state as checkpoints. These checkpoints are organized by threads and support capabilities such as human-in-the-loop workflows, memory, time-travel debugging, and fault-tolerant execution. (Docs by LangChain) [...] \n# Your First Durable Workflow\nYou are defining:\n\n`State + Nodes + Edges + Execution`\n\nThat gives you an explicit representation of the workflow.\n\n## Adding Persistence\n\nDurability requires persistence.\n\nLangGraph’s documentation explains that compiling a graph with a checkpointer causes state snapshots to be saved at execution steps. Those checkpoints support capabilities including fault tolerance and human-in-the-loop workflows. (Docs by LangChain)\n\nFor development, an in-memory checkpointer can be useful: [...] \n# The Difference Between “Resume” and “Run Again”\n`create_plan()` may produce a different answer because model output is variable.\n\nAnd `execute_plan()` might be a production side effect.\n\nA checkpoint-based architecture gives the workflow a persistent representation of where it was and what state had already been written.\n\nThat is one of the core ideas behind LangGraph’s persistence model. The official documentation explains that checkpoints capture graph state at execution steps and can be used for fault tolerance and recovery."
+        },
+        {
+          "title": "LangGraph-持久执行（Durable Execution）_czhcc-智能体开发者社区",
+          "url": "https://adg.csdn.net/696f41cd437a6b403369c6ae.html",
+          "content": "# LangGraph-持久执行（Durable Execution）\n## 一、要求 / 前置条件\n要在 LangGraph 中正确使用 durable execution，你需要满足以下几个条件：\n1. 启用 persistence（checkpointer）  \n   在编译图/工作流时指定一个 checkpointer，使得每一步或关键步骤的状态能够落盘保存。\n2. 指定 thread identifier  \n   每次执行（invoke、stream、resume 等）都要绑定一个 thread\\_id，用来标识这一次运行的历史轨迹。持久化系统据此跟踪这条执行线的 checkpoint 历史。\n3. 将所有非确定性 / 有副作用的操作封装为 tasks（或节点） [...] \n## 七、演示代码\n你会看到 plan 正常完成，api 节点执行到末尾后模拟崩溃。 由于 durability=sync，api 节点完成后的 checkpoint 已经写入（下一步还未开始）。 2）第二次运行（不崩溃，继续执行） python durable_demo.py --thread t-42 --crash none --durability sync 这次会从上次的 checkpoint 恢复，跳过 plan+api，直接继续到 persist → finalize。 persist 节点里我们做了幂等写（文件存在则不重复写），确保恢复后不会重复副作用。 你也可以把崩溃点改为 --crash persist 体验另一种恢复路径。 可选：更换持久化等级 - 最高可靠：--durability sync（默认） - 折中：--durability async（节点间异步写，有极小窗口风险） - 仅在结束时写：--durability exit（性能最好，但中途崩溃无法从中间恢复） 设计要点回顾 - 启用 checkpointer + 指定 thread_id → 自动具备“可恢复”基础。"
+        }
+      ],
+      "tool_calls": 3,
+      "search_errors": []
+    },
+    "analysis": {
+      "thesis": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents, defined as graphs of shared state, nodes, and edges that can mix deterministic and LLM-driven steps. It is the right choice when explicit control over state and control flow, durable execution, streaming, and human-in-the-loop are needed — not when a higher-level agent loop from Deep Agents or LangChain already suffices — because it does not prescribe prompts or agent architecture and does not require LangChain.",
+      "key_insights": [
+        "Positioning: Deep Agents is the agent harness (planning, subagents, filesystem tools, context management on top of LangGraph), LangChain is the agent framework (models, tools, agent loops), and LangGraph is the orchestration runtime (durable execution, streaming, human-in-the-loop, persistence).",
+        "Core model: StateGraph is the primary builder interface for stateful, multi-actor applications; nodes read/write shared state with signature State -> Partial, edges define transitions/loops/branches, and the builder must be .compile()d into a runnable CompiledStateGraph supporting invoke(), stream(), astream(), and ainvoke().",
+        "State updates are controlled by reducers: each state key can be annotated with a reducer (Value, Value) -> Value to aggregate values from multiple nodes, otherwise a returned value overrides/replaces the current value; e.g. messages: Annotated[list, add_messages] and all_actions: Annotated[List[str], operator.add].",
+        "Runtime capabilities: persistence by checkpointing and resuming after failures/pauses, human-in-the-loop by pausing/inspecting/editing state then continuing, memory as short-term thread state and longer-term cross-session memory, and streaming of tokens, state updates, and events.",
+        "Durable execution decision: Checkpointers persist thread-scoped graph state for continuity, human-in-the-loop, time travel, and fault tolerance; Stores persist application data outside graph state for long-term cross-thread memory (preferences, facts, shared knowledge); most applications can use both.",
+        "Deployment criteria: InMemorySaver/InMemoryStore for tests/development, PostgresSaver for production PostgreSQL with async support, SqliteSaver for local file-based development; a graph served by LangGraph API server/langgraph dev/Platform must not compile its own checkpointer because the server provides persistence.",
+        "Caveats: config_schema is deprecated in v0.6.0 (removed in v2.0.0, use context_schema); add_node destinations are only for rendering edgeless Command graphs and do not affect execution; unbounded checkpoints increase latency/storage and should be pruned or retention-limited; no evidence was provided on benchmarks, pricing, or Python/JS parity."
+      ],
+      "outline": [
+        {
+          "heading": "Introduction: What LangGraph Is and When to Choose It",
+          "points": [
+            "Define LangGraph as a low-level orchestration framework/runtime for long-running, stateful agents where workflows are graphs of shared state, nodes, and edges, mixing deterministic and LLM-driven steps in the same graph.",
+            "Position against alternatives: Deep Agents = harness on top of LangGraph, LangChain = framework for models/tools/agent loops, LangGraph = orchestration runtime for durable execution, streaming, human-in-the-loop, persistence.",
+            "Decision criterion: Use LangGraph when explicit control over state and control flow is needed; use Deep Agents or LangChain agents first for a higher-level agent loop. LangGraph does not prescribe prompts/architecture and does not require LangChain."
+          ],
+          "source_urls": [
+            "https://langchain-ai.github.io/langgraph/docs",
+            "https://langchain-ai.github.io/langgraph/concepts/high_level",
+            "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+          ],
+          "target_words": 80
+        },
+        {
+          "heading": "The StateGraph Model: State, Nodes, Edges, Reducers, and Compile",
+          "points": [
+            "StateGraph is the primary interface/builder for stateful, multi-actor applications, providing a declarative API for nodes, edges, and state schemas; nodes communicate via shared state, signature State -> Partial, representing a state machine beyond simple DAGs with cyclical processing.",
+            "Builder pattern: StateGraph cannot be executed directly; call .compile() to create a CompiledStateGraph/Runnable supporting invoke(), stream(), astream(), ainvoke(), batching and async. Concrete example: StateGraph(State); add_node('greet', greet); add_edge(START, 'greet'); compile(); invoke({...}).",
+            "Reducers control override vs add/aggregate: annotate a key with a reducer (Value, Value) -> Value. Examples: messages: Annotated[list, add_messages]; all_actions: Annotated[List[str], operator.add]; custom reducer with x: Annotated[list, reducer] and StateGraph(state_schema=State, context_schema=Context).",
+            "Note deprecation: config_schema deprecated in v0.6.0, removed in v2.0.0 — use context_schema for run-scoped context. Note add_node destinations are rendering-only for edgeless graphs returning Command objects and do not affect execution."
+          ],
+          "source_urls": [
+            "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+            "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+            "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+            "https://flatteredwithflutter.com/what-is-langgraph",
+            "https://www.krishnaik.in/tutorials/langgraph/stategraph"
+          ],
+          "target_words": 150
+        },
+        {
+          "heading": "Runtime Capabilities: Persistence, Human-in-the-Loop, Memory, and Streaming",
+          "points": [
+            "Persistence: checkpoint state and resume after failures or pauses instead of starting over.",
+            "Human-in-the-loop: pause execution, inspect or edit state, then continue.",
+            "Memory: short-term thread state and longer-term memory across sessions; streaming of tokens, state updates, and other events as the graph runs.",
+            "Tradeoff: explicit state/control-flow control without prescribed prompts/architecture versus starting with Deep Agents/LangChain for a higher-level loop — greater explicit control implies more design responsibility (inference from docs snippet)."
+          ],
+          "source_urls": [
+            "https://langchain-ai.github.io/langgraph/concepts/high_level",
+            "https://langchain-ai.github.io/langgraph/docs"
+          ],
+          "target_words": 120
+        },
+        {
+          "heading": "Durable Execution in Practice: Checkpointers vs Stores and Deployment Choices",
+          "points": [
+            "Checkpointer vs Store: checkpointer = short-term, thread-scoped graph state for conversation continuity, human-in-the-loop, time travel, fault tolerance; store = long-term, cross-thread application data outside graph state for preferences, facts, shared knowledge. Most applications can use both via builder.compile(checkpointer=..., store=...), e.g. InMemorySaver() and InMemoryStore().",
+            "Prerequisites and resume semantics: enable checkpointer at compile time, specify thread_id for each invoke/stream/resume, encapsulate non-deterministic/side-effect operations as tasks/nodes; resume from last completed super-step after crash/restart/deployment. Concrete demo: --thread t-42 resumes skipping plan+api to persist -> finalize, with an idempotent persist node.",
+            "Choice criteria: InMemory for tests/development, PostgresSaver (PostgreSQL, async) for production/restart survival, SqliteSaver for local file-based development. If served by LangGraph API server/langgraph dev/Platform, server provides persistence and graph must not compile its own checkpointer.",
+            "Cost caveat: checkpoints can grow unboundedly over long conversations, increasing latency/storage — prune periodically or set a retention policy. Do not generalize the CSDN demo durability flags sync/async/exit to the official API without further evidence."
+          ],
+          "source_urls": [
+            "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+            "https://threadplane.ai/docs/langgraph/guides/durable-execution",
+            "https://www.skakarh.com/blog/langgraph-durable-execution",
+            "https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+          ],
+          "target_words": 100
+        },
+        {
+          "heading": "Conclusion: Decision Checklist and Caveats",
+          "points": [
+            "Choose LangGraph if you need explicit state/control-flow, cycles beyond DAGs, durable resume, human-in-the-loop, and mixing deterministic with LLM steps; otherwise start with Deep Agents/LangChain agents.",
+            "Before production: pick checkpointer vs store (often both), persistent saver for restart survival, thread_id discipline, idempotent side effects, and checkpoint pruning/retention.",
+            "Open questions not evidenced in research: exact checkpointer APIs/defaults, Platform pricing/deployment differences, benchmarks/cost/latency limits, thread isolation/security/multi-tenancy, and Python vs JavaScript parity."
+          ],
+          "source_urls": [
+            "https://langchain-ai.github.io/langgraph/concepts/high_level",
+            "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+            "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+          ],
+          "target_words": 50
+        }
+      ]
+    },
+    "writing": {
+      "title": "LangGraph for Long-Running, Stateful Agents: A Practical Guide",
+      "content": "## Introduction: What LangGraph Is and When to Choose It\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents, where workflows are graphs of shared state, nodes, and edges, mixing deterministic and LLM-driven steps [LangGraph overview](https://langchain-ai.github.io/langgraph/docs). Nodes are tasks, edges are transitions, and state is shared data. Deep Agents is a harness on LangGraph; LangChain covers models, tools, and loops; LangGraph covers durable execution, streaming, human-in-the-loop, and persistence [LangGraph overview](https://langchain-ai.github.io/langgraph/docs). Use LangGraph for explicit state/control-flow control; start with higher-level agents first [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). It prescribes no prompts/architecture and needs no LangChain [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level).\n\n## The StateGraph Model: State, Nodes, Edges, Reducers, and Compile\n\n`StateGraph` is the primary builder for stateful, multi-actor applications, with a declarative API for nodes, edges, and schemas [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). Nodes read/write shared state (`State -> Partial`): read full state, return partial updates [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). This supports cycles/branches beyond simple DAGs [Flattered with Flutter](https://flatteredwithflutter.com/what-is-langgraph). `StateGraph` cannot run directly; `.compile()` creates a runnable graph with `invoke()`, `stream()`, `astream()`, `ainvoke()` [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). Illustrative example: `StateGraph(State)` → `add_node(\"greet\", greet)` → `add_edge(START, \"greet\")` → `compile()` → `invoke({...})` [Krishnaik tutorial](https://www.krishnaik.in/tutorials/langgraph/stategraph).\n\nA reducer `(Value, Value) -> Value` aggregates multiple node updates for a key; without one, a new value replaces the old [LangChain Reference](https://reference.langchain.com/python/langgraph/graph/state/StateGraph). Illustrative: `messages: Annotated[list, add_messages]` [Medium](https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894); `all_actions: Annotated[List[str], operator.add]` [Flattered with Flutter](https://flatteredwithflutter.com/what-is-langgraph). Use `context_schema` (not deprecated `config_schema`, removed in v2.0.0) for run-scoped context; `add_node` destinations only render edgeless `Command` graphs [LangChain Reference](https://reference.langchain.com/python/langgraph/graph/state/StateGraph) [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph).\n\n## Runtime Capabilities: Persistence, Human-in-the-Loop, Memory, and Streaming\n\nPersistence checkpoints state to resume after failures/pauses; human-in-the-loop pauses to inspect/edit state, then continues [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). Memory is short-term thread (one run/conversation) state plus longer-term cross-session memory; streaming emits tokens, state updates, and events [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). Tradeoff: you own explicit state/control-flow design, with no prescribed prompt/architecture — suited to loops, branches, and mixed deterministic/model steps [LangGraph overview](https://langchain-ai.github.io/langgraph/docs).\n\n## Durable Execution in Practice: Checkpointers vs Stores and Deployment Choices\n\nA **checkpointer** saves thread graph state for short-term continuity, human-in-the-loop, time travel, and fault tolerance [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). A **store** saves application data outside graph state for long-term, cross-thread preferences, facts, and shared knowledge [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Most apps can use both: `builder.compile(checkpointer=..., store=...)`, illustratively `InMemorySaver()`/`InMemoryStore()` [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Resume requires a compile-time checkpointer, a `thread_id` per invoke/stream/resume, and side effects wrapped in nodes [CSDN demo](https://adg.csdn.net/696f41cd437a6b403369c6ae.html). Then runs resume from the last completed super-step (finished step) after crash/restart [Threadplane guide](https://threadplane.ai/docs/langgraph/guides/durable-execution); illustratively `--thread t-42` skips finished plan/API steps, using an idempotent persist node [CSDN demo](https://adg.csdn.net/696f41cd437a6b403369c6ae.html). Use in-memory for tests, `SqliteSaver` for local files, `PostgresSaver` (PostgreSQL, async) for production [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Under LangGraph API server/`langgraph dev`/Platform, the server persists state — do not compile your own checkpointer [Threadplane guide](https://threadplane.ai/docs/langgraph/guides/durable-execution). Prune checkpoints or set retention; unbounded growth raises latency/storage [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md).\n\n## Conclusion: Decision Checklist and Caveats\n\n- Choose LangGraph for explicit state/control flow, cycles beyond DAGs, durable resume, human-in-the-loop, or mixed deterministic/LLM steps; otherwise start with Deep Agents/LangChain [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level).\n- Production checklist: checkpointer + store as needed, persistent saver, `thread_id` discipline, idempotent side effects, checkpoint pruning [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md).\n- No evidence was provided on benchmarks, pricing, security/multi-tenancy, or Python/JavaScript parity — verify separately.",
+      "sources_used": [
+        "https://langchain-ai.github.io/langgraph/docs",
+        "https://langchain-ai.github.io/langgraph/concepts/high_level",
+        "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+        "https://flatteredwithflutter.com/what-is-langgraph",
+        "https://www.krishnaik.in/tutorials/langgraph/stategraph",
+        "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+        "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+        "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+        "https://adg.csdn.net/696f41cd437a6b403369c6ae.html",
+        "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+      ]
+    }
+  },
+  "attempts": {
+    "research": [
+      {
+        "number": 1,
+        "output": {
+          "notes": {
+            "key_facts": [
+              {
+                "claim": "LangGraph is described as a low-level orchestration framework and runtime for long-running, stateful agents, where workflows are defined as graphs of shared state, nodes, and edges.",
+                "source_url": "https://langchain-ai.github.io/langgraph/docs"
+              },
+              {
+                "claim": "LangGraph can mix deterministic steps with LLM-driven steps in the same graph.",
+                "source_url": "https://langchain-ai.github.io/langgraph/docs"
+              },
+              {
+                "claim": "LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop.",
+                "source_url": "https://langchain-ai.github.io/langgraph/docs"
+              },
+              {
+                "claim": "Deep Agents is described as an agent harness with planning, subagents, filesystem tools, and context management on top of LangGraph; LangChain as the agent framework for models, tools, and agent loops; and LangGraph as the orchestration runtime for durable execution, streaming, human-in-the-loop, and persistence.",
+                "source_url": "https://langchain-ai.github.io/langgraph/docs"
+              },
+              {
+                "claim": "LangGraph does not prescribe prompts or agent architecture and does not require LangChain.",
+                "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+              },
+              {
+                "claim": "The high-level concepts snippet advises using LangGraph when explicit control over state and control flow is needed, and using Deep Agents or LangChain agents for a higher-level agent loop first.",
+                "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+              },
+              {
+                "claim": "LangGraph capabilities listed include persistence by checkpointing state and resuming after failures or pauses.",
+                "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+              },
+              {
+                "claim": "LangGraph capabilities listed include human-in-the-loop by pausing execution, inspecting or editing state, then continuing.",
+                "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+              },
+              {
+                "claim": "LangGraph capabilities listed include memory as short-term thread state and longer-term memory across sessions, and streaming of tokens, state updates, and other events as the graph runs.",
+                "source_url": "https://langchain-ai.github.io/langgraph/concepts/high_level"
+              },
+              {
+                "claim": "StateGraph is described as the primary interface for building stateful, multi-actor applications with LangGraph, providing a declarative API for defining nodes, edges, and state schemas.",
+                "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+              },
+              {
+                "claim": "In StateGraph, nodes communicate by reading and writing to a shared state, and each node signature is State -> Partial.",
+                "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+              },
+              {
+                "claim": "StateGraph is a builder class and cannot be used directly for execution; .compile() must be called first to create a CompiledStateGraph supporting invoke(), stream(), astream(), and ainvoke().",
+                "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+              },
+              {
+                "claim": "For add_node destinations, the Mintlify snippet says the parameter is only used for graph rendering and does not affect graph execution, and is useful for edgeless graphs with nodes that return Command objects.",
+                "source_url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph"
+              },
+              {
+                "claim": "Each state key can optionally be annotated with a reducer function to aggregate values received from multiple nodes, with reducer signature (Value, Value) -> Value.",
+                "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+              },
+              {
+                "claim": "The compiled graph implements the Runnable interface and can be invoked, streamed, batched, and run asynchronously.",
+                "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+              },
+              {
+                "claim": "The config_schema parameter is deprecated in v0.6.0, support will be removed in v2.0.0, and context_schema should be used instead to specify the schema for run-scoped context.",
+                "source_url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+              },
+              {
+                "claim": "A secondary Medium article describes StateGraph as representing an application as a state machine with nodes as tasks/functions and edges as transitions that operate on and modify shared state.",
+                "source_url": "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894"
+              },
+              {
+                "claim": "A secondary source describes LangGraph's primary purpose as adding cyclical processing and persistence to LLM applications requiring more than simple DAGs, which it says can already be achieved with LangChain Expression Language.",
+                "source_url": "https://flatteredwithflutter.com/what-is-langgraph"
+              },
+              {
+                "claim": "State updates can override an attribute by returning a new value replacing the current value, or add to an existing value, with the choice specified when creating the initial state definition.",
+                "source_url": "https://flatteredwithflutter.com/what-is-langgraph"
+              },
+              {
+                "claim": "StateGraph is LangGraph's builder: nodes and edges are added to it, then it is compiled into a runnable app.",
+                "source_url": "https://www.krishnaik.in/tutorials/langgraph/stategraph"
+              },
+              {
+                "claim": "The LangGraph JS reference states LangGraph is used by Replit, Uber, LinkedIn, GitLab and more, and describes it as a low-level orchestration framework for building controllable agents offering customizable architectures, long-term memory, and human-in-the-loop.",
+                "source_url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+              },
+              {
+                "claim": "The LangGraph JS reference says LangGraph is inspired by Pregel and Apache Beam, its public interface draws inspiration from NetworkX, and it is built by LangChain Inc but can be used without LangChain.",
+                "source_url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+              },
+              {
+                "claim": "Checkpointers persist a thread's graph state as checkpoints for short-term, thread-scoped memory, including conversation continuity, human-in-the-loop workflows, time travel, and fault tolerance.",
+                "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+              },
+              {
+                "claim": "Stores persist application-defined data outside the graph state for long-term, cross-thread memory, including user preferences, facts, and shared knowledge.",
+                "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+              },
+              {
+                "claim": "Most applications can use both a checkpointer to track the current thread and a store to track durable information across threads.",
+                "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+              },
+              {
+                "claim": "For production, the durable-execution docs snippet recommends a persistent checkpointer, naming PostgresSaver for PostgreSQL with async support and SqliteSaver for local file-based storage for development.",
+                "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+              },
+              {
+                "claim": "Checkpoints can grow unboundedly over long conversations, increasing latency and storage costs, and the docs snippet suggests pruning old checkpoints periodically or setting a retention policy.",
+                "source_url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md"
+              },
+              {
+                "claim": "Durable execution is described as keeping a run alive through failure, with the checkpointer letting a run resume from its last completed super-step after a crash, process restart, or deployment roll instead of starting over.",
+                "source_url": "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+              },
+              {
+                "claim": "When a graph is served by the LangGraph API server, langgraph dev, or LangGraph Platform, that server provides persistence and a graph must not compile a checkpointer of its own, according to the Threadplane guide.",
+                "source_url": "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+              },
+              {
+                "claim": "Durable execution is described in a blog as preserving workflow state so execution can recover and continue after interruptions or failures, with checkpoints organized by threads.",
+                "source_url": "https://www.skakarh.com/blog/langgraph-durable-execution"
+              },
+              {
+                "claim": "A CSDN demo article lists prerequisites for durable execution as enabling a checkpointer at compile time, specifying a thread_id for each invoke/stream/resume, and encapsulating non-deterministic or side-effect operations as tasks or nodes.",
+                "source_url": "https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+              }
+            ],
+            "examples": [
+              "Illustrative example (Medium snippet, not verified beyond snippet): class State(TypedDict): messages: Annotated[list, add_messages]; graph = StateGraph(State) — https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+              "Illustrative example (Flattered with Flutter snippet): class State(TypedDict): input: str; all_actions: Annotated[List[str], operator.add]; graph = StateGraph(State) — https://flatteredwithflutter.com/what-is-langgraph",
+              "Illustrative example (LangChain Reference snippet): custom reducer function, State with x: Annotated[list, reducer], Context TypedDict with r: float, graph = StateGraph(state_schema=State, context_schema=Context) — https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+              "Illustrative example (Krishnaik tutorial table): StateGraph(State); add_node greet; add_edge(START, greet); compile(); invoke({...}) — https://www.krishnaik.in/tutorials/langgraph/stategraph",
+              "Illustrative example (durable-execution docs snippet): InMemorySaver() and InMemoryStore() passed to builder.compile(checkpointer=..., store=...) — https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+              "Illustrative example (CSDN demo snippet, demo-specific flags): python durable_demo.py --thread t-42 --crash none --durability sync resuming and skipping plan+api to persist -> finalize, with an idempotent persist node — https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+            ],
+            "tradeoffs": [
+              "Tradeoff (inference from high_level snippet): LangGraph offers explicit state/control-flow control without prescribing prompts or architecture, versus Deep Agents/LangChain agents suggested first for a higher-level agent loop; greater explicit control may imply more design responsibility, which is inference not stated verbatim.",
+              "Tradeoff: Checkpointer = short-term thread-scoped graph state (continuity, human-in-the-loop, time travel, fault tolerance) vs Store = long-term cross-thread application data outside graph state (preferences, facts, shared knowledge); docs say most applications can use both.",
+              "Tradeoff: In-memory saver described for tests/development vs Postgres described for surviving restart/production and SqliteSaver for local file-based development; persistent options address restart survival, while external storage setup cost is inference.",
+              "Tradeoff: Retaining unbounded checkpoints can increase latency and storage over long conversations; pruning periodically or setting a retention policy is the suggested fix in the docs snippet.",
+              "Tradeoff: Self-hosted process requires choosing and compiling its own checkpointer, whereas LangGraph API server / langgraph dev / Platform provides persistence and, per Threadplane guide, rejects or ignores a graph-supplied checkpointer.",
+              "Tradeoff (demo-specific, CSDN snippet): durability sync described as highest reliability, async as compromise with very small window risk, exit as best performance but no mid-run resume after crash; do not generalize these demo flags to the official API without further evidence.",
+              "Tradeoff: Reducer choice determines override vs add/aggregate behavior for a state key when multiple nodes update it; specifying an Annotated reducer in the state definition controls aggregation vs replacement."
+            ],
+            "open_questions": [
+              "What is the current recommended LangGraph version and complete migration path from config_schema to context_schema beyond the v0.6.0 deprecation / v2.0.0 removal note in the reference snippet?",
+              "How does runtime routing work for edgeless graphs whose nodes return Command objects, given the snippet says add_node destinations are only for rendering and do not affect execution?",
+              "What are the exact APIs, defaults, and retention/pruning mechanisms for PostgresSaver, SqliteSaver, and other checkpointers, beyond the truncated import snippet?",
+              "Are the CSDN demo durability levels sync/async/exit part of the official LangGraph API, or only that demo's CLI flags, and what are their official semantics?",
+              "What benchmarks, cost, latency, and scaling limits apply to checkpointers and stores in production? No evidence provided.",
+              "How do LangGraph Platform / LangGraph API server persistence, pricing, and deployment differ from self-hosted checkpointer setups? Evidence mentions Platform benefits but gives no details.",
+              "What official patterns are recommended for making side-effecting nodes idempotent and encapsulating non-deterministic operations as tasks, beyond the CSDN prerequisite list and the blog's resume-vs-rerun discussion?",
+              "How are thread isolation, security, and multi-tenancy handled for checkpointers/stores? Not addressed in supplied snippets.",
+              "What is Python vs JavaScript feature parity? The JS reference snippet notes Python docs separately but provides no parity table in evidence."
+            ]
+          },
+          "sources": [
+            {
+              "title": "StateGraph - LangGraph",
+              "url": "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+              "content": "# StateGraph\nThe `StateGraph` class is the primary interface for building stateful, multi-actor applications with LangGraph. It provides a declarative API for defining nodes, edges, and state schemas. Defined in: `langgraph/graph/state.py:113`\n\n## ​ Overview\n\n`StateGraph` is a graph whose nodes communicate by reading and writing to a shared state. The signature of each node is `State -> Partial`. [...] Each state key can optionally be annotated with a reducer function that will be used to aggregate the values of that key received from multiple nodes. Warning: `StateGraph` is a builder class and cannot be used directly for execution. You must first call `.compile()` to create a `CompiledStateGraph` object that supports methods like `invoke()`, `stream()`, `astream()`, and `ainvoke()`. [...] \n## ​ Methods\n### ​ add\\_node\ndefault:\"None\"\n\nDestinations that indicate where a node can route to. Useful for edgeless graphs with nodes that return `Command` objects.If a `dict` is provided, the keys are target node names and values are edge labels. If a `tuple` is provided, the values are target node names.Note: This is only used for graph rendering and doesn’t affect graph execution.\n\n#### ​ Returns\n\n​\n\nSelf\n\nThe instance of the StateGraph, allowing for method chaining."
+            },
+            {
+              "title": "StateGraph | langgraph | LangChain Reference",
+              "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+              "content": "# StateGraph\n## Parameters\nThe compiled graph implements the `Runnable` interface and can be invoked, streamed, batched, and run asynchronously.\n\nA graph whose nodes communicate by reading and writing to a shared state.\n\nThe signature of each node is `State -> Partial`.\n\nEach state key can optionally be annotated with a reducer function that will be used to aggregate the values of that key received from multiple nodes. The signature of a reducer function is `(Value, Value) -> Value`. [...] `StateGraph` is a builder class and cannot be used directly for execution. You must first call `.compile()` to create an executable graph that supports methods like `invoke()`, `stream()`, `astream()`, and `ainvoke()`. See the `CompiledStateGraph` documentation for more details.\n\nThe `config_schema` parameter is deprecated in v0.6.0 and support will be removed in v2.0.0. Please use `context_schema` instead to specify the schema for run-scoped context. [...] \n```\n| None) -> list: def  reducer(a: list, b: int  |  None) -> list: if b is not None:  if  b is  not  None: return a + [b]  return  a + [b]  return a  return  a class State(TypedDict): class  State(TypedDict): x: Annotated[list, reducer] x: Annotated[list, reducer] class Context(TypedDict): class  Context(TypedDict): r: float r: float graph = StateGraph(state_schema=State, context_schema=Context) graph = StateGraph(state_schema =State, context_schema =Context) def node(state: State, runtime: "
+            },
+            {
+              "title": "Medium",
+              "url": "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+              "content": "# Understanding LangGraph: Building Stateful Multi-Agent Applications\n## What is a StateGraph in LangGraph?\n## State Graph: The Core of LangGraph\n\nAt the heart of LangGraph lies the StateGraph — a class designed to build stateful, multi-actor applications using large language models (LLMs). A StateGraph represents your application as a state machine, allowing you to define nodes (representing tasks or functions) and edges (defining transitions between tasks) that collectively operate on and modify a shared state. [...] \n\n## Creating a StateGraph\nTo create a StateGraph, start by defining a `State` class that represents the structure of your application's state. Then, initialize the StateGraph with this state class. Here's a simple example:\n\n`from typing import Annotated, TypedDict from langgraph.graph import StateGraph from langgraph.graph.message import add_messages class State(TypedDict): messages: Annotated[list, add_messages] graph = StateGraph(State)`"
+            },
+            {
+              "title": "What is LangGraph? - Flattered with Flutter - LangGraph",
+              "url": "https://flatteredwithflutter.com/what-is-langgraph",
+              "content": "# LangGraph\n> Its primary purpose is to add cyclical processing and persistence capabilities to LLM applications, making it an ideal choice for applications that require more than simple Directed Acyclic Graphs (DAGs), which can already be achieved with LangChain Expression Language.\n\nLangGraph\n\n> LangGraph is a way to create these state machines by specifying them as graphs.\n\n### LangGraph – StateGraph\n\nThe `StateGraph` class represents a graph that manages a central state object, which evolves over time. [...] \n- Override: Nodes can return a new value for an attribute, replacing its current value. This is useful when nodes need to provide a new value for an attribute.\n- Add: Nodes can return a value that is added to the existing value of an attribute. This is useful when an attribute represents a collection, such as a list of actions, and nodes need to add new elements to it. [...] \nYou specify whether an attribute should be overridden or added to when creating the initial state definition.\n\n`from langgraph.graph import StateGraph from typing import TypedDict, List, Annotated import Operator class State(TypedDict): input: str all_actions: Annotated[List[str], operator.add] graph = StateGraph(State)`\n\n### Nodes\n\nOnce you’ve created a StateGraph, you can add nodes to it using the `graph.add_node()` method."
+            },
+            {
+              "title": "StateGraph · LangGraph tutorial",
+              "url": "https://www.krishnaik.in/tutorials/langgraph/stategraph",
+              "content": "# StateGraph\nA StateGraph is LangGraph's builder: you add nodes and edges to it, then compile it into a runnable app.\n\nLast updated: 29 Sep, 2026 · LangGraph 1.2\n\nIn the last lesson you called a function yourself. With a StateGraph you hand the function to LangGraph and let it run it. To do that you first describe the program, then run the description. [...] \n## The five lines, one at a time\n| Line | What it does |\n|---|---|\n| `StateGraph(State)` | Start describing a program whose dictionary has the shape `State`. |\n| `add_node(\"greet\", greet)` | Register the function `greet` under the name `greet`. |\n| `add_edge(START, \"greet\")` | Say the run begins at `greet`. |\n| `compile()` | Turn the description into a runnable graph. |\n| `invoke({...})` | Run it with a starting state and get the final state back. | [...] \n## StateGraph vs calling functions yourself\n| Plain Python | StateGraph |  |\n|---|---|---|\n| Who runs the function | You call it | LangGraph runs it |\n| Order of steps | The order you write the calls | The edges you add |\n| Loops and branches | You write loops and if-statements | Edges can branch and point backwards |\n| State between steps | You pass variables around | One state dictionary is carried for you |"
+            },
+            {
+              "title": "LangGraph overview - Docs by LangChain",
+              "url": "https://langchain-ai.github.io/langgraph/docs",
+              "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+            },
+            {
+              "title": "LangGraph overview - Docs by LangChain",
+              "url": "https://langchain-ai.github.io/langgraph/quickstart",
+              "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+            },
+            {
+              "title": "LangGraph overview - Docs by LangChain",
+              "url": "https://langchain-ai.github.io/langgraph/concepts/studio",
+              "content": "# LangGraph overview\nCopy page Copy page\n\nLow-level orchestration framework and runtime for long-running, stateful agents\n\nCopy page Copy page\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. [...] \n*   Deep Agents is an agent harness: planning, subagents, filesystem tools, and context management on top of LangGraph.\n*   LangChain is the agent framework: abstractions and integrations for models, tools, and agent loops.\n*   LangGraph is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. [...] \n## See also\n(`Tip`,true);return _jsxs(_Fragment,{children:[_jsx(_components.p,{children:`LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.`}),`\\n`,_jsxs(_components.p,{children:[`LangGraph focuses on orchestration capabilities such as `,_jsx(_components.a,{href:`/oss/python/langgraph/persistence`,children:`durable"
+            },
+            {
+              "title": "langgraph | LangGraph.js API Reference",
+              "url": "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html",
+              "content": "Looking for the Python version? See the Python repo and the Python docs.\n\nLangGraph — used by Replit, Uber, LinkedIn, GitLab and more — is a low-level orchestration framework for building controllable agents. While langchain provides integrations and composable components to streamline LLM application development, the LangGraph library enables agent orchestration — offering customizable architectures, long-term memory, and human-in-the-loop to reliably handle complex tasks. [...] While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents. To improve your LLM application development, pair LangGraph with:\n\nWhile LangGraph is our open-source agent orchestration framework, enterprises that need scalable agent deployment can benefit from LangGraph Platform.\n\nLangGraph Platform can help engineering teams: [...] LangGraph is inspired by Pregel and Apache Beam. The public interface draws inspiration from NetworkX. LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain."
+            },
+            {
+              "title": "LangGraph overview - Docs by LangChain",
+              "url": "https://langchain-ai.github.io/langgraph/concepts/high_level",
+              "content": "durable execution,\n\nstreaming, and\n\nhuman-in-the-loop. It does not prescribe prompts or agent architecture. Before you start, learn the building blocks agents use, especially\n\nmodelsand\n\ntools. Docs examples often use\n\nLangChainfor those integrations, but LangGraph does not require LangChain. If you want a higher-level agent loop first, use\n\nDeep Agentsor LangChain\n\nagents. Use LangGraph when you need explicit control over state and control flow.\n\n## Install\n\nLangGraph quickstart. [...] \n\n# Capabilities\nLangGraph provides the runtime primitives for stateful, long-running workflows. It does not abstract prompts or force a fixed agent architecture. [...] \n- Deterministic and agentic steps: Combine hand-coded nodes with model-driven nodes in one graph.\n- Persistence: Checkpoint state and resume after failures or pauses.\n- Human-in-the-loop: Pause execution, inspect or edit state, then continue.\n- Memory: Short-term thread state and longer-term memory across sessions.\n- Streaming: Stream tokens, state updates, and other events as the graph runs."
+            },
+            {
+              "title": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+              "url": "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+              "content": "LangGraph provides two complementary persistence systems:  \\\\\\Checkpointers\\ persist a thread's graph state as checkpoints. Use them for short-term, thread-scoped memory, including conversation continuity, human-in-the-loop workflows, time travel, and fault tolerance.  \\\\\\Stores\\ persist application-defined data outside the graph state. Use them for long-term, cross-thread memory, including user preferences, facts, and shared knowledge. [...] Most applications can use both: a \\checkpointer tracks the current thread, and a \\store tracks durable information across threads. ## Quickstart Compile your graph with a checkpointer, a store, or both: \\`\\`\\`python theme={\"theme\":{\"light\":\"catppuccin-latte\",\"dark\":\"catppuccin-mocha\"}} from langgraph.checkpoint.memory import InMemorySaver from langgraph.store.memory import InMemoryStore checkpointer = InMemorySaver() store = InMemoryStore() graph = builder.compile(checkpointer=checkpointer, [...] \\\\Fix:\\ Use a persistent checkpointer for production:  \\`PostgresSaver\\`: PostgreSQL with async support  \\`SqliteSaver\\`: Local file-based storage for development ### Checkpoints growing unboundedly Over long conversations, checkpoints accumulate. This can increase latency and storage costs. \\\\Fix:\\ Prune old checkpoints periodically or set a retention policy: \\`\\`\\`python theme={\"theme\":{\"light\":\"catppuccin-latte\",\"dark\":\"catppuccin-mocha\"}} from langgraph.checkpoint.postgres import"
+            },
+            {
+              "title": "Durable Execution — LangGraph Docs — Threadplane",
+              "url": "https://threadplane.ai/docs/langgraph/guides/durable-execution",
+              "content": "Page actions\n\n# Durable Execution\n\nPersistence keeps a thread's history; durable execution keeps a run alive through failure. When a step crashes, the process restarts, or a deployment rolls, the checkpointer lets the run resume from its last completed super-step instead of starting over, and the UI can offer a retry rather than a blank transcript. [...] \n## How it is built\n### Wiring the three nodes\n`compile()` is called with no checkpointer. That is not a gap: the LangGraph API server provides persistence for every thread it serves and either rejects or ignores a graph that brings its own, depending on whether it is `langgraph dev` or a deployment. The Persistence guide covers the checkpointer choices for a graph you run inside your own process. [...] \n## What durability covers\n### Where checkpointing comes from\nMove the same graph into a process you host and the checkpointer becomes yours to choose — an in-memory saver for tests, Postgres for anything that has to survive a restart. The Persistence guide covers the choice and the warning that comes with it: a graph served by `langgraph dev` or LangGraph Platform must not compile a checkpointer of its own.\n\n## What's Next\n\nPersistence\n\n→\n\nChoose a checkpointer and resume conversations across page reloads using thread IDs.Time Travel\n\n→"
+            },
+            {
+              "title": "Durable Execution — LangGraph Docs — Threadplane",
+              "url": "https://threadplane.ai/docs/angular/langgraph/guides/durable-execution",
+              "content": "# Durable Execution\nPersistence keeps a thread's history; durable execution keeps a run alive through failure. When a step crashes, the process restarts, or a deployment rolls, the checkpointer lets the run resume from its last completed super-step instead of starting over, and the UI can offer a status check, a retry, or a reconnect rather than a blank transcript. [...] \n## What durability covers\n### Where checkpointing comes from\nThe graph compiles without a checkpointer and the component asks for no recovery options, because the LangGraph API server checkpoints every thread it runs. Move the same graph into a process you host and the checkpointer becomes yours to choose — an in-memory saver for tests, Postgres for anything that has to survive a restart. [...] The Persistence guide covers the choice and the warning that comes with it: a graph served by `langgraph dev` or LangGraph Platform must not compile a checkpointer of its own.\n\n## What's Next\n\nPersistence→\n\nChoose a checkpointer and resume conversations across page reloads using thread IDs.\n\nTime Travel→\n\nBrowse the checkpoints a run leaves behind and fork the thread from any of them.\n\nInterrupts→\n\nPause a run for human input and answer it with `resume()`."
+            },
+            {
+              "title": "LangGraph Durable Execution: Resume Agents After Failures",
+              "url": "https://www.skakarh.com/blog/langgraph-durable-execution",
+              "content": "# What Is LangGraph Durable Execution?\nAt a high level, durable execution means that a workflow can preserve its state so that execution can recover and continue after interruptions or failures.\n\nLangGraph’s persistence layer saves graph state as checkpoints. These checkpoints are organized by threads and support capabilities such as human-in-the-loop workflows, memory, time-travel debugging, and fault-tolerant execution. (Docs by LangChain) [...] \n# Your First Durable Workflow\nYou are defining:\n\n`State + Nodes + Edges + Execution`\n\nThat gives you an explicit representation of the workflow.\n\n## Adding Persistence\n\nDurability requires persistence.\n\nLangGraph’s documentation explains that compiling a graph with a checkpointer causes state snapshots to be saved at execution steps. Those checkpoints support capabilities including fault tolerance and human-in-the-loop workflows. (Docs by LangChain)\n\nFor development, an in-memory checkpointer can be useful: [...] \n# The Difference Between “Resume” and “Run Again”\n`create_plan()` may produce a different answer because model output is variable.\n\nAnd `execute_plan()` might be a production side effect.\n\nA checkpoint-based architecture gives the workflow a persistent representation of where it was and what state had already been written.\n\nThat is one of the core ideas behind LangGraph’s persistence model. The official documentation explains that checkpoints capture graph state at execution steps and can be used for fault tolerance and recovery."
+            },
+            {
+              "title": "LangGraph-持久执行（Durable Execution）_czhcc-智能体开发者社区",
+              "url": "https://adg.csdn.net/696f41cd437a6b403369c6ae.html",
+              "content": "# LangGraph-持久执行（Durable Execution）\n## 一、要求 / 前置条件\n要在 LangGraph 中正确使用 durable execution，你需要满足以下几个条件：\n1. 启用 persistence（checkpointer）  \n   在编译图/工作流时指定一个 checkpointer，使得每一步或关键步骤的状态能够落盘保存。\n2. 指定 thread identifier  \n   每次执行（invoke、stream、resume 等）都要绑定一个 thread\\_id，用来标识这一次运行的历史轨迹。持久化系统据此跟踪这条执行线的 checkpoint 历史。\n3. 将所有非确定性 / 有副作用的操作封装为 tasks（或节点） [...] \n## 七、演示代码\n你会看到 plan 正常完成，api 节点执行到末尾后模拟崩溃。 由于 durability=sync，api 节点完成后的 checkpoint 已经写入（下一步还未开始）。 2）第二次运行（不崩溃，继续执行） python durable_demo.py --thread t-42 --crash none --durability sync 这次会从上次的 checkpoint 恢复，跳过 plan+api，直接继续到 persist → finalize。 persist 节点里我们做了幂等写（文件存在则不重复写），确保恢复后不会重复副作用。 你也可以把崩溃点改为 --crash persist 体验另一种恢复路径。 可选：更换持久化等级 - 最高可靠：--durability sync（默认） - 折中：--durability async（节点间异步写，有极小窗口风险） - 仅在结束时写：--durability exit（性能最好，但中途崩溃无法从中间恢复） 设计要点回顾 - 启用 checkpointer + 指定 thread_id → 自动具备“可恢复”基础。"
+            }
+          ],
+          "tool_calls": 3,
+          "search_errors": []
+        },
+        "depends_on": {},
+        "score": 91,
+        "approved": true,
+        "feedback": "Strong research stage. Relevance and coverage are high: definition/positioning vs Deep Agents and LangChain, StateGraph/reducers/compile, runtime capabilities, and durable execution/checkpointers vs stores are all covered. Evidence is consistently tied to supplied source URLs, with inferences and demo-specific CSDN details explicitly flagged rather than generalized. Source quality is good: central claims rest mainly on official LangChain/LangGraph docs and reference pages, while blogs/tutorials are labelled illustrative. Open questions appropriately record gaps on versions, checkpointer APIs, pricing/benchmarks, security, and Python/JS parity. Minor non-blocking note: a few secondary/demo sources are used for durable-execution detail, but the notes mitigate this by flagging scope limits.",
+        "blocking_issues": []
+      }
+    ],
+    "analysis": [
+      {
+        "number": 1,
+        "output": {
+          "thesis": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents, defined as graphs of shared state, nodes, and edges that can mix deterministic and LLM-driven steps. It is the right choice when explicit control over state and control flow, durable execution, streaming, and human-in-the-loop are needed — not when a higher-level agent loop from Deep Agents or LangChain already suffices — because it does not prescribe prompts or agent architecture and does not require LangChain.",
+          "key_insights": [
+            "Positioning: Deep Agents is the agent harness (planning, subagents, filesystem tools, context management on top of LangGraph), LangChain is the agent framework (models, tools, agent loops), and LangGraph is the orchestration runtime (durable execution, streaming, human-in-the-loop, persistence).",
+            "Core model: StateGraph is the primary builder interface for stateful, multi-actor applications; nodes read/write shared state with signature State -> Partial, edges define transitions/loops/branches, and the builder must be .compile()d into a runnable CompiledStateGraph supporting invoke(), stream(), astream(), and ainvoke().",
+            "State updates are controlled by reducers: each state key can be annotated with a reducer (Value, Value) -> Value to aggregate values from multiple nodes, otherwise a returned value overrides/replaces the current value; e.g. messages: Annotated[list, add_messages] and all_actions: Annotated[List[str], operator.add].",
+            "Runtime capabilities: persistence by checkpointing and resuming after failures/pauses, human-in-the-loop by pausing/inspecting/editing state then continuing, memory as short-term thread state and longer-term cross-session memory, and streaming of tokens, state updates, and events.",
+            "Durable execution decision: Checkpointers persist thread-scoped graph state for continuity, human-in-the-loop, time travel, and fault tolerance; Stores persist application data outside graph state for long-term cross-thread memory (preferences, facts, shared knowledge); most applications can use both.",
+            "Deployment criteria: InMemorySaver/InMemoryStore for tests/development, PostgresSaver for production PostgreSQL with async support, SqliteSaver for local file-based development; a graph served by LangGraph API server/langgraph dev/Platform must not compile its own checkpointer because the server provides persistence.",
+            "Caveats: config_schema is deprecated in v0.6.0 (removed in v2.0.0, use context_schema); add_node destinations are only for rendering edgeless Command graphs and do not affect execution; unbounded checkpoints increase latency/storage and should be pruned or retention-limited; no evidence was provided on benchmarks, pricing, or Python/JS parity."
+          ],
+          "outline": [
+            {
+              "heading": "Introduction: What LangGraph Is and When to Choose It",
+              "points": [
+                "Define LangGraph as a low-level orchestration framework/runtime for long-running, stateful agents where workflows are graphs of shared state, nodes, and edges, mixing deterministic and LLM-driven steps in the same graph.",
+                "Position against alternatives: Deep Agents = harness on top of LangGraph, LangChain = framework for models/tools/agent loops, LangGraph = orchestration runtime for durable execution, streaming, human-in-the-loop, persistence.",
+                "Decision criterion: Use LangGraph when explicit control over state and control flow is needed; use Deep Agents or LangChain agents first for a higher-level agent loop. LangGraph does not prescribe prompts/architecture and does not require LangChain."
+              ],
+              "source_urls": [
+                "https://langchain-ai.github.io/langgraph/docs",
+                "https://langchain-ai.github.io/langgraph/concepts/high_level",
+                "https://langchain-ai.github.io/langgraphjs/reference/modules/langgraph.html"
+              ],
+              "target_words": 80
+            },
+            {
+              "heading": "The StateGraph Model: State, Nodes, Edges, Reducers, and Compile",
+              "points": [
+                "StateGraph is the primary interface/builder for stateful, multi-actor applications, providing a declarative API for nodes, edges, and state schemas; nodes communicate via shared state, signature State -> Partial, representing a state machine beyond simple DAGs with cyclical processing.",
+                "Builder pattern: StateGraph cannot be executed directly; call .compile() to create a CompiledStateGraph/Runnable supporting invoke(), stream(), astream(), ainvoke(), batching and async. Concrete example: StateGraph(State); add_node('greet', greet); add_edge(START, 'greet'); compile(); invoke({...}).",
+                "Reducers control override vs add/aggregate: annotate a key with a reducer (Value, Value) -> Value. Examples: messages: Annotated[list, add_messages]; all_actions: Annotated[List[str], operator.add]; custom reducer with x: Annotated[list, reducer] and StateGraph(state_schema=State, context_schema=Context).",
+                "Note deprecation: config_schema deprecated in v0.6.0, removed in v2.0.0 — use context_schema for run-scoped context. Note add_node destinations are rendering-only for edgeless graphs returning Command objects and do not affect execution."
+              ],
+              "source_urls": [
+                "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+                "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+                "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+                "https://flatteredwithflutter.com/what-is-langgraph",
+                "https://www.krishnaik.in/tutorials/langgraph/stategraph"
+              ],
+              "target_words": 150
+            },
+            {
+              "heading": "Runtime Capabilities: Persistence, Human-in-the-Loop, Memory, and Streaming",
+              "points": [
+                "Persistence: checkpoint state and resume after failures or pauses instead of starting over.",
+                "Human-in-the-loop: pause execution, inspect or edit state, then continue.",
+                "Memory: short-term thread state and longer-term memory across sessions; streaming of tokens, state updates, and other events as the graph runs.",
+                "Tradeoff: explicit state/control-flow control without prescribed prompts/architecture versus starting with Deep Agents/LangChain for a higher-level loop — greater explicit control implies more design responsibility (inference from docs snippet)."
+              ],
+              "source_urls": [
+                "https://langchain-ai.github.io/langgraph/concepts/high_level",
+                "https://langchain-ai.github.io/langgraph/docs"
+              ],
+              "target_words": 120
+            },
+            {
+              "heading": "Durable Execution in Practice: Checkpointers vs Stores and Deployment Choices",
+              "points": [
+                "Checkpointer vs Store: checkpointer = short-term, thread-scoped graph state for conversation continuity, human-in-the-loop, time travel, fault tolerance; store = long-term, cross-thread application data outside graph state for preferences, facts, shared knowledge. Most applications can use both via builder.compile(checkpointer=..., store=...), e.g. InMemorySaver() and InMemoryStore().",
+                "Prerequisites and resume semantics: enable checkpointer at compile time, specify thread_id for each invoke/stream/resume, encapsulate non-deterministic/side-effect operations as tasks/nodes; resume from last completed super-step after crash/restart/deployment. Concrete demo: --thread t-42 resumes skipping plan+api to persist -> finalize, with an idempotent persist node.",
+                "Choice criteria: InMemory for tests/development, PostgresSaver (PostgreSQL, async) for production/restart survival, SqliteSaver for local file-based development. If served by LangGraph API server/langgraph dev/Platform, server provides persistence and graph must not compile its own checkpointer.",
+                "Cost caveat: checkpoints can grow unboundedly over long conversations, increasing latency/storage — prune periodically or set a retention policy. Do not generalize the CSDN demo durability flags sync/async/exit to the official API without further evidence."
+              ],
+              "source_urls": [
+                "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+                "https://threadplane.ai/docs/langgraph/guides/durable-execution",
+                "https://www.skakarh.com/blog/langgraph-durable-execution",
+                "https://adg.csdn.net/696f41cd437a6b403369c6ae.html"
+              ],
+              "target_words": 100
+            },
+            {
+              "heading": "Conclusion: Decision Checklist and Caveats",
+              "points": [
+                "Choose LangGraph if you need explicit state/control-flow, cycles beyond DAGs, durable resume, human-in-the-loop, and mixing deterministic with LLM steps; otherwise start with Deep Agents/LangChain agents.",
+                "Before production: pick checkpointer vs store (often both), persistent saver for restart survival, thread_id discipline, idempotent side effects, and checkpoint pruning/retention.",
+                "Open questions not evidenced in research: exact checkpointer APIs/defaults, Platform pricing/deployment differences, benchmarks/cost/latency limits, thread isolation/security/multi-tenancy, and Python vs JavaScript parity."
+              ],
+              "source_urls": [
+                "https://langchain-ai.github.io/langgraph/concepts/high_level",
+                "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+                "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+              ],
+              "target_words": 50
+            }
+          ]
+        },
+        "depends_on": {
+          "research": 1
+        },
+        "score": 93,
+        "approved": true,
+        "feedback": "Strong analysis stage. Logical structure is clear from thesis through positioning, StateGraph model, runtime capabilities, durable execution/deployment, to a decision checklist. Coverage preserves essential research content including reducers, compile/Runnable methods, config_schema deprecation, rendering-only add_node destinations, checkpointer vs store, deployment choices, pruning, and open questions. Consistency with research is high: outline source_urls are traceable to research sources, the CSDN durability flags are not generalized, and the explicit-control tradeoff is flagged as inference. Python outline count is 500 words, within the 450-550 range. No blocking issues.",
+        "blocking_issues": []
+      }
+    ],
+    "writing": [
+      {
+        "number": 1,
+        "output": {
+          "title": "LangGraph for Long-Running, Stateful Agents: A Practical Guide",
+          "content": "## Introduction: What LangGraph Is and When to Choose It\n\nLangGraph is a low-level orchestration framework and runtime for long-running, stateful agents, where workflows are graphs of shared state, nodes, and edges, mixing deterministic and LLM-driven steps [LangGraph overview](https://langchain-ai.github.io/langgraph/docs). Nodes are tasks, edges are transitions, and state is shared data. Deep Agents is a harness on LangGraph; LangChain covers models, tools, and loops; LangGraph covers durable execution, streaming, human-in-the-loop, and persistence [LangGraph overview](https://langchain-ai.github.io/langgraph/docs). Use LangGraph for explicit state/control-flow control; start with higher-level agents first [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). It prescribes no prompts/architecture and needs no LangChain [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level).\n\n## The StateGraph Model: State, Nodes, Edges, Reducers, and Compile\n\n`StateGraph` is the primary builder for stateful, multi-actor applications, with a declarative API for nodes, edges, and schemas [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). Nodes read/write shared state (`State -> Partial`): read full state, return partial updates [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). This supports cycles/branches beyond simple DAGs [Flattered with Flutter](https://flatteredwithflutter.com/what-is-langgraph). `StateGraph` cannot run directly; `.compile()` creates a runnable graph with `invoke()`, `stream()`, `astream()`, `ainvoke()` [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph). Illustrative example: `StateGraph(State)` → `add_node(\"greet\", greet)` → `add_edge(START, \"greet\")` → `compile()` → `invoke({...})` [Krishnaik tutorial](https://www.krishnaik.in/tutorials/langgraph/stategraph).\n\nA reducer `(Value, Value) -> Value` aggregates multiple node updates for a key; without one, a new value replaces the old [LangChain Reference](https://reference.langchain.com/python/langgraph/graph/state/StateGraph). Illustrative: `messages: Annotated[list, add_messages]` [Medium](https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894); `all_actions: Annotated[List[str], operator.add]` [Flattered with Flutter](https://flatteredwithflutter.com/what-is-langgraph). Use `context_schema` (not deprecated `config_schema`, removed in v2.0.0) for run-scoped context; `add_node` destinations only render edgeless `Command` graphs [LangChain Reference](https://reference.langchain.com/python/langgraph/graph/state/StateGraph) [StateGraph API](https://www.mintlify.com/langchain-ai/langgraph/api/state-graph).\n\n## Runtime Capabilities: Persistence, Human-in-the-Loop, Memory, and Streaming\n\nPersistence checkpoints state to resume after failures/pauses; human-in-the-loop pauses to inspect/edit state, then continues [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). Memory is short-term thread (one run/conversation) state plus longer-term cross-session memory; streaming emits tokens, state updates, and events [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level). Tradeoff: you own explicit state/control-flow design, with no prescribed prompt/architecture — suited to loops, branches, and mixed deterministic/model steps [LangGraph overview](https://langchain-ai.github.io/langgraph/docs).\n\n## Durable Execution in Practice: Checkpointers vs Stores and Deployment Choices\n\nA **checkpointer** saves thread graph state for short-term continuity, human-in-the-loop, time travel, and fault tolerance [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). A **store** saves application data outside graph state for long-term, cross-thread preferences, facts, and shared knowledge [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Most apps can use both: `builder.compile(checkpointer=..., store=...)`, illustratively `InMemorySaver()`/`InMemoryStore()` [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Resume requires a compile-time checkpointer, a `thread_id` per invoke/stream/resume, and side effects wrapped in nodes [CSDN demo](https://adg.csdn.net/696f41cd437a6b403369c6ae.html). Then runs resume from the last completed super-step (finished step) after crash/restart [Threadplane guide](https://threadplane.ai/docs/langgraph/guides/durable-execution); illustratively `--thread t-42` skips finished plan/API steps, using an idempotent persist node [CSDN demo](https://adg.csdn.net/696f41cd437a6b403369c6ae.html). Use in-memory for tests, `SqliteSaver` for local files, `PostgresSaver` (PostgreSQL, async) for production [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md). Under LangGraph API server/`langgraph dev`/Platform, the server persists state — do not compile your own checkpointer [Threadplane guide](https://threadplane.ai/docs/langgraph/guides/durable-execution). Prune checkpoints or set retention; unbounded growth raises latency/storage [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md).\n\n## Conclusion: Decision Checklist and Caveats\n\n- Choose LangGraph for explicit state/control flow, cycles beyond DAGs, durable resume, human-in-the-loop, or mixed deterministic/LLM steps; otherwise start with Deep Agents/LangChain [High-level concepts](https://langchain-ai.github.io/langgraph/concepts/high_level).\n- Production checklist: checkpointer + store as needed, persistent saver, `thread_id` discipline, idempotent side effects, checkpoint pruning [Durable execution docs](https://docs.langchain.com/oss/python/langgraph/durable-execution.md).\n- No evidence was provided on benchmarks, pricing, security/multi-tenancy, or Python/JavaScript parity — verify separately.",
+          "sources_used": [
+            "https://langchain-ai.github.io/langgraph/docs",
+            "https://langchain-ai.github.io/langgraph/concepts/high_level",
+            "https://www.mintlify.com/langchain-ai/langgraph/api/state-graph",
+            "https://flatteredwithflutter.com/what-is-langgraph",
+            "https://www.krishnaik.in/tutorials/langgraph/stategraph",
+            "https://reference.langchain.com/python/langgraph/graph/state/StateGraph",
+            "https://medium.com/@soheil.mpg/understanding-langgraph-building-stateful-multi-agent-applications-2413d141a894",
+            "https://docs.langchain.com/oss/python/langgraph/durable-execution.md",
+            "https://adg.csdn.net/696f41cd437a6b403369c6ae.html",
+            "https://threadplane.ai/docs/langgraph/guides/durable-execution"
+          ]
+        },
+        "depends_on": {
+          "research": 1,
+          "analysis": 1
+        },
+        "score": 88,
+        "approved": true,
+        "feedback": "Approved writing stage. Clarity and format are good, headings follow the analysis outline in order, and inline citations/sources_used are traceable to research/analysis sources with no invented links. Accuracy is consistent with the supplied research: positioning, StateGraph compile/reducers, context_schema deprecation, runtime capabilities, checkpointer vs store, deployment choices, and pruning caveats are represented faithfully, with examples framed as illustrative. Python word count is 534, within the 450-550 range. Minor non-blocking improvements: make the self-hosted checkpointer prerequisite explicitly conditional versus server-provided persistence to avoid apparent tension, restore the explicit 'do not generalize CSDN demo flags' caveat, and mention batching if space allows. These do not affect central claims or outline adherence enough to block approval.",
+        "blocking_issues": []
+      }
+    ]
+  }
+}

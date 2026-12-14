@@ -1,0 +1,64 @@
+{
+  "status": "approved",
+  "topic": "AI affected sectors",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "supervisor_provider": "openai",
+  "supervisor_model": "gpt-6-luna",
+  "word_count": 547,
+  "selected": {
+    "research": 1,
+    "analysis": 1,
+    "writing": 1
+  },
+  "review_counts": {
+    "research": 1,
+    "analysis": 1,
+    "writing": 1
+  },
+  "usage": {
+    "llm_calls": 7,
+    "search_calls": 3,
+    "input_tokens": 16775,
+    "output_tokens": 4400,
+    "total_tokens": 21175
+  },
+  "stages": {
+    "research": [
+      {
+        "number": 1,
+        "depends_on": {},
+        "score": 86,
+        "approved": true,
+        "feedback": "The research is relevant to the broad topic and gives a useful mix of sectoral examples, adoption evidence, occupational exposure, and an important caveat that exposure is not job loss. It uses credible institutional sources (ILO and OECD) and keeps distinct measures from being conflated. Coverage is not exhaustive, but the stated open question appropriately recognizes the ambiguity in “affected.” For future strengthening, add concise source-specific evidence or page/table references for the numerical claims, and consolidate duplicate source entries.",
+        "blocking_issues": []
+      }
+    ],
+    "analysis": [
+      {
+        "number": 1,
+        "depends_on": {
+          "research": 1
+        },
+        "score": 94,
+        "approved": true,
+        "feedback": "The thesis and outline form a clear, logical progression from defining “AI-affected,” to documenting sectoral adoption, to task exposure, and then interpreting comparisons. The analysis uses the research consistently, preserves the distinction between adoption, exposure, and realized effects, and includes the key examples without presenting sector selection as an impact ranking. The decision guide is a strong conclusion. No material revisions are required.",
+        "blocking_issues": []
+      }
+    ],
+    "writing": [
+      {
+        "number": 1,
+        "depends_on": {
+          "research": 1,
+          "analysis": 1
+        },
+        "score": 93,
+        "approved": true,
+        "feedback": "The article is clear, accurate relative to the supplied research, and follows the outline closely. It explains the key distinctions, uses the ILO and OECD examples with appropriate caveats, and does not convert exposure into a job-loss prediction. The added workplace illustration is explicitly framed as illustrative rather than an observed result. The authoritative Python count is 547 words, within the required 450–550 range, though close to the upper bound; avoid adding material without trimming elsewhere.",
+        "blocking_issues": []
+      }
+    ]
+  },
+  "notes": []
+}

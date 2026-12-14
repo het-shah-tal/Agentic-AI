@@ -1,0 +1,8 @@
+assignment_1/docs/
+assignment_1_old/
+.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+assignment_1/outputs/

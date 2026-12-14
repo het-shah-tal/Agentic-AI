@@ -1,0 +1,460 @@
+{
+  "selected": {
+    "research": 1,
+    "analysis": 1,
+    "writing": 1
+  },
+  "selected_outputs": {
+    "research": {
+      "notes": {
+        "key_facts": [
+          {
+            "claim": "An ILO 2023 estimate found that over 30% of global employment was potentially exposed to generative AI through automation, augmentation, or both.",
+            "source_url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf"
+          },
+          {
+            "claim": "The ILO report says high-income countries had significantly more occupations at risk of automation than low-income countries.",
+            "source_url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf"
+          },
+          {
+            "claim": "ILO evidence characterizes GenAI as more likely to augment jobs by automating some tasks than to replace entire roles, with most jobs and industries only partly exposed.",
+            "source_url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+          },
+          {
+            "claim": "The OECD report examines AI uptake in agriculture, healthcare, manufacturing, and mobility as four high-impact sectors.",
+            "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf"
+          },
+          {
+            "claim": "OECD evidence says AI adoption has accelerated, with uptake faster among capital regions, services, and large firms than among other groups.",
+            "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+          },
+          {
+            "claim": "In the cited OECD data, AI use for digital security exceeded 40% among enterprises in energy supply and pharmaceuticals (42% each).",
+            "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+          },
+          {
+            "claim": "The OECD summary identifies manufacturing and finance as sectors covered by an initial survey of AI's opportunities and risks.",
+            "source_url": "https://www.oecd.org/en/topics/artificial-intelligence.html"
+          },
+          {
+            "claim": "An ILO ASEAN article reports especially high GenAI exposure for clerical support roles, including 93.7% in the Philippines and 93.9% in Indonesia.",
+            "source_url": "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+          }
+        ],
+        "examples": [
+          "Illustrative: Agriculture, healthcare, manufacturing, and mobility are sectors selected for examination in an OECD sectoral uptake report; this selection does not by itself rank their realized AI impact.",
+          "Illustrative: ILO's ASEAN figures show high clerical-role exposure in the Philippines and Indonesia, highlighting task/occupation exposure rather than proof of job loss.",
+          "Illustrative: OECD data cited AI use for digital security in energy supply and pharmaceuticals at 42% each."
+        ],
+        "tradeoffs": [
+          "Exposure indicates potential for tasks to be affected, not a forecast of net job losses; ILO evidence emphasizes task augmentation and partial exposure.",
+          "Sector comparisons vary by measure and scope: sector selection for study, adoption rates, and occupational exposure are different indicators and should not be treated as interchangeable."
+        ],
+        "open_questions": [
+          "Which sectors does the user mean by “affected”—those with highest adoption, greatest task exposure, or largest expected employment and productivity effects?"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Framework Working Group",
+          "url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+          "content": "# Framework Working Group\n## Artificial intelligence adoption and its impact on jobs\n### From potential exposure to observed effects\n##### AI exposure in the G20\n\nIn 2023, the ILO provided the first global employment estimates of potential occupational exposure to GenAI, with more than 30 per cent of global employment estimated to be potentially exposed to either automation, augmentation⁴ or a combination of the two.⁵ High-income countries had significantly more occupations at risk of automation than low-income countries. [...] 96, 2023.\n\noccupations, is currently more likely to augment work as productivity-enhancing tools, facilitating and accelerating the execution of specific tasks within"
+        },
+        {
+          "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+          "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+          "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+        },
+        {
+          "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+          "url": "https://www.ilo.org/es/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+          "content": "# Secondary navigation\nRead online\n\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks."
+        },
+        {
+          "title": "https://www.ilo.org/sites/default/files/2025-07/G20_ILO_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs.pdf",
+          "url": "https://www.ilo.org/sites/default/files/2025-07/G20_ILO_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs.pdf",
+          "content": "AI exposure in the G20 In 2023, the ILO provided the first global employment estimates of potential occupational exposure to GenAI, with more than 30 per cent of global employment estimated to be potentially exposed to either automation, augmentation4 or a combination of the two.5 High-income countries had significantly more occupations at risk of automation than low-income countries. [...] 96, 2023. 3  G20 Technical Papers Artificial intelligence adoption and its impact on jobs occupations, is currently more likely to augment work as productivity-enhancing tools, facilitating and accelerating the execution of specific tasks within certain occupations. It also found that the broad occupatio"
+        },
+        {
+          "title": "Generative AI likely to augment rather than destroy jobs | International Labour Organization",
+          "url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+          "content": "Artificial intelligence\n\n# Generative AI likely to augment rather than destroy jobs\n\nILO report assesses the impact of generative artificial intelligence on job quantity and quality.\n\n21 August 2023\n\nGENEVA (ILO News) – Generative Artificial Intelligence (AI) is more likely to augment than destroy jobs by automating some tasks rather than taking over a role entirely, a new study from the International Labour Organization (ILO) has found.\n\nThe study, [...] The study,\n\n, suggests that most jobs and industries are only partly exposed to automation and are more likely to be complemented rather than substituted by the latest wave of Generative AI, such as chatGPT. Therefore, the greatest impact o"
+        },
+        {
+          "title": "Progress in Implementing the European Union Coordinated Plan on ...",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+          "content": "Within that framework, this report examines uptake of artificial intelligence (AI) in four key sectors: agriculture, healthcare, manufacturing and mobility. This chapter first briefly introduces the European Union Coordinated Plan on AI. It then outlines the report’s methodology and, finally, it presents key findings and recommendations pertaining to AI in each of the sectors considered. [...] The project aims at analysing uptake of artificial intelligence (AI) technologies across four high-impact sectors, agriculture, healthcare, manufacturing and mobility, in line with the actions presented in the EU Coordinated Plan on AI, which was launched in 2018 and reviewed in 2021 (EC, 2021). These "
+        },
+        {
+          "title": "Artificial intelligence",
+          "url": "https://www.oecd.org/en/topics/artificial-intelligence.html",
+          "content": "# Artificial intelligence\n## Context\n### AI likely to significantly impact jobs\nWhile firms’ adoption of AI is still relatively low, rapid progress including with generative AI (e.g. ChatGPT), falling costs and the increasing availability of workers with AI skills suggest that OECD countries may be on the brink of an AI revolution. Initial findings from a new OECD survey of AI's impact in the manufacturing and finance sectors of seven countries highlight both the opportunities and risks that AI brings."
+        },
+        {
+          "title": "The impact of AI adoption on market dynamics: Artificial intelligence and competitive dynamics in downstream markets",
+          "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-competitive-dynamics-in-downstream-markets_ccf0624a-en/full-report/component-5.html",
+          "content": "# Artificial intelligence and competitive dynamics in downstream markets\n## 2.The impact of AI adoption on market dynamics\n### Box 5.Generative AI for agricultural support in Malawi\nIn sectors such as finance, health, or retail, where such data are likely to be proprietary, incumbents may benefit from large volumes of interaction data, which can be used to fine-tune models and reinforce service quality (André et al., 2025;Calvino, Reijerink and Samek, 2025). Smaller firms or new entrants may face challenges in accessing comparable data, which can affect their ability to compete on accuracy, efficiency, or customer experience. [...] \n### Box 6.AI uptake and diffusion in downstream sectors in "
+        },
+        {
+          "title": "Emerging divides in the transition to artificial intelligence (EN)",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf",
+          "content": "The median AI adoption rates of OECD countries, EU regions, manufacturing, services and utilities sectors, and SMEs and large firms, have increased between 2023 and 2024, reflecting a general acceleration. But uptake has been much faster among capital regions, services and large firms, marking where AI leaders are emerging and where the first divides are forming (Figure 5). [...] In manufacturing, AI aims to improve production processes and sales (26-27%). Over 40% of enterprises in sectors providing strategic critical infrastructure and products, such as energy supply (42%) and pharmaceuticals (42%), use AI for digital security. In professional S&T services, especially legal, accounting and"
+        },
+        {
+          "title": "Artificial intelligence: Changing landscape for SMEs: The Digital Transformation of SMEs | OECD",
+          "url": "https://www.oecd.org/en/publications/the-digital-transformation-of-smes_bdb9256a-en/full-report/component-9.html",
+          "content": "# Abstract\n## Box 5.5. To which extent will AI replace jobs?\nMcKinsey Global Institute [(2018\\[58\\])]() identified retail, transport and logistics, travel, automotive and assembly and consumer packaged goods as sectors that AI could contribute substantially in creating value. Evidence from recent surveys suggest that transportation, logistics, automotive and technology sectors already lead in terms of the share of early AI-adopting firms, while process industries (such as chemicals) lag behind [(Boston Consulting Group, 2018\\[59\\])](). [...] The 2019 OECD report on Artificial Intelligence also presents several sectors where AI technologies are seeing rapid uptake: transport, finance, marketi"
+        },
+        {
+          "title": "Navigating Generative AI’s transformations in ASEAN labour markets | International Labour Organization",
+          "url": "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets",
+          "content": "# Impacts across occupation\nAcross ASEAN, clerical support jobs face the most significant exposure. In the Philippines, for example, 93.7 per cent of clerical roles are exposed to GenAI, with 37.8 per cent facing the highest risk. Likewise, in Indonesia, GenAI exposure among clerical support workers is 93.9 per cent, and 67.5 per cent are in the highest exposure group. In Viet Nam, 64.9 per cent of clerical roles fall into the highest exposure category. [...] These occupations, which encompass data entry clerks, record‑keeping and administrative support, are dominated by routine, structured tasks that GenAI can automate efficiently. Because they form a considerable share of service‑sector em"
+        },
+        {
+          "title": "Navigating Generative AI’s transformations in ASEAN labour markets | International Labour Organization",
+          "url": "https://www.ilo.org/resource/article/navigating-generative-ai’s-transformations-asean-labour-markets",
+          "content": "# Impacts across occupation\nAcross ASEAN, clerical support jobs face the most significant exposure. In the Philippines, for example, 93.7 per cent of clerical roles are exposed to GenAI, with 37.8 per cent facing the highest risk. Likewise, in Indonesia, GenAI exposure among clerical support workers is 93.9 per cent, and 67.5 per cent are in the highest exposure group. In Viet Nam, 64.9 per cent of clerical roles fall into the highest exposure category. [...] These occupations, which encompass data entry clerks, record‑keeping and administrative support, are dominated by routine, structured tasks that GenAI can automate efficiently. Because they form a considerable share of service‑sector em"
+        },
+        {
+          "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+          "url": "http://ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+          "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+        },
+        {
+          "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+          "url": "https://ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+          "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+        }
+      ],
+      "tool_calls": 3,
+      "search_errors": []
+    },
+    "analysis": {
+      "thesis": "AI affects sectors in different ways: adoption is advancing across areas such as agriculture, healthcare, manufacturing, mobility, energy, and pharmaceuticals, while occupational exposure depends on tasks rather than sector labels alone. The available evidence points more toward task-level augmentation than wholesale job replacement, so comparisons should distinguish adoption, exposure, and realized employment effects.",
+      "key_insights": [
+        "An ILO estimate found over 30% of global employment potentially exposed to generative AI through automation, augmentation, or both; exposure is not a forecast of job losses. (https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf)",
+        "ILO evidence says most jobs and industries are only partly exposed, and GenAI is more likely to automate some tasks within roles than replace entire roles. (https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)",
+        "OECD sectoral work examines agriculture, healthcare, manufacturing, and mobility, but that selection is not a ranking of their realized impact. (https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf)",
+        "Adoption is faster among capital regions, services, and large firms; OECD cited digital-security AI use at 42% in both energy supply and pharmaceuticals. (https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf)",
+        "Occupational exposure can be especially high in particular roles: ILO reports clerical-support exposure of 93.7% in the Philippines and 93.9% in Indonesia, which does not establish job loss. (https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets)"
+      ],
+      "outline": [
+        {
+          "heading": "Introduction: what “AI-affected” means",
+          "points": [
+            "Define three distinct measures: sectoral adoption, task or occupational exposure, and realized employment effects.",
+            "Establish that exposure signals potential change, not a prediction of net job losses."
+          ],
+          "source_urls": [
+            "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+            "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+          ],
+          "target_words": 90
+        },
+        {
+          "heading": "Sectors where AI uptake and use are documented",
+          "points": [
+            "Cover OECD's examined sectors: agriculture, healthcare, manufacturing, and mobility; note this list does not rank impact.",
+            "Add measurable adoption examples: digital-security AI use reached 42% in energy supply and pharmaceuticals; uptake is faster among capital regions, services, and large firms."
+          ],
+          "source_urls": [
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+          ],
+          "target_words": 125
+        },
+        {
+          "heading": "Jobs and tasks most exposed",
+          "points": [
+            "Explain the global scope: an ILO estimate found over 30% of employment potentially exposed, with higher automation-risk occupation shares in high-income than low-income countries.",
+            "Use ASEAN clerical roles as a concrete example (93.7% Philippines; 93.9% Indonesia), while stressing task exposure does not prove role elimination."
+          ],
+          "source_urls": [
+            "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+            "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+          ],
+          "target_words": 120
+        },
+        {
+          "heading": "How to interpret sector comparisons",
+          "points": [
+            "Distinguish a sector selected for study from adoption rate and occupational exposure; they are different indicators.",
+            "Frame likely change as task automation and augmentation: most jobs and industries are only partly exposed, according to ILO evidence."
+          ],
+          "source_urls": [
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+            "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+          ],
+          "target_words": 80
+        },
+        {
+          "heading": "Conclusion and decision guide",
+          "points": [
+            "For a sector comparison, first choose the question: where AI is adopted, which tasks are exposed, or where jobs and productivity may change.",
+            "Prioritize role- and task-level evidence, then compare sectors using the same measure; avoid treating exposure as a net-job-loss forecast."
+          ],
+          "source_urls": [
+            "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+          ],
+          "target_words": 85
+        }
+      ]
+    },
+    "writing": {
+      "title": "Which Sectors Are Being Affected by AI?",
+      "content": "## Introduction: what “AI-affected” means\n\n“AI-affected” can describe three different things. **Sectoral adoption** means organizations in an industry are using AI. **Task or occupational exposure** means AI could perform or assist with some work tasks. **Realized employment effects** are changes that have actually occurred in jobs, hours, wages, or hiring. These measures answer different questions: a sector can adopt AI without every worker’s job being highly exposed.\n\nAn ILO estimate put more than 30% of global employment within potential exposure to generative AI (GenAI)—AI that creates text, images, or other content—through automation, augmentation, or both. That is a measure of potential change, not a forecast that those jobs will disappear. The ILO says GenAI is more likely to alter some tasks than eliminate whole roles ([ILO estimate](https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf); [ILO on job augmentation](https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)).\n\n## Sectors where AI uptake and use are documented\n\nOECD sectoral research examines AI in **agriculture, healthcare, manufacturing, and mobility**. These are areas selected for study, not a league table showing which has experienced the most change ([OECD sectoral report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf)).\n\nAdoption evidence offers another view. OECD data report that AI use for digital security reached 42% among enterprises in both energy supply and pharmaceuticals. More broadly, uptake has been faster among large firms, services, and capital regions than among their counterparts ([OECD adoption analysis](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf)). These examples show documented use, but they do not establish the scale of AI’s employment or productivity effects in each sector.\n\n## Jobs and tasks most exposed\n\nExposure varies within industries because occupations contain different tasks. The ILO report also finds that high-income countries have a greater share of occupations at risk of automation than low-income countries. This describes relative exposure, not realized job losses ([ILO estimate](https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf)).\n\nClerical support is a concrete example of high occupational exposure. An ILO article reports GenAI exposure of 93.7% for clerical-support roles in the Philippines and 93.9% in Indonesia ([ILO ASEAN analysis](https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets)). Those figures indicate that many tasks in the occupation could be affected; they do not show that nearly all clerical jobs will be removed. In practice, AI might handle portions of document processing or drafting while people continue to perform other responsibilities. That illustration is not a prediction for any particular workplace.\n\n## How to interpret sector comparisons\n\nKeep three indicators separate: a sector being studied, firms’ adoption of AI, and workers’ task exposure. None alone tells you how many jobs will be created or lost. The ILO’s overall finding is that most jobs and industries are only partly exposed, with GenAI more likely to automate tasks within roles or assist workers than replace entire occupations ([ILO on job augmentation](https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)). A fair comparison therefore uses the same measure and time period across sectors.\n\n## Conclusion and decision guide\n\nBefore asking which sector is “most affected,” choose what you need to know:\n\n- **Where is AI being used?** Compare adoption rates, specifying the AI use and the type of organization.\n- **Which workers’ tasks may change?** Look at occupational and task-level exposure, not just industry averages.\n- **What has happened to jobs or productivity?** Seek observed employment or productivity outcomes; potential exposure is not a substitute.\n\nThen compare like with like, and check whether evidence describes current adoption, possible exposure, or measured outcomes. This avoids turning a useful warning about changing work into an unsupported forecast of job loss.",
+      "sources_used": [
+        "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+        "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf",
+        "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+      ]
+    }
+  },
+  "attempts": {
+    "research": [
+      {
+        "number": 1,
+        "output": {
+          "notes": {
+            "key_facts": [
+              {
+                "claim": "An ILO 2023 estimate found that over 30% of global employment was potentially exposed to generative AI through automation, augmentation, or both.",
+                "source_url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf"
+              },
+              {
+                "claim": "The ILO report says high-income countries had significantly more occupations at risk of automation than low-income countries.",
+                "source_url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf"
+              },
+              {
+                "claim": "ILO evidence characterizes GenAI as more likely to augment jobs by automating some tasks than to replace entire roles, with most jobs and industries only partly exposed.",
+                "source_url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+              },
+              {
+                "claim": "The OECD report examines AI uptake in agriculture, healthcare, manufacturing, and mobility as four high-impact sectors.",
+                "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf"
+              },
+              {
+                "claim": "OECD evidence says AI adoption has accelerated, with uptake faster among capital regions, services, and large firms than among other groups.",
+                "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+              },
+              {
+                "claim": "In the cited OECD data, AI use for digital security exceeded 40% among enterprises in energy supply and pharmaceuticals (42% each).",
+                "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+              },
+              {
+                "claim": "The OECD summary identifies manufacturing and finance as sectors covered by an initial survey of AI's opportunities and risks.",
+                "source_url": "https://www.oecd.org/en/topics/artificial-intelligence.html"
+              },
+              {
+                "claim": "An ILO ASEAN article reports especially high GenAI exposure for clerical support roles, including 93.7% in the Philippines and 93.9% in Indonesia.",
+                "source_url": "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+              }
+            ],
+            "examples": [
+              "Illustrative: Agriculture, healthcare, manufacturing, and mobility are sectors selected for examination in an OECD sectoral uptake report; this selection does not by itself rank their realized AI impact.",
+              "Illustrative: ILO's ASEAN figures show high clerical-role exposure in the Philippines and Indonesia, highlighting task/occupation exposure rather than proof of job loss.",
+              "Illustrative: OECD data cited AI use for digital security in energy supply and pharmaceuticals at 42% each."
+            ],
+            "tradeoffs": [
+              "Exposure indicates potential for tasks to be affected, not a forecast of net job losses; ILO evidence emphasizes task augmentation and partial exposure.",
+              "Sector comparisons vary by measure and scope: sector selection for study, adoption rates, and occupational exposure are different indicators and should not be treated as interchangeable."
+            ],
+            "open_questions": [
+              "Which sectors does the user mean by “affected”—those with highest adoption, greatest task exposure, or largest expected employment and productivity effects?"
+            ]
+          },
+          "sources": [
+            {
+              "title": "Framework Working Group",
+              "url": "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+              "content": "# Framework Working Group\n## Artificial intelligence adoption and its impact on jobs\n### From potential exposure to observed effects\n##### AI exposure in the G20\n\nIn 2023, the ILO provided the first global employment estimates of potential occupational exposure to GenAI, with more than 30 per cent of global employment estimated to be potentially exposed to either automation, augmentation⁴ or a combination of the two.⁵ High-income countries had significantly more occupations at risk of automation than low-income countries. [...] 96, 2023.\n\noccupations, is currently more likely to augment work as productivity-enhancing tools, facilitating and accelerating the execution of specific tasks within"
+            },
+            {
+              "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+              "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+              "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+            },
+            {
+              "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+              "url": "https://www.ilo.org/es/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+              "content": "# Secondary navigation\nRead online\n\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks."
+            },
+            {
+              "title": "https://www.ilo.org/sites/default/files/2025-07/G20_ILO_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs.pdf",
+              "url": "https://www.ilo.org/sites/default/files/2025-07/G20_ILO_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs.pdf",
+              "content": "AI exposure in the G20 In 2023, the ILO provided the first global employment estimates of potential occupational exposure to GenAI, with more than 30 per cent of global employment estimated to be potentially exposed to either automation, augmentation4 or a combination of the two.5 High-income countries had significantly more occupations at risk of automation than low-income countries. [...] 96, 2023. 3  G20 Technical Papers Artificial intelligence adoption and its impact on jobs occupations, is currently more likely to augment work as productivity-enhancing tools, facilitating and accelerating the execution of specific tasks within certain occupations. It also found that the broad occupatio"
+            },
+            {
+              "title": "Generative AI likely to augment rather than destroy jobs | International Labour Organization",
+              "url": "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+              "content": "Artificial intelligence\n\n# Generative AI likely to augment rather than destroy jobs\n\nILO report assesses the impact of generative artificial intelligence on job quantity and quality.\n\n21 August 2023\n\nGENEVA (ILO News) – Generative Artificial Intelligence (AI) is more likely to augment than destroy jobs by automating some tasks rather than taking over a role entirely, a new study from the International Labour Organization (ILO) has found.\n\nThe study, [...] The study,\n\n, suggests that most jobs and industries are only partly exposed to automation and are more likely to be complemented rather than substituted by the latest wave of Generative AI, such as chatGPT. Therefore, the greatest impact o"
+            },
+            {
+              "title": "Progress in Implementing the European Union Coordinated Plan on ...",
+              "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+              "content": "Within that framework, this report examines uptake of artificial intelligence (AI) in four key sectors: agriculture, healthcare, manufacturing and mobility. This chapter first briefly introduces the European Union Coordinated Plan on AI. It then outlines the report’s methodology and, finally, it presents key findings and recommendations pertaining to AI in each of the sectors considered. [...] The project aims at analysing uptake of artificial intelligence (AI) technologies across four high-impact sectors, agriculture, healthcare, manufacturing and mobility, in line with the actions presented in the EU Coordinated Plan on AI, which was launched in 2018 and reviewed in 2021 (EC, 2021). These "
+            },
+            {
+              "title": "Artificial intelligence",
+              "url": "https://www.oecd.org/en/topics/artificial-intelligence.html",
+              "content": "# Artificial intelligence\n## Context\n### AI likely to significantly impact jobs\nWhile firms’ adoption of AI is still relatively low, rapid progress including with generative AI (e.g. ChatGPT), falling costs and the increasing availability of workers with AI skills suggest that OECD countries may be on the brink of an AI revolution. Initial findings from a new OECD survey of AI's impact in the manufacturing and finance sectors of seven countries highlight both the opportunities and risks that AI brings."
+            },
+            {
+              "title": "The impact of AI adoption on market dynamics: Artificial intelligence and competitive dynamics in downstream markets",
+              "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-competitive-dynamics-in-downstream-markets_ccf0624a-en/full-report/component-5.html",
+              "content": "# Artificial intelligence and competitive dynamics in downstream markets\n## 2.The impact of AI adoption on market dynamics\n### Box 5.Generative AI for agricultural support in Malawi\nIn sectors such as finance, health, or retail, where such data are likely to be proprietary, incumbents may benefit from large volumes of interaction data, which can be used to fine-tune models and reinforce service quality (André et al., 2025;Calvino, Reijerink and Samek, 2025). Smaller firms or new entrants may face challenges in accessing comparable data, which can affect their ability to compete on accuracy, efficiency, or customer experience. [...] \n### Box 6.AI uptake and diffusion in downstream sectors in "
+            },
+            {
+              "title": "Emerging divides in the transition to artificial intelligence (EN)",
+              "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf",
+              "content": "The median AI adoption rates of OECD countries, EU regions, manufacturing, services and utilities sectors, and SMEs and large firms, have increased between 2023 and 2024, reflecting a general acceleration. But uptake has been much faster among capital regions, services and large firms, marking where AI leaders are emerging and where the first divides are forming (Figure 5). [...] In manufacturing, AI aims to improve production processes and sales (26-27%). Over 40% of enterprises in sectors providing strategic critical infrastructure and products, such as energy supply (42%) and pharmaceuticals (42%), use AI for digital security. In professional S&T services, especially legal, accounting and"
+            },
+            {
+              "title": "Artificial intelligence: Changing landscape for SMEs: The Digital Transformation of SMEs | OECD",
+              "url": "https://www.oecd.org/en/publications/the-digital-transformation-of-smes_bdb9256a-en/full-report/component-9.html",
+              "content": "# Abstract\n## Box 5.5. To which extent will AI replace jobs?\nMcKinsey Global Institute [(2018\\[58\\])]() identified retail, transport and logistics, travel, automotive and assembly and consumer packaged goods as sectors that AI could contribute substantially in creating value. Evidence from recent surveys suggest that transportation, logistics, automotive and technology sectors already lead in terms of the share of early AI-adopting firms, while process industries (such as chemicals) lag behind [(Boston Consulting Group, 2018\\[59\\])](). [...] The 2019 OECD report on Artificial Intelligence also presents several sectors where AI technologies are seeing rapid uptake: transport, finance, marketi"
+            },
+            {
+              "title": "Navigating Generative AI’s transformations in ASEAN labour markets | International Labour Organization",
+              "url": "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets",
+              "content": "# Impacts across occupation\nAcross ASEAN, clerical support jobs face the most significant exposure. In the Philippines, for example, 93.7 per cent of clerical roles are exposed to GenAI, with 37.8 per cent facing the highest risk. Likewise, in Indonesia, GenAI exposure among clerical support workers is 93.9 per cent, and 67.5 per cent are in the highest exposure group. In Viet Nam, 64.9 per cent of clerical roles fall into the highest exposure category. [...] These occupations, which encompass data entry clerks, record‑keeping and administrative support, are dominated by routine, structured tasks that GenAI can automate efficiently. Because they form a considerable share of service‑sector em"
+            },
+            {
+              "title": "Navigating Generative AI’s transformations in ASEAN labour markets | International Labour Organization",
+              "url": "https://www.ilo.org/resource/article/navigating-generative-ai’s-transformations-asean-labour-markets",
+              "content": "# Impacts across occupation\nAcross ASEAN, clerical support jobs face the most significant exposure. In the Philippines, for example, 93.7 per cent of clerical roles are exposed to GenAI, with 37.8 per cent facing the highest risk. Likewise, in Indonesia, GenAI exposure among clerical support workers is 93.9 per cent, and 67.5 per cent are in the highest exposure group. In Viet Nam, 64.9 per cent of clerical roles fall into the highest exposure category. [...] These occupations, which encompass data entry clerks, record‑keeping and administrative support, are dominated by routine, structured tasks that GenAI can automate efficiently. Because they form a considerable share of service‑sector em"
+            },
+            {
+              "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+              "url": "http://ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+              "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+            },
+            {
+              "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure | International Labour Organization",
+              "url": "https://ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+              "content": "# Generative AI and Jobs: A Refined Global Index of Occupational Exposure\nThis study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI), incorporating recent advances in the technology and increasing user familiarity with GenAI tools. Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data points regarding perceive potential of automation for 2,861 tasks. [...] Our 2025 scores are presented in a revised framework of four progressively increasing exposure gradients, with a new set of global estimates of employment shares e"
+            }
+          ],
+          "tool_calls": 3,
+          "search_errors": []
+        },
+        "depends_on": {},
+        "score": 86,
+        "approved": true,
+        "feedback": "The research is relevant to the broad topic and gives a useful mix of sectoral examples, adoption evidence, occupational exposure, and an important caveat that exposure is not job loss. It uses credible institutional sources (ILO and OECD) and keeps distinct measures from being conflated. Coverage is not exhaustive, but the stated open question appropriately recognizes the ambiguity in “affected.” For future strengthening, add concise source-specific evidence or page/table references for the numerical claims, and consolidate duplicate source entries.",
+        "blocking_issues": []
+      }
+    ],
+    "analysis": [
+      {
+        "number": 1,
+        "output": {
+          "thesis": "AI affects sectors in different ways: adoption is advancing across areas such as agriculture, healthcare, manufacturing, mobility, energy, and pharmaceuticals, while occupational exposure depends on tasks rather than sector labels alone. The available evidence points more toward task-level augmentation than wholesale job replacement, so comparisons should distinguish adoption, exposure, and realized employment effects.",
+          "key_insights": [
+            "An ILO estimate found over 30% of global employment potentially exposed to generative AI through automation, augmentation, or both; exposure is not a forecast of job losses. (https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf)",
+            "ILO evidence says most jobs and industries are only partly exposed, and GenAI is more likely to automate some tasks within roles than replace entire roles. (https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)",
+            "OECD sectoral work examines agriculture, healthcare, manufacturing, and mobility, but that selection is not a ranking of their realized impact. (https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf)",
+            "Adoption is faster among capital regions, services, and large firms; OECD cited digital-security AI use at 42% in both energy supply and pharmaceuticals. (https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf)",
+            "Occupational exposure can be especially high in particular roles: ILO reports clerical-support exposure of 93.7% in the Philippines and 93.9% in Indonesia, which does not establish job loss. (https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets)"
+          ],
+          "outline": [
+            {
+              "heading": "Introduction: what “AI-affected” means",
+              "points": [
+                "Define three distinct measures: sectoral adoption, task or occupational exposure, and realized employment effects.",
+                "Establish that exposure signals potential change, not a prediction of net job losses."
+              ],
+              "source_urls": [
+                "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+                "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+              ],
+              "target_words": 90
+            },
+            {
+              "heading": "Sectors where AI uptake and use are documented",
+              "points": [
+                "Cover OECD's examined sectors: agriculture, healthcare, manufacturing, and mobility; note this list does not rank impact.",
+                "Add measurable adoption examples: digital-security AI use reached 42% in energy supply and pharmaceuticals; uptake is faster among capital regions, services, and large firms."
+              ],
+              "source_urls": [
+                "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+                "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+              ],
+              "target_words": 125
+            },
+            {
+              "heading": "Jobs and tasks most exposed",
+              "points": [
+                "Explain the global scope: an ILO estimate found over 30% of employment potentially exposed, with higher automation-risk occupation shares in high-income than low-income countries.",
+                "Use ASEAN clerical roles as a concrete example (93.7% Philippines; 93.9% Indonesia), while stressing task exposure does not prove role elimination."
+              ],
+              "source_urls": [
+                "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+                "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+              ],
+              "target_words": 120
+            },
+            {
+              "heading": "How to interpret sector comparisons",
+              "points": [
+                "Distinguish a sector selected for study from adoption rate and occupational exposure; they are different indicators.",
+                "Frame likely change as task automation and augmentation: most jobs and industries are only partly exposed, according to ILO evidence."
+              ],
+              "source_urls": [
+                "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+                "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH"
+              ],
+              "target_words": 80
+            },
+            {
+              "heading": "Conclusion and decision guide",
+              "points": [
+                "For a sector comparison, first choose the question: where AI is adopted, which tasks are exposed, or where jobs and productivity may change.",
+                "Prioritize role- and task-level evidence, then compare sectors using the same measure; avoid treating exposure as a net-job-loss forecast."
+              ],
+              "source_urls": [
+                "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+                "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf"
+              ],
+              "target_words": 85
+            }
+          ]
+        },
+        "depends_on": {
+          "research": 1
+        },
+        "score": 94,
+        "approved": true,
+        "feedback": "The thesis and outline form a clear, logical progression from defining “AI-affected,” to documenting sectoral adoption, to task exposure, and then interpreting comparisons. The analysis uses the research consistently, preserves the distinction between adoption, exposure, and realized effects, and includes the key examples without presenting sector selection as an impact ranking. The decision guide is a strong conclusion. No material revisions are required.",
+        "blocking_issues": []
+      }
+    ],
+    "writing": [
+      {
+        "number": 1,
+        "output": {
+          "title": "Which Sectors Are Being Affected by AI?",
+          "content": "## Introduction: what “AI-affected” means\n\n“AI-affected” can describe three different things. **Sectoral adoption** means organizations in an industry are using AI. **Task or occupational exposure** means AI could perform or assist with some work tasks. **Realized employment effects** are changes that have actually occurred in jobs, hours, wages, or hiring. These measures answer different questions: a sector can adopt AI without every worker’s job being highly exposed.\n\nAn ILO estimate put more than 30% of global employment within potential exposure to generative AI (GenAI)—AI that creates text, images, or other content—through automation, augmentation, or both. That is a measure of potential change, not a forecast that those jobs will disappear. The ILO says GenAI is more likely to alter some tasks than eliminate whole roles ([ILO estimate](https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf); [ILO on job augmentation](https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)).\n\n## Sectors where AI uptake and use are documented\n\nOECD sectoral research examines AI in **agriculture, healthcare, manufacturing, and mobility**. These are areas selected for study, not a league table showing which has experienced the most change ([OECD sectoral report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf)).\n\nAdoption evidence offers another view. OECD data report that AI use for digital security reached 42% among enterprises in both energy supply and pharmaceuticals. More broadly, uptake has been faster among large firms, services, and capital regions than among their counterparts ([OECD adoption analysis](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf)). These examples show documented use, but they do not establish the scale of AI’s employment or productivity effects in each sector.\n\n## Jobs and tasks most exposed\n\nExposure varies within industries because occupations contain different tasks. The ILO report also finds that high-income countries have a greater share of occupations at risk of automation than low-income countries. This describes relative exposure, not realized job losses ([ILO estimate](https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf)).\n\nClerical support is a concrete example of high occupational exposure. An ILO article reports GenAI exposure of 93.7% for clerical-support roles in the Philippines and 93.9% in Indonesia ([ILO ASEAN analysis](https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets)). Those figures indicate that many tasks in the occupation could be affected; they do not show that nearly all clerical jobs will be removed. In practice, AI might handle portions of document processing or drafting while people continue to perform other responsibilities. That illustration is not a prediction for any particular workplace.\n\n## How to interpret sector comparisons\n\nKeep three indicators separate: a sector being studied, firms’ adoption of AI, and workers’ task exposure. None alone tells you how many jobs will be created or lost. The ILO’s overall finding is that most jobs and industries are only partly exposed, with GenAI more likely to automate tasks within roles or assist workers than replace entire occupations ([ILO on job augmentation](https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH)). A fair comparison therefore uses the same measure and time period across sectors.\n\n## Conclusion and decision guide\n\nBefore asking which sector is “most affected,” choose what you need to know:\n\n- **Where is AI being used?** Compare adoption rates, specifying the AI use and the type of organization.\n- **Which workers’ tasks may change?** Look at occupational and task-level exposure, not just industry averages.\n- **What has happened to jobs or productivity?** Seek observed employment or productivity outcomes; potential exposure is not a substitute.\n\nThen compare like with like, and check whether evidence describes current adoption, possible exposure, or measured outcomes. This avoids turning a useful warning about changing work into an unsupported forecast of job loss.",
+          "sources_used": [
+            "https://www.ilo.org/sites/default/files/2025-06/FWG_Note_Artificial%20intelligence%20adoption%20and%20its%20impact%20on%20jobs_ILO_2025_0.pdf",
+            "https://www.ilo.org/resource/news/generative-ai-likely-augment-rather-destroy-jobs?hl=en-PH",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-2_92ec8756/3ac96d41-en.pdf",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/emerging-divides-in-the-transition-to-artificial-intelligence_eeb5e120/7376c776-en.pdf",
+            "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets"
+          ]
+        },
+        "depends_on": {
+          "research": 1,
+          "analysis": 1
+        },
+        "score": 93,
+        "approved": true,
+        "feedback": "The article is clear, accurate relative to the supplied research, and follows the outline closely. It explains the key distinctions, uses the ILO and OECD examples with appropriate caveats, and does not convert exposure into a job-loss prediction. The added workplace illustration is explicitly framed as illustrative rather than an observed result. The authoritative Python count is 547 words, within the required 450–550 range, though close to the upper bound; avoid adding material without trimming elsewhere.",
+        "blocking_issues": []
+      }
+    ]
+  }
+}

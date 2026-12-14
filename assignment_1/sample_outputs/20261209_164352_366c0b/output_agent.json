@@ -1,0 +1,484 @@
+{
+  "selected": {
+    "research": 1,
+    "analysis": 1,
+    "writing": 1
+  },
+  "selected_outputs": {
+    "research": {
+      "notes": {
+        "key_facts": [
+          {
+            "claim": "LLMs use the Transformer architecture introduced in 2017, which enables parallel processing and modeling of contextual relationships using attention.",
+            "source_url": "https://palmer-consulting.com/en/llm-large-language-model-definition"
+          },
+          {
+            "claim": "Large language models are deep learning algorithms that can recognize, summarize, translate, predict, and generate content using very large datasets.",
+            "source_url": "https://www.nvidia.com/en-us/glossary/large-language-models"
+          },
+          {
+            "claim": "A large language model is a neural network that uses transformer architecture and stores what it learns in parameters, the numeric weights adjusted during training.",
+            "source_url": "https://www.elastic.co/what-is/large-language-models"
+          },
+          {
+            "claim": "The Transformer was introduced in 2017 and dropped recurrence and convolutions entirely, relying on self-attention where each token weighs how relevant every other token is.",
+            "source_url": "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+          },
+          {
+            "claim": "LLMs are trained on hundreds of billions to trillions of tokens, with GPT-3 trained on 300 billion tokens in 2020 and Meta pretrained Llama 3 on more than 15 trillion tokens in 2024.",
+            "source_url": "https://www.dawiso.com/glossary/large-language-model"
+          },
+          {
+            "claim": "GPT models use subword tokenization known as Byte-Pair Encoding (BPE), and the specific tokenization method varies by LLM.",
+            "source_url": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+          },
+          {
+            "claim": "Generative language models take tokens as input and produce one token as output.",
+            "source_url": "https://bea.stollnitz.com/blog/how-gpt-works-technical"
+          }
+        ],
+        "examples": [
+          "Illustrative example: GPT-3 is cited as an example of an autoregressive language model.",
+          "Illustrative example: The Transformer block is cited as reused in BERT, GPT, and T5.",
+          "Illustrative example: Summarizing and translating are listed by NVIDIA among LLM capabilities."
+        ],
+        "tradeoffs": [
+          "Fact from paper summaries: attention-only Transformers are reported as more parallelizable and requiring significantly less training time than recurrent or convolutional models, with superior translation quality.",
+          "Inference from token evidence: because token count is usually larger than word count, text length in tokens differs from word count and depends on the tokenizer.",
+          "Inference from scale figures: moving from 300 billion tokens for GPT-3 to over 15 trillion for Llama 3 implies substantially larger training data requirements."
+        ],
+        "open_questions": [
+          "How do different LLMs compare in tokenizer and context-window design beyond the BPE example provided?",
+          "How widely do supervised fine-tuning and reinforcement learning from human feedback, described for InstructGPT, apply to current LLMs?"
+        ]
+      },
+      "sources": [
+        {
+          "title": "LLM (Large Language Model) definition | Palmer",
+          "url": "https://palmer-consulting.com/en/llm-large-language-model-definition",
+          "content": "# What is an LLM (Large Language Model)? Definition, operation and uses\n## How does an LLM work?\n1. Transformer architecture  \n   LLMs use an architecture calledTransformer (introduced in 2017 by Google). This approach enables language to be processed in parallel and contextual relationships between words to be modeled using a mechanism called attention.\n2. Training on large corpora  \n   An LLM is trained onmassive data: books, articles, websites, technical documentation, source code.\n<!--THE END-->\n- The aim is to\npredict the next word in a sentence."
+        },
+        {
+          "title": "What are Large Language Models? | NVIDIA Glossary",
+          "url": "https://www.nvidia.com/en-us/glossary/large-language-models",
+          "content": "# Large Language Models Explained\nLarge language models (LLMs) are deep learning algorithms that can recognize, summarize, translate, predict, and generate content using very large datasets.\n\n## What are Large Language Models?\n\nLarge language models largely represent a class of deep learning architectures called transformer networks. A transformer model is a neural network that learns context and meaning by tracking relationships in sequential data, like the words in this sentence. [...] A transformer is made up of multiple transformer blocks, also known as layers. For example, a transformer has self-attention layers, feed-forward layers, and normalization layers, all working together to dec"
+        },
+        {
+          "title": "Transformer Model in AI: Definition | Masai",
+          "url": "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples",
+          "content": "# Transformer Model in AI: Definition and Examples\nA transformer model in AI is a neural network architecture that processes a sequence, such as a sentence, by letting every element look at every other element through self-attention. It was introduced in 2017 and is the architecture behind most large language models, though the transformer itself is the design, not the finished product. [...] \n\n## Key takeaways\n- A transformer is an architecture (a way of wiring a neural network), not a specific product like a chatbot.\n- Its core idea is self-attention: each token weighs how relevant every other token is.\n- The 2017 paper dropped recurrence and convolutions entirely and relied on attention a"
+        },
+        {
+          "title": "What is a large language model (LLM)? Complete guide | Elastic",
+          "url": "https://www.elastic.co/what-is/large-language-models",
+          "content": "# What is a large language model (LLM)?\n## What is a large language model? Definition and key properties\nA large language model is a neural network that uses transformer architecture and stores what it learns in parameters (i.e., the numeric weights that are adjusted during training). Transformer architecture detects dependencies between parts of a sequence regardless of how far apart they sit. That is what lets a model connect a pronoun to a noun several paragraphs earlier. [...] \n## How do LLMs work?\n### What is a transformer model?\nA transformer model is the architecture nearly every modern large language model is built on. It processes data by tokenizing the input and then running mathem"
+        },
+        {
+          "title": "Large Language Model Types, Working, and Examples | Spiceworks - Spiceworks",
+          "url": "https://www.spiceworks.com/tech/artificial-intelligence/articles/what-is-llm",
+          "content": "# What Is a Large Language Model (LLM)? Meaning, Types, Working, and Examples\n## What Is a Large Language Model?\nAt the core of LLMs is a deep learning architecture called a transformer. Transformers consist of multiple layers of self-attention mechanisms, which allow the model to weigh the importance of different words or tokens in a sequence and capture the relationships between them. By incorporating this attention mechanism, LLMs can effectively process and generate text that has contextually relevant and coherent patterns. [...] \n## Types of Large Language Models\n### 1. Autoregressive language models\nExample: GPT-3\n\n### 2. Transformer-based models\n\nTransformers are a type of deep learni"
+        },
+        {
+          "title": "What are OpenAI GPT tokens? | Autosheet",
+          "url": "https://autosheet.com/guides/openai-gpt-tokens",
+          "content": "# What are OpenAI GPT tokens?\n## Tokens are pieces of text\nTokens are the basic unit that OpenAI GPT models use to compute the length of a text and split it into semantic pieces for efficient processing. They are groups of characters, which sometimes align with words, but not always. Small English words can fit into a token, but most of the time, words will need more than one token. Also, there are some tokens to represent punctuation signs or emojis. This is why the tokens count is usually different and larger than word count. [...] \n## How to count tokens in my text?\nThere are several tokenizing algorithms (cl100k\\_base and o200k\\_base are the most popular at the moment) that have differen"
+        },
+        {
+          "title": "What Is a Large Language Model (LLM)? | Dawiso",
+          "url": "https://www.dawiso.com/glossary/large-language-model",
+          "content": "# What Is a Large Language Model (LLM)?\nA large language model (LLM) is a type of artificial intelligence built on a transformer-based neural network, trained on hundreds of billions to trillions of tokens of text to learn statistical patterns in language. OpenAI's GPT-3 was trained on 300 billion tokens in 2020; Meta pretrained Llama 3 on more than 15 trillion in 2024. [...] \n## How LLMs Work\n### Tokens, Attention, and Context Windows\nText is broken into tokens. For English text, OpenAI's rule of thumb is about 0.75 words per token (100 tokens for roughly 75 words); the exact ratio depends on the tokenizer and the language. The model processes tokens through layers of self-attention, which "
+        },
+        {
+          "title": "Large Language Models - How are the OpenAI GPT models trained?",
+          "url": "https://www.linkedin.com/pulse/large-language-models-how-openai-gpt-trained-ananya-ghosh-chowdhury",
+          "content": "# Large Language Models - How are the OpenAI GPT models trained?\nThe process starts with a set of labeler-written prompts and prompts submitted through the OpenAI API, OpenAI collects a dataset of labeler demonstrations of the desired model behavior which they use to fine-tune GPT-3 using supervised learning. Next, a dataset of rankings of model outputs is collected and used to further fine-tune this supervised model using reinforcement learning from human feedback : the resulting models are called InstructGPT. [...] To start with, there is a pretrained language model, a distribution of prompts on which the model is to produce aligned outputs, and a team of trained human labelers , then the "
+        },
+        {
+          "title": "Bea Stollnitz - How GPT models work: for data scientists and ML engineers",
+          "url": "https://bea.stollnitz.com/blog/how-gpt-works-technical",
+          "content": "# How GPT models work: for data scientists and ML engineers\n## How generative language models work\nLet’s start by exploring how generative language models work. The very basic idea is the following: they take tokens as input, and produce one token as output.\n\nThis seems like a fairly straightforward concept, but in order to really understand it, we need to know what a token is.\n\nA token is a chunk of text. In the context of OpenAI GPT models, common and short words typically correspond to a single token, such as the word “We” in the image below. [...] Long and less commonly used words are generally broken up into several tokens. For example the word “anthropomorphizing” in the image below is"
+        },
+        {
+          "title": "Understanding tokens - .NET | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+          "content": "# Understand tokens\n## Turn text into tokens\nBy having a sufficiently large set of training text, tokenization can compile a vocabulary of many thousands of tokens.\n\n## Common tokenization methods\n\nThe specific tokenization method varies by LLM. Common tokenization methods include:\n\nFor example, the GPT models, developed by OpenAI, use a type of subword tokenization that's known as Byte-Pair Encoding (BPE). OpenAI provides a tool to visualize how text will be tokenized."
+        },
+        {
+          "title": "Attention Is All You Need (Vaswani et al., 2017). Paper Breakdown | TheoremPath",
+          "url": "https://theorempath.com/papers/attention-is-all-you-need",
+          "content": "# Attention Is All You Need\n## Overview\nVaswani et al. (2017) replaced the recurrent and convolutional backbone of sequence-to-sequence models with stacked self-attention and position-wise feed-forward layers. The paper reports state-of-the-art BLEU on WMT 2014 English-to-German (28.4) and English-to-French (41.8) at a fraction of the training cost of the strongest prior recurrent and convolutional baselines. [...] What the paper shipped was not just a benchmark result but a reusable block. The same encoder block, dropped into BERT, GPT, T5, and every modern open-weight model, has not changed in structure since 2017. What changed around it: scale, data, training objective, and positional enc"
+        },
+        {
+          "title": "Attention Is All You Need (2017): the paper that introduced the Transformer | Google Museum",
+          "url": "https://gd.eurisko.com.br/museu/en/collection/attention-is-all-you-need-2017",
+          "content": "Research paper · AI and research\n\n# Attention Is All You Need, the Transformer paper (2017)\n\nThe paper by Ashish Vaswani and seven co-authors proposed the Transformer, a neural network architecture based solely on attention mechanisms, without recurrence or convolutions. In English-to-German translation it beat the best results of the time by more than 2 BLEU points; in English-to-French it reached 41.8 BLEU after 3.5 days of training on eight GPUs. [...] \n## Sources\n1. Attention Is All You Need — Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin — arXiv, June 12, 2017. Source primary · accessed November 2, 2026 · look fo"
+        },
+        {
+          "title": "Attention Is All You Need: Transformer Architectures in Neural Networks (2017) - Ashish Vaswani | PaperGate.io",
+          "url": "https://papergate.io/fr/paper/W2963403868/attention-is-all-you-need-transformer-neural-networks",
+          "content": "# Abstract & Executive Summary\nWe propose the Transformer, a model architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.\n\n### Analyze this Paper with Free Academic Tools\n\n## Ready-to-Use Scholarly Citations\n\nAPA 7th Edition:\n\nMLA 9th Edition:\n\nBibTeX Format (.bib): [...] `@article{papergate_w2963403868, title={Attention Is All You Need: Transformer Architectures in Neural Networks}, author={Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones an"
+        },
+        {
+          "title": "Attention Is All You Need — Vaswani 2017: Paper Summary | Thesify",
+          "url": "https://www.thesify.ai/examples/attention-is-all-you-need/summary",
+          "content": "# Attention Is All You Need\n## In short\nThe paper introduces the Transformer, a neural sequence-to-sequence model that uses only attention and no recurrence or convolutions. It shows strong machine translation results and also works well on English constituency parsing while training faster and in a more parallel way than prior models.\n\nResearch question. Can a sequence transduction model based entirely on attention replace recurrent and convolutional architectures while improving translation quality and training efficiency? [...] \n## Main methods\nMethod\n\n> “The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the enco"
+        },
+        {
+          "title": "Review of “Attention Is All You Need” by Ashish Vaswani et al. • reelikklemind",
+          "url": "https://www.reelikklemind.com/posts/review-of--attention-is-all-you-need--by-ashish-vaswani-et-al",
+          "content": "# Review of “Attention Is All You Need” by Ashish Vaswani et al.\nSummary: Vaswani et al.'s groundbreaking paper introduces the Transformer, a novel neural network architecture based entirely on attention mechanisms, dispensing with recurrence and convolutions entirely arxiv.org. The authors demonstrate that this architecture achieves superior results on machine translation tasks while being more parallelizable and requiring significantly less training time than existing models based on recurrent or convolutional networks."
+        }
+      ],
+      "tool_calls": 3,
+      "search_errors": []
+    },
+    "analysis": {
+      "thesis": "Large language models are Transformer-based neural networks that learn through parameters adjusted on very large datasets and generate content token by token, enabling capabilities such as summarizing, translating, predicting, and generating text.",
+      "key_insights": [
+        "LLMs are Transformer neural networks (2017) that store learning in parameters and use self-attention to model context in parallel.",
+        "Training scale has grown from GPT-3's 300 billion tokens (2020) to Llama 3's more than 15 trillion tokens (2024).",
+        "Text is processed as tokens — GPT uses Byte-Pair Encoding, but tokenization varies by model — and generation produces one token at a time.",
+        "Reported advantages include greater parallelizability, less training time, and superior translation quality versus recurrent/convolutional models, enabling tasks like summarizing and translating."
+      ],
+      "outline": [
+        {
+          "heading": "Introduction: What a Large Language Model Is",
+          "points": [
+            "Deep learning algorithms and neural networks using Transformer architecture, trained on very large datasets",
+            "Store what they learn in parameters — numeric weights adjusted during training",
+            "Can recognize, summarize, translate, predict, and generate content"
+          ],
+          "source_urls": [
+            "https://palmer-consulting.com/en/llm-large-language-model-definition",
+            "https://www.nvidia.com/en-us/glossary/large-language-models",
+            "https://www.elastic.co/what-is/large-language-models"
+          ],
+          "target_words": 80
+        },
+        {
+          "heading": "The Transformer Foundation (2017)",
+          "points": [
+            "Introduced in 2017, dropped recurrence and convolutions entirely, relying on self-attention where each token weighs how relevant every other token is",
+            "Enables parallel processing and modeling of contextual relationships; reported as more parallelizable, requiring significantly less training time, with superior translation quality",
+            "Concrete reuse: Transformer block cited in BERT, GPT, and T5; GPT-3 cited as an autoregressive example"
+          ],
+          "source_urls": [
+            "https://palmer-consulting.com/en/llm-large-language-model-definition",
+            "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+          ],
+          "target_words": 130
+        },
+        {
+          "heading": "Training Scale and Stored Knowledge",
+          "points": [
+            "Trained on hundreds of billions to trillions of tokens: GPT-3 on 300 billion tokens in 2020, Meta pretrained Llama 3 on more than 15 trillion tokens in 2024",
+            "Moving from 300 billion to over 15 trillion implies substantially larger training data requirements",
+            "Knowledge is stored in parameters adjusted during training, not retrieved as explicit rules"
+          ],
+          "source_urls": [
+            "https://www.dawiso.com/glossary/large-language-model",
+            "https://www.elastic.co/what-is/large-language-models"
+          ],
+          "target_words": 110
+        },
+        {
+          "heading": "Tokens, Generation, and Capabilities",
+          "points": [
+            "GPT models use subword tokenization known as Byte-Pair Encoding (BPE); the specific tokenization method varies by LLM",
+            "Generative language models take tokens as input and produce one token as output",
+            "Token count is usually larger than word count, so text length in tokens differs from word count and depends on the tokenizer; summarizing and translating are listed capabilities"
+          ],
+          "source_urls": [
+            "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+            "https://bea.stollnitz.com/blog/how-gpt-works-technical",
+            "https://www.nvidia.com/en-us/glossary/large-language-models"
+          ],
+          "target_words": 110
+        },
+        {
+          "heading": "Conclusion and Decision Guide",
+          "points": [
+            "Decision criterion — tokenizer: check tokenization (e.g., BPE vs. other) because token length differs from word count and varies by LLM",
+            "Decision criterion — scale: expect training data in the hundreds of billions to trillions of tokens, with parallelizable attention-only design reducing training time versus recurrent/convolutional models",
+            "Open questions: how LLMs compare in tokenizer/context-window design beyond BPE, and how widely InstructGPT-style fine-tuning and RLHF apply"
+          ],
+          "source_urls": [
+            "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+            "https://www.dawiso.com/glossary/large-language-model",
+            "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+          ],
+          "target_words": 70
+        }
+      ]
+    },
+    "writing": {
+      "title": "Large Language Models Explained: Transformers, Tokens, and Training Scale",
+      "content": "## Introduction: What a Large Language Model Is\n\nA large language model (LLM) is a deep learning algorithm and neural network built on Transformer architecture and trained on very large datasets [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models). It stores what it learns in parameters, the numeric weights adjusted during training [What is a large language model (LLM)? Complete guide | Elastic](https://www.elastic.co/what-is/large-language-models). An LLM can recognize, summarize, translate, predict, and generate content [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models).\n\n## The Transformer Foundation (2017)\n\nThe Transformer was introduced in 2017 and dropped recurrence and convolutions entirely, relying on self-attention, where each token weighs how relevant every other token is [Transformer Model in AI: Definition | Masai](https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples). Self-attention lets the model relate parts of a sequence, enabling parallel processing and modeling of contextual relationships [LLM (Large Language Model) definition | Palmer](https://palmer-consulting.com/en/llm-large-language-model-definition).\n\nPaper summaries report attention-only Transformers as more parallelizable, requiring significantly less training time than recurrent or convolutional models, with superior translation quality, and, as an illustrative example, the Transformer block is cited as reused in BERT, GPT, and T5, with GPT-3 cited as an autoregressive language model (generating token by token) [Transformer Model in AI: Definition | Masai](https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples).\n\n## Training Scale and Stored Knowledge\n\nLLMs are trained on hundreds of billions to trillions of tokens. GPT-3 was trained on 300 billion tokens in 2020, while Meta pretrained Llama 3 on more than 15 trillion tokens in 2024 [What Is a Large Language Model (LLM)? | Dawiso](https://www.dawiso.com/glossary/large-language-model). That jump implies substantially larger training data requirements.\n\nThat learning is stored in parameters, not retrieved as explicit rules. During training, numeric weights are adjusted, and the resulting values carry the learned patterns used for prediction and generation [What is a large language model (LLM)? Complete guide | Elastic](https://www.elastic.co/what-is/large-language-models).\n\n## Tokens, Generation, and Capabilities\n\nText is processed as tokens, not as whole words. GPT models use subword tokenization known as Byte-Pair Encoding (BPE), and the specific tokenization method varies by LLM [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens). Generative language models take tokens as input and produce one token as output [Bea Stollnitz - How GPT models work: for data scientists and ML engineers](https://bea.stollnitz.com/blog/how-gpt-works-technical).\n\nFor a practical check, compare a passage by words and by tokens. Token count is usually larger than word count, so length in tokens differs from word count and depends on the tokenizer [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens). Summarizing and translating are listed among LLM capabilities, alongside recognizing, predicting, and generating content [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models).\n\n## Conclusion and Decision Guide\n\nUse these criteria before choosing or comparing an LLM:\n\n- **Check the tokenizer:** confirm whether it uses BPE or another method, because tokenization varies by LLM and token length differs from word count [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens).\n- **Check the scale:** expect training data in the hundreds of billions to trillions of tokens, and weigh the parallelizable attention-only design reported to reduce training time [What Is a Large Language Model (LLM)? | Dawiso](https://www.dawiso.com/glossary/large-language-model).\n- **Ask:** how do LLMs compare in tokenizer and context-window design beyond BPE, and how widely do InstructGPT-style fine-tuning and reinforcement learning from human feedback apply?",
+      "sources_used": [
+        "https://www.nvidia.com/en-us/glossary/large-language-models",
+        "https://www.elastic.co/what-is/large-language-models",
+        "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples",
+        "https://palmer-consulting.com/en/llm-large-language-model-definition",
+        "https://www.dawiso.com/glossary/large-language-model",
+        "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+        "https://bea.stollnitz.com/blog/how-gpt-works-technical"
+      ]
+    }
+  },
+  "attempts": {
+    "research": [
+      {
+        "number": 1,
+        "output": {
+          "notes": {
+            "key_facts": [
+              {
+                "claim": "LLMs use the Transformer architecture introduced in 2017, which enables parallel processing and modeling of contextual relationships using attention.",
+                "source_url": "https://palmer-consulting.com/en/llm-large-language-model-definition"
+              },
+              {
+                "claim": "Large language models are deep learning algorithms that can recognize, summarize, translate, predict, and generate content using very large datasets.",
+                "source_url": "https://www.nvidia.com/en-us/glossary/large-language-models"
+              },
+              {
+                "claim": "A large language model is a neural network that uses transformer architecture and stores what it learns in parameters, the numeric weights adjusted during training.",
+                "source_url": "https://www.elastic.co/what-is/large-language-models"
+              },
+              {
+                "claim": "The Transformer was introduced in 2017 and dropped recurrence and convolutions entirely, relying on self-attention where each token weighs how relevant every other token is.",
+                "source_url": "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+              },
+              {
+                "claim": "LLMs are trained on hundreds of billions to trillions of tokens, with GPT-3 trained on 300 billion tokens in 2020 and Meta pretrained Llama 3 on more than 15 trillion tokens in 2024.",
+                "source_url": "https://www.dawiso.com/glossary/large-language-model"
+              },
+              {
+                "claim": "GPT models use subword tokenization known as Byte-Pair Encoding (BPE), and the specific tokenization method varies by LLM.",
+                "source_url": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+              },
+              {
+                "claim": "Generative language models take tokens as input and produce one token as output.",
+                "source_url": "https://bea.stollnitz.com/blog/how-gpt-works-technical"
+              }
+            ],
+            "examples": [
+              "Illustrative example: GPT-3 is cited as an example of an autoregressive language model.",
+              "Illustrative example: The Transformer block is cited as reused in BERT, GPT, and T5.",
+              "Illustrative example: Summarizing and translating are listed by NVIDIA among LLM capabilities."
+            ],
+            "tradeoffs": [
+              "Fact from paper summaries: attention-only Transformers are reported as more parallelizable and requiring significantly less training time than recurrent or convolutional models, with superior translation quality.",
+              "Inference from token evidence: because token count is usually larger than word count, text length in tokens differs from word count and depends on the tokenizer.",
+              "Inference from scale figures: moving from 300 billion tokens for GPT-3 to over 15 trillion for Llama 3 implies substantially larger training data requirements."
+            ],
+            "open_questions": [
+              "How do different LLMs compare in tokenizer and context-window design beyond the BPE example provided?",
+              "How widely do supervised fine-tuning and reinforcement learning from human feedback, described for InstructGPT, apply to current LLMs?"
+            ]
+          },
+          "sources": [
+            {
+              "title": "LLM (Large Language Model) definition | Palmer",
+              "url": "https://palmer-consulting.com/en/llm-large-language-model-definition",
+              "content": "# What is an LLM (Large Language Model)? Definition, operation and uses\n## How does an LLM work?\n1. Transformer architecture  \n   LLMs use an architecture calledTransformer (introduced in 2017 by Google). This approach enables language to be processed in parallel and contextual relationships between words to be modeled using a mechanism called attention.\n2. Training on large corpora  \n   An LLM is trained onmassive data: books, articles, websites, technical documentation, source code.\n<!--THE END-->\n- The aim is to\npredict the next word in a sentence."
+            },
+            {
+              "title": "What are Large Language Models? | NVIDIA Glossary",
+              "url": "https://www.nvidia.com/en-us/glossary/large-language-models",
+              "content": "# Large Language Models Explained\nLarge language models (LLMs) are deep learning algorithms that can recognize, summarize, translate, predict, and generate content using very large datasets.\n\n## What are Large Language Models?\n\nLarge language models largely represent a class of deep learning architectures called transformer networks. A transformer model is a neural network that learns context and meaning by tracking relationships in sequential data, like the words in this sentence. [...] A transformer is made up of multiple transformer blocks, also known as layers. For example, a transformer has self-attention layers, feed-forward layers, and normalization layers, all working together to dec"
+            },
+            {
+              "title": "Transformer Model in AI: Definition | Masai",
+              "url": "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples",
+              "content": "# Transformer Model in AI: Definition and Examples\nA transformer model in AI is a neural network architecture that processes a sequence, such as a sentence, by letting every element look at every other element through self-attention. It was introduced in 2017 and is the architecture behind most large language models, though the transformer itself is the design, not the finished product. [...] \n\n## Key takeaways\n- A transformer is an architecture (a way of wiring a neural network), not a specific product like a chatbot.\n- Its core idea is self-attention: each token weighs how relevant every other token is.\n- The 2017 paper dropped recurrence and convolutions entirely and relied on attention a"
+            },
+            {
+              "title": "What is a large language model (LLM)? Complete guide | Elastic",
+              "url": "https://www.elastic.co/what-is/large-language-models",
+              "content": "# What is a large language model (LLM)?\n## What is a large language model? Definition and key properties\nA large language model is a neural network that uses transformer architecture and stores what it learns in parameters (i.e., the numeric weights that are adjusted during training). Transformer architecture detects dependencies between parts of a sequence regardless of how far apart they sit. That is what lets a model connect a pronoun to a noun several paragraphs earlier. [...] \n## How do LLMs work?\n### What is a transformer model?\nA transformer model is the architecture nearly every modern large language model is built on. It processes data by tokenizing the input and then running mathem"
+            },
+            {
+              "title": "Large Language Model Types, Working, and Examples | Spiceworks - Spiceworks",
+              "url": "https://www.spiceworks.com/tech/artificial-intelligence/articles/what-is-llm",
+              "content": "# What Is a Large Language Model (LLM)? Meaning, Types, Working, and Examples\n## What Is a Large Language Model?\nAt the core of LLMs is a deep learning architecture called a transformer. Transformers consist of multiple layers of self-attention mechanisms, which allow the model to weigh the importance of different words or tokens in a sequence and capture the relationships between them. By incorporating this attention mechanism, LLMs can effectively process and generate text that has contextually relevant and coherent patterns. [...] \n## Types of Large Language Models\n### 1. Autoregressive language models\nExample: GPT-3\n\n### 2. Transformer-based models\n\nTransformers are a type of deep learni"
+            },
+            {
+              "title": "What are OpenAI GPT tokens? | Autosheet",
+              "url": "https://autosheet.com/guides/openai-gpt-tokens",
+              "content": "# What are OpenAI GPT tokens?\n## Tokens are pieces of text\nTokens are the basic unit that OpenAI GPT models use to compute the length of a text and split it into semantic pieces for efficient processing. They are groups of characters, which sometimes align with words, but not always. Small English words can fit into a token, but most of the time, words will need more than one token. Also, there are some tokens to represent punctuation signs or emojis. This is why the tokens count is usually different and larger than word count. [...] \n## How to count tokens in my text?\nThere are several tokenizing algorithms (cl100k\\_base and o200k\\_base are the most popular at the moment) that have differen"
+            },
+            {
+              "title": "What Is a Large Language Model (LLM)? | Dawiso",
+              "url": "https://www.dawiso.com/glossary/large-language-model",
+              "content": "# What Is a Large Language Model (LLM)?\nA large language model (LLM) is a type of artificial intelligence built on a transformer-based neural network, trained on hundreds of billions to trillions of tokens of text to learn statistical patterns in language. OpenAI's GPT-3 was trained on 300 billion tokens in 2020; Meta pretrained Llama 3 on more than 15 trillion in 2024. [...] \n## How LLMs Work\n### Tokens, Attention, and Context Windows\nText is broken into tokens. For English text, OpenAI's rule of thumb is about 0.75 words per token (100 tokens for roughly 75 words); the exact ratio depends on the tokenizer and the language. The model processes tokens through layers of self-attention, which "
+            },
+            {
+              "title": "Large Language Models - How are the OpenAI GPT models trained?",
+              "url": "https://www.linkedin.com/pulse/large-language-models-how-openai-gpt-trained-ananya-ghosh-chowdhury",
+              "content": "# Large Language Models - How are the OpenAI GPT models trained?\nThe process starts with a set of labeler-written prompts and prompts submitted through the OpenAI API, OpenAI collects a dataset of labeler demonstrations of the desired model behavior which they use to fine-tune GPT-3 using supervised learning. Next, a dataset of rankings of model outputs is collected and used to further fine-tune this supervised model using reinforcement learning from human feedback : the resulting models are called InstructGPT. [...] To start with, there is a pretrained language model, a distribution of prompts on which the model is to produce aligned outputs, and a team of trained human labelers , then the "
+            },
+            {
+              "title": "Bea Stollnitz - How GPT models work: for data scientists and ML engineers",
+              "url": "https://bea.stollnitz.com/blog/how-gpt-works-technical",
+              "content": "# How GPT models work: for data scientists and ML engineers\n## How generative language models work\nLet’s start by exploring how generative language models work. The very basic idea is the following: they take tokens as input, and produce one token as output.\n\nThis seems like a fairly straightforward concept, but in order to really understand it, we need to know what a token is.\n\nA token is a chunk of text. In the context of OpenAI GPT models, common and short words typically correspond to a single token, such as the word “We” in the image below. [...] Long and less commonly used words are generally broken up into several tokens. For example the word “anthropomorphizing” in the image below is"
+            },
+            {
+              "title": "Understanding tokens - .NET | Microsoft Learn",
+              "url": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+              "content": "# Understand tokens\n## Turn text into tokens\nBy having a sufficiently large set of training text, tokenization can compile a vocabulary of many thousands of tokens.\n\n## Common tokenization methods\n\nThe specific tokenization method varies by LLM. Common tokenization methods include:\n\nFor example, the GPT models, developed by OpenAI, use a type of subword tokenization that's known as Byte-Pair Encoding (BPE). OpenAI provides a tool to visualize how text will be tokenized."
+            },
+            {
+              "title": "Attention Is All You Need (Vaswani et al., 2017). Paper Breakdown | TheoremPath",
+              "url": "https://theorempath.com/papers/attention-is-all-you-need",
+              "content": "# Attention Is All You Need\n## Overview\nVaswani et al. (2017) replaced the recurrent and convolutional backbone of sequence-to-sequence models with stacked self-attention and position-wise feed-forward layers. The paper reports state-of-the-art BLEU on WMT 2014 English-to-German (28.4) and English-to-French (41.8) at a fraction of the training cost of the strongest prior recurrent and convolutional baselines. [...] What the paper shipped was not just a benchmark result but a reusable block. The same encoder block, dropped into BERT, GPT, T5, and every modern open-weight model, has not changed in structure since 2017. What changed around it: scale, data, training objective, and positional enc"
+            },
+            {
+              "title": "Attention Is All You Need (2017): the paper that introduced the Transformer | Google Museum",
+              "url": "https://gd.eurisko.com.br/museu/en/collection/attention-is-all-you-need-2017",
+              "content": "Research paper · AI and research\n\n# Attention Is All You Need, the Transformer paper (2017)\n\nThe paper by Ashish Vaswani and seven co-authors proposed the Transformer, a neural network architecture based solely on attention mechanisms, without recurrence or convolutions. In English-to-German translation it beat the best results of the time by more than 2 BLEU points; in English-to-French it reached 41.8 BLEU after 3.5 days of training on eight GPUs. [...] \n## Sources\n1. Attention Is All You Need — Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin — arXiv, June 12, 2017. Source primary · accessed November 2, 2026 · look fo"
+            },
+            {
+              "title": "Attention Is All You Need: Transformer Architectures in Neural Networks (2017) - Ashish Vaswani | PaperGate.io",
+              "url": "https://papergate.io/fr/paper/W2963403868/attention-is-all-you-need-transformer-neural-networks",
+              "content": "# Abstract & Executive Summary\nWe propose the Transformer, a model architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.\n\n### Analyze this Paper with Free Academic Tools\n\n## Ready-to-Use Scholarly Citations\n\nAPA 7th Edition:\n\nMLA 9th Edition:\n\nBibTeX Format (.bib): [...] `@article{papergate_w2963403868, title={Attention Is All You Need: Transformer Architectures in Neural Networks}, author={Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones an"
+            },
+            {
+              "title": "Attention Is All You Need — Vaswani 2017: Paper Summary | Thesify",
+              "url": "https://www.thesify.ai/examples/attention-is-all-you-need/summary",
+              "content": "# Attention Is All You Need\n## In short\nThe paper introduces the Transformer, a neural sequence-to-sequence model that uses only attention and no recurrence or convolutions. It shows strong machine translation results and also works well on English constituency parsing while training faster and in a more parallel way than prior models.\n\nResearch question. Can a sequence transduction model based entirely on attention replace recurrent and convolutional architectures while improving translation quality and training efficiency? [...] \n## Main methods\nMethod\n\n> “The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the enco"
+            },
+            {
+              "title": "Review of “Attention Is All You Need” by Ashish Vaswani et al. • reelikklemind",
+              "url": "https://www.reelikklemind.com/posts/review-of--attention-is-all-you-need--by-ashish-vaswani-et-al",
+              "content": "# Review of “Attention Is All You Need” by Ashish Vaswani et al.\nSummary: Vaswani et al.'s groundbreaking paper introduces the Transformer, a novel neural network architecture based entirely on attention mechanisms, dispensing with recurrence and convolutions entirely arxiv.org. The authors demonstrate that this architecture achieves superior results on machine translation tasks while being more parallelizable and requiring significantly less training time than existing models based on recurrent or convolutional networks."
+            }
+          ],
+          "tool_calls": 3,
+          "search_errors": []
+        },
+        "depends_on": {},
+        "score": 84,
+        "approved": true,
+        "feedback": "Research is relevant and sufficiently covers definition, Transformer architecture, parameters, training scale, tokenization, token-by-token generation, capabilities, tradeoffs, and open questions for an introductory LLM explainer (relevance 23/25, coverage 21/25). Evidence discipline is good: all 7 key facts carry source URLs, while examples, inferences, and open questions are explicitly labeled rather than asserted as facts (evidence 22/25). Source quality is mixed (18/25): NVIDIA, Elastic, and Microsoft Learn are stronger, but central Transformer/scale claims rely on blogs/glossaries and secondary paper summaries with no primary paper among the used sources. This limits authority but does not leave a central claim unsupported within the provided artifacts; no external verification is claimed.",
+        "blocking_issues": []
+      }
+    ],
+    "analysis": [
+      {
+        "number": 1,
+        "output": {
+          "thesis": "Large language models are Transformer-based neural networks that learn through parameters adjusted on very large datasets and generate content token by token, enabling capabilities such as summarizing, translating, predicting, and generating text.",
+          "key_insights": [
+            "LLMs are Transformer neural networks (2017) that store learning in parameters and use self-attention to model context in parallel.",
+            "Training scale has grown from GPT-3's 300 billion tokens (2020) to Llama 3's more than 15 trillion tokens (2024).",
+            "Text is processed as tokens — GPT uses Byte-Pair Encoding, but tokenization varies by model — and generation produces one token at a time.",
+            "Reported advantages include greater parallelizability, less training time, and superior translation quality versus recurrent/convolutional models, enabling tasks like summarizing and translating."
+          ],
+          "outline": [
+            {
+              "heading": "Introduction: What a Large Language Model Is",
+              "points": [
+                "Deep learning algorithms and neural networks using Transformer architecture, trained on very large datasets",
+                "Store what they learn in parameters — numeric weights adjusted during training",
+                "Can recognize, summarize, translate, predict, and generate content"
+              ],
+              "source_urls": [
+                "https://palmer-consulting.com/en/llm-large-language-model-definition",
+                "https://www.nvidia.com/en-us/glossary/large-language-models",
+                "https://www.elastic.co/what-is/large-language-models"
+              ],
+              "target_words": 80
+            },
+            {
+              "heading": "The Transformer Foundation (2017)",
+              "points": [
+                "Introduced in 2017, dropped recurrence and convolutions entirely, relying on self-attention where each token weighs how relevant every other token is",
+                "Enables parallel processing and modeling of contextual relationships; reported as more parallelizable, requiring significantly less training time, with superior translation quality",
+                "Concrete reuse: Transformer block cited in BERT, GPT, and T5; GPT-3 cited as an autoregressive example"
+              ],
+              "source_urls": [
+                "https://palmer-consulting.com/en/llm-large-language-model-definition",
+                "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+              ],
+              "target_words": 130
+            },
+            {
+              "heading": "Training Scale and Stored Knowledge",
+              "points": [
+                "Trained on hundreds of billions to trillions of tokens: GPT-3 on 300 billion tokens in 2020, Meta pretrained Llama 3 on more than 15 trillion tokens in 2024",
+                "Moving from 300 billion to over 15 trillion implies substantially larger training data requirements",
+                "Knowledge is stored in parameters adjusted during training, not retrieved as explicit rules"
+              ],
+              "source_urls": [
+                "https://www.dawiso.com/glossary/large-language-model",
+                "https://www.elastic.co/what-is/large-language-models"
+              ],
+              "target_words": 110
+            },
+            {
+              "heading": "Tokens, Generation, and Capabilities",
+              "points": [
+                "GPT models use subword tokenization known as Byte-Pair Encoding (BPE); the specific tokenization method varies by LLM",
+                "Generative language models take tokens as input and produce one token as output",
+                "Token count is usually larger than word count, so text length in tokens differs from word count and depends on the tokenizer; summarizing and translating are listed capabilities"
+              ],
+              "source_urls": [
+                "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+                "https://bea.stollnitz.com/blog/how-gpt-works-technical",
+                "https://www.nvidia.com/en-us/glossary/large-language-models"
+              ],
+              "target_words": 110
+            },
+            {
+              "heading": "Conclusion and Decision Guide",
+              "points": [
+                "Decision criterion — tokenizer: check tokenization (e.g., BPE vs. other) because token length differs from word count and varies by LLM",
+                "Decision criterion — scale: expect training data in the hundreds of billions to trillions of tokens, with parallelizable attention-only design reducing training time versus recurrent/convolutional models",
+                "Open questions: how LLMs compare in tokenizer/context-window design beyond BPE, and how widely InstructGPT-style fine-tuning and RLHF apply"
+              ],
+              "source_urls": [
+                "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+                "https://www.dawiso.com/glossary/large-language-model",
+                "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples"
+              ],
+              "target_words": 70
+            }
+          ]
+        },
+        "depends_on": {
+          "research": 1
+        },
+        "score": 90,
+        "approved": true,
+        "feedback": "Analysis has a logical progression from definition to Transformer foundation, training scale, tokens/generation, and a decision-oriented conclusion (logical structure 33/35). Coverage maps the research key facts, illustrative examples, tradeoffs, and both open questions into the outline (coverage 28/30). Consistency is high: thesis and section points trace to research, all outline source URLs appear in the research sources, and outline target words sum to 500 with Python count 500 within the 450-550 range (consistency 29/35). Minor non-blocking note: 'not retrieved as explicit rules' is an interpretive gloss on the parameters claim, and the decision criteria are synthesis rather than new facts.",
+        "blocking_issues": []
+      }
+    ],
+    "writing": [
+      {
+        "number": 1,
+        "output": {
+          "title": "Large Language Models Explained: Transformers, Tokens, and Training Scale",
+          "content": "## Introduction: What a Large Language Model Is\n\nA large language model (LLM) is a deep learning algorithm and neural network built on Transformer architecture and trained on very large datasets [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models). It stores what it learns in parameters, the numeric weights adjusted during training [What is a large language model (LLM)? Complete guide | Elastic](https://www.elastic.co/what-is/large-language-models). An LLM can recognize, summarize, translate, predict, and generate content [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models).\n\n## The Transformer Foundation (2017)\n\nThe Transformer was introduced in 2017 and dropped recurrence and convolutions entirely, relying on self-attention, where each token weighs how relevant every other token is [Transformer Model in AI: Definition | Masai](https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples). Self-attention lets the model relate parts of a sequence, enabling parallel processing and modeling of contextual relationships [LLM (Large Language Model) definition | Palmer](https://palmer-consulting.com/en/llm-large-language-model-definition).\n\nPaper summaries report attention-only Transformers as more parallelizable, requiring significantly less training time than recurrent or convolutional models, with superior translation quality, and, as an illustrative example, the Transformer block is cited as reused in BERT, GPT, and T5, with GPT-3 cited as an autoregressive language model (generating token by token) [Transformer Model in AI: Definition | Masai](https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples).\n\n## Training Scale and Stored Knowledge\n\nLLMs are trained on hundreds of billions to trillions of tokens. GPT-3 was trained on 300 billion tokens in 2020, while Meta pretrained Llama 3 on more than 15 trillion tokens in 2024 [What Is a Large Language Model (LLM)? | Dawiso](https://www.dawiso.com/glossary/large-language-model). That jump implies substantially larger training data requirements.\n\nThat learning is stored in parameters, not retrieved as explicit rules. During training, numeric weights are adjusted, and the resulting values carry the learned patterns used for prediction and generation [What is a large language model (LLM)? Complete guide | Elastic](https://www.elastic.co/what-is/large-language-models).\n\n## Tokens, Generation, and Capabilities\n\nText is processed as tokens, not as whole words. GPT models use subword tokenization known as Byte-Pair Encoding (BPE), and the specific tokenization method varies by LLM [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens). Generative language models take tokens as input and produce one token as output [Bea Stollnitz - How GPT models work: for data scientists and ML engineers](https://bea.stollnitz.com/blog/how-gpt-works-technical).\n\nFor a practical check, compare a passage by words and by tokens. Token count is usually larger than word count, so length in tokens differs from word count and depends on the tokenizer [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens). Summarizing and translating are listed among LLM capabilities, alongside recognizing, predicting, and generating content [What are Large Language Models? | NVIDIA Glossary](https://www.nvidia.com/en-us/glossary/large-language-models).\n\n## Conclusion and Decision Guide\n\nUse these criteria before choosing or comparing an LLM:\n\n- **Check the tokenizer:** confirm whether it uses BPE or another method, because tokenization varies by LLM and token length differs from word count [Understanding tokens - .NET | Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens).\n- **Check the scale:** expect training data in the hundreds of billions to trillions of tokens, and weigh the parallelizable attention-only design reported to reduce training time [What Is a Large Language Model (LLM)? | Dawiso](https://www.dawiso.com/glossary/large-language-model).\n- **Ask:** how do LLMs compare in tokenizer and context-window design beyond BPE, and how widely do InstructGPT-style fine-tuning and reinforcement learning from human feedback apply?",
+          "sources_used": [
+            "https://www.nvidia.com/en-us/glossary/large-language-models",
+            "https://www.elastic.co/what-is/large-language-models",
+            "https://www.masaischool.com/blog/what-is-a-transformer-model-definition-examples",
+            "https://palmer-consulting.com/en/llm-large-language-model-definition",
+            "https://www.dawiso.com/glossary/large-language-model",
+            "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens",
+            "https://bea.stollnitz.com/blog/how-gpt-works-technical"
+          ]
+        },
+        "depends_on": {
+          "research": 1,
+          "analysis": 1
+        },
+        "score": 89,
+        "approved": true,
+        "feedback": "Writing is clear, follows all five outline headings and points, and Python word count 506 is within the 450-550 range (clarity 22/25, accuracy 22/25, outline adherence 23/25, length/format 25/25). Central claims are cited to the matching research URLs for NVIDIA capabilities, Elastic parameters, Masai/Palmer Transformer claims, Dawiso scale figures, Microsoft BPE/token-length, and Bea Stollnitz one-token output. Minor non-blocking citation tightening: the conclusion's Dawiso citation supports scale but not the parallelizable/training-time clause, which traces upstream to the Masai/paper-summary tradeoff; split or add that citation. The Transformer examples/tradeoffs likewise inherit weak upstream URL specificity from research/analysis, but writing handles them as reported/illustrative and does not overstate them.",
+        "blocking_issues": []
+      }
+    ]
+  }
+}

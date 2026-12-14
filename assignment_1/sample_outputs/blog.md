@@ -1,0 +1,19 @@
+# When to Use a Multi-Agent Workflow
+
+## Introduction
+Multi-agent workflows are systems where multiple agents collaborate to complete tasks that can be divided into independent components. This approach is increasingly relevant in modern business processes, particularly as organizations face complex challenges that require diverse skill sets and efficient task management. The thesis of this discussion is that multi-agent workflows are most effective for complex, parallelizable tasks, while single-agent workflows are better suited for simpler, linear tasks.
+
+## When to Use Multi-Agent Workflows
+Multi-agent workflows shine in scenarios where tasks can be split into independent, parallelizable pieces. For example, consider a market research project where different agents can research various sources simultaneously before synthesizing the findings. Similarly, multi-dimensional data analysis can benefit from having different agents work on separate datasets concurrently, enhancing efficiency and depth of analysis.
+
+These workflows are particularly beneficial for complex tasks that involve multiple domains or teams. For instance, a project requiring collaboration between legal, finance, and operations teams can leverage specialized agents for each domain, ensuring that the right expertise is applied at each stage. Additionally, when a task requires various tools and integrations—such as CRM systems, data warehouses, and ticketing systems—multi-agent workflows can streamline the process by allowing agents to focus on their specific roles without being bogged down by unrelated tasks.
+
+Moreover, situations where independent review or specialized skills are necessary justify the use of multi-agent systems. For example, if one agent is responsible for drafting a document while another reviews it for compliance, this separation can lead to higher quality outputs and reduce the likelihood of errors. As noted in [Tencent Cloud](https://www.tencentcloud.com/techpedia/147430) and [StackAI](https://www.stack-ai.com/insights/how-to-build-a-multi-agent-workflow-for-complex-business-processes), these workflows are ideal when tasks can be executed concurrently and require distinct skill sets.
+
+## Limitations and Trade-offs of Multi-Agent Workflows
+Despite their advantages, multi-agent workflows come with inherent limitations and trade-offs. One significant drawback is the coordination overhead they introduce. Managing multiple agents requires careful orchestration, which can complicate the workflow and lead to increased latency. As highlighted by [Accelerated Logic AI](https://acceleratedlogicai.com/blog/multi-agent-ai-systems-explained), this complexity can detract from the overall efficiency of the system.
+
+In contrast, single-agent workflows are simpler, cheaper, and easier to debug. They are particularly effective for straightforward tasks where each step depends heavily on the previous one, such as basic data entry or format conversion. In these cases, the benefits of a multi-agent system may not outweigh the costs, especially when strict latency and cost constraints are present. According to [Impleko](https://www.impleko.ai/blogs/multi-agent-or-single-agent-which-fits-your-workflow), single-agent systems are often the better choice when tasks are simple and deterministic.
+
+## Conclusion
+In summary, multi-agent workflows offer significant benefits for complex, parallelizable tasks that require diverse skill sets and independent iterations. However, they also introduce coordination challenges and may not be suitable for simpler tasks. When deciding between single-agent and multi-agent systems, organizations should carefully consider the complexity of the tasks at hand and the specific requirements of their workflows. By assessing these factors, businesses can choose the most effective approach to optimize their processes and achieve their goals.

@@ -1,0 +1,127 @@
+{
+  "status": "best_effort",
+  "topic": "AI affected sectors",
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "supervisor_provider": "openrouter",
+  "supervisor_model": "meta/muse-ember-1.1:free",
+  "word_count": 606,
+  "selected": {
+    "research": 2,
+    "analysis": 2,
+    "writing": 2
+  },
+  "review_counts": {
+    "research": 2,
+    "analysis": 2,
+    "writing": 2
+  },
+  "usage": {
+    "llm_calls": 16,
+    "search_calls": 6,
+    "input_tokens": 74145,
+    "output_tokens": 37825,
+    "total_tokens": 111970
+  },
+  "stages": {
+    "research": [
+      {
+        "number": 1,
+        "depends_on": {},
+        "score": 58,
+        "approved": false,
+        "feedback": "Relevance is strong and exposure/wage/adoption topics are on-topic, but coverage, evidence and source quality are weak (approx. relevance 20/25, coverage 17/25, evidence 11/25, source quality 10/25). Several central claims rely on non-primary sources in the artifacts: Goldman Sachs 300M jobs via an Instagram popular page, McKinsey $1.1T value via Authority Journal, and the 88% adoption claim via Substack despite a McKinsey PDF being listed. Sector coverage beyond a ranking list is thin, and the tradeoff claim about higher premiums in lower-exposure sectors has no supporting key fact. Revision: replace Instagram/Substack/Authority Journal citations with primary PwC, McKinsey and Goldman Sachs report URLs that directly support each claim; add sector-specific evidence for healthcare, manufacturing, energy/utilities and consumer markets or narrow the claims; provide evidence for the lower-exposure premium tradeoff or remove it; keep the Goldman M&A 38% example clearly quarantined as illustrative and do not present it as evidence; prune low-quality padding sources.; Goldman Sachs 300 million jobs claim sourced only to https://www.instagram.com/popular/most-ai-exposed-industries-goldman-sachs-mckinsey, no primary report in sources; McKinsey $1.1 trillion financial-services claim sourced only to Authority Journal secondary coverage, not a primary McKinsey source; 88% adoption / one-third at scale claim sourced to Substack rather than the primary McKinsey PDF; Illustrative Goldman Sachs 38% M&A example sourced to Authority Journal with no verifiable primary evidence in artifacts; Unsupported tradeoff claim that lower-exposure sectors see higher wage premiums, with no key fact or numbers; Coverage gaps: no substantive sector-level evidence beyond ranking for most sectors; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Goldman Sachs 300 million jobs claim sourced only to https://www.instagram.com/popular/most-ai-exposed-industries-goldman-sachs-mckinsey, no primary report in sources",
+          "McKinsey $1.1 trillion financial-services claim sourced only to Authority Journal secondary coverage, not a primary McKinsey source",
+          "88% adoption / one-third at scale claim sourced to Substack rather than the primary McKinsey PDF",
+          "Illustrative Goldman Sachs 38% M&A example sourced to Authority Journal with no verifiable primary evidence in artifacts",
+          "Unsupported tradeoff claim that lower-exposure sectors see higher wage premiums, with no key fact or numbers",
+          "Coverage gaps: no substantive sector-level evidence beyond ranking for most sectors"
+        ]
+      },
+      {
+        "number": 2,
+        "depends_on": {},
+        "score": 71,
+        "approved": false,
+        "feedback": "Score 71/100: Relevance 21/25, Coverage 17/25, Evidence 18/25, Source quality 15/25 — below the 80 threshold. The notes are on-topic for AI-affected sectors and the 8 key_facts are mostly traceable to McKinsey/PwC/Goldman URLs in the artifacts, with internally consistent ranking and wage-premium figures. However, coverage is uneven beyond the overall PwC ranking and Financial/Professional Services wage premiums, one example contains an unsupported specific statistic, tradeoffs introduce untraceable figures, and the sources list is poorly curated. Revision: 1) Remove or replace the Goldman M&A 38% example with a sourced example tied to a key_fact source_url, or delete the statistic. 2) Prune sources to primary/reputable sources, remove Instagram, LinkedIn, SciHub101, Authority Journal, Substack/Slideshare and duplicates, and prefer an official/archival Goldman source over the Squarespace host. 3) Add sourced key_facts for under-covered sectors (Health, Manufacturing, Consumer Markets, Energy/Utilities/Resources) on impact/displacement/augmentation, not only ranking. 4) Move the PwC UK and PwC NZ tradeoff claims (-18% vs +15% skills change) into key_facts with direct source_urls or remove the numbers. 5) Clarify the McKinsey scaling vs enterprise-wide transformation wording within the notes to avoid apparent contradiction.; Unsupported illustrative example: Goldman Sachs M&A due diligence 'cutting deal preparation cycles by 38%' is explicitly noted as having no primary source in evidence and has no corresponding key_fact source_url.; Poor source quality/curation: sources list includes Instagram popular pages, a LinkedIn post, SciHub101, Authority Journal, Substack/Slideshare and duplicate entries; the Goldman Sachs PDF is hosted on a third-party Squarespace domain rather than an official source.; Missing essential sector coverage: beyond the overall PwC exposure ranking and wage premiums for Financial Services and Professional Services, there are no sourced key_facts on sector-specific impacts for Health, Manufacturing, Consumer Markets, and Energy/Utilities/Resources.; Untraceable tradeoff claims: PwC UK press-release wording and PwC NZ -18% Energy/Utilities vs +15% Health Industries skills figures appear only in tradeoffs without corresponding key_fact source_urls.; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Unsupported illustrative example: Goldman Sachs M&A due diligence 'cutting deal preparation cycles by 38%' is explicitly noted as having no primary source in evidence and has no corresponding key_fact source_url.",
+          "Poor source quality/curation: sources list includes Instagram popular pages, a LinkedIn post, SciHub101, Authority Journal, Substack/Slideshare and duplicate entries; the Goldman Sachs PDF is hosted on a third-party Squarespace domain rather than an official source.",
+          "Missing essential sector coverage: beyond the overall PwC exposure ranking and wage premiums for Financial Services and Professional Services, there are no sourced key_facts on sector-specific impacts for Health, Manufacturing, Consumer Markets, and Energy/Utilities/Resources.",
+          "Untraceable tradeoff claims: PwC UK press-release wording and PwC NZ -18% Energy/Utilities vs +15% Health Industries skills figures appear only in tradeoffs without corresponding key_fact source_urls."
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "number": 1,
+        "depends_on": {
+          "research": 1
+        },
+        "score": 68,
+        "approved": false,
+        "feedback": "Logical structure is clear and the outline totals 500 words by the authoritative Python count (80+120+120+100+80), with logical progression from exposure to adoption to wages to decision guide (approx. structure 28/35, coverage 22/30, consistency 18/35). However, consistency with research fails: the analysis amplifies upstream weak-source claims as established insights, elevates research's /Illustrative/ Goldman Sachs 38% example into a proven-ROI decision criterion without the illustrative caveat, and introduces an unsupported quantification that pilot stagnation leaves >60% of value uncaptured, which is not in research key facts. Revision: restore the illustrative caveat or remove the 38% example as evidence; delete or properly source the >60% claim; flag source limitations for Instagram/Substack/Authority Journal claims inherited from research instead of repeating them as settled facts; add source_urls and evidence for the Energy/Consumer Markets premium point or remove it; ensure every outline point maps to a research key fact.; Treats /Illustrative/ Goldman Sachs 38% cycle-time reduction as proven ROI evidence, stripping the illustrative label from research; Invents/unsupported >60% of potential value uncaptured claim not present in research key facts; Repeats weak-source central claims (Instagram Goldman Sachs, Authority Journal $1.1T, Substack 88%) without caveats; Repeats lower-exposure sector higher-premium claim without supporting research evidence or source_url for that point; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Treats /Illustrative/ Goldman Sachs 38% cycle-time reduction as proven ROI evidence, stripping the illustrative label from research",
+          "Invents/unsupported >60% of potential value uncaptured claim not present in research key facts",
+          "Repeats weak-source central claims (Instagram Goldman Sachs, Authority Journal $1.1T, Substack 88%) without caveats",
+          "Repeats lower-exposure sector higher-premium claim without supporting research evidence or source_url for that point"
+        ]
+      },
+      {
+        "number": 2,
+        "depends_on": {
+          "research": 2
+        },
+        "score": 74,
+        "approved": false,
+        "feedback": "Logical structure 27/35, coverage 25/30, consistency with research 23/35. Length passes: outline targets sum to 500 and python_word_counts.analysis is 500, within 450-550, and cited URLs match the research artifact with no invented links. The five-section flow is generally logical and most key facts are used accurately. However, the central thesis synthesis contradicts the research inputs it is meant to use: research gives wage premiums only for Financial Services (53%) and Professional Services (67%), provides no TMT/Healthcare wage-premium data, and its tradeoff states lower-exposure sectors see higher premiums due to scarce skills, which the analysis itself repeats in key insight 5. The thesis also conflates distinct metrics by grouping Healthcare with the highest PwC exposure despite Health Industries ranking 5th, behind Government/Public Sector in 4th, while McKinsey agent-use leadership is a separate metric. Minor distortions include adding 'over a decade' to the 7% GDP claim and strengthening 'have begun scaling' to 'achieve enterprise-scale deployment'. Coverage also omits relevant Goldman exposure detail (two-thirds of US occupations exposed to some degree, 18% of work globally potentially automatable). Revision: rewrite the thesis to separate PwC exposure ranking, McKinsey adoption/agent use, and wage premiums; remove or qualify the unsupported highest-premium claim for TMT/Healthcare and align it with the lower-exposure scarcity tradeoff; place Healthcare correctly at 5th for exposure while noting agent use separately; correct the Goldman GDP/productivity timeframes; restore 'begun scaling' wording; and add the omitted Goldman exposure figures or explicitly justify exclusion. Ensure the Decision Guide follows the corrected thesis.; Unsupported/contradictory central thesis claim: 'highest exposure and wage premiums concentrated in Financial Services, Professional Services, and TMT/Healthcare' - no TMT/Healthcare wage premium in research, and research tradeoff says lower-exposure sectors have higher premiums, contradicting the thesis and key insight 5.; Metric conflation and ranking inconsistency: Healthcare grouped as highest exposure despite PwC ranking Health Industries 5th; McKinsey agent-use reporting is conflated with PwC Exposure Index ranking.; Goldman Sachs timeframe distortion in outline: '7% GDP uplift potential over a decade' versus research wording that 7% is an eventual annual GDP increase and the 10-year period applies to US productivity growth.; Scaling claim overstated: 'only one-third scale/achieve enterprise-wide' versus research 'only approximately one-third have begun scaling AI programs enterprise-wide'.; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Unsupported/contradictory central thesis claim: 'highest exposure and wage premiums concentrated in Financial Services, Professional Services, and TMT/Healthcare' - no TMT/Healthcare wage premium in research, and research tradeoff says lower-exposure sectors have higher premiums, contradicting the thesis and key insight 5.",
+          "Metric conflation and ranking inconsistency: Healthcare grouped as highest exposure despite PwC ranking Health Industries 5th; McKinsey agent-use reporting is conflated with PwC Exposure Index ranking.",
+          "Goldman Sachs timeframe distortion in outline: '7% GDP uplift potential over a decade' versus research wording that 7% is an eventual annual GDP increase and the 10-year period applies to US productivity growth.",
+          "Scaling claim overstated: 'only one-third scale/achieve enterprise-wide' versus research 'only approximately one-third have begun scaling AI programs enterprise-wide'."
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "number": 1,
+        "depends_on": {
+          "research": 1,
+          "analysis": 1
+        },
+        "score": 72,
+        "approved": false,
+        "feedback": "Clarity, outline adherence and format are strong: headings match the analysis outline, content follows the outline points, and length is 537 words by the authoritative Python count, within the 450-550 range (approx. clarity 22/25, accuracy 13/25, outline adherence 22/25, length/format 15/25 adjusted for citation format). Accuracy fails, partly inherited from upstream research/analysis but worsened by this stage's handling: the draft presents the /Illustrative/ Goldman Sachs 38% example as a concrete proof point, repeats the uncited >60% value-uncaptured claim, and presents $1.1T and 300M jobs claims from weak sources as established facts. Revision: restore illustrative/hypothetical framing or remove the 38% example; remove or cite the >60% claim; qualify or remove claims dependent on Instagram/Authority Journal/Substack sources until primary sources are supplied in research/analysis; ensure every quantitative claim in the blog has a direct citation matching the outline source_urls.; Presents illustrative Goldman Sachs 38% M&A result as concrete proof point without illustrative caveat; Repeats unsupported >60% potential value uncaptured claim with no citation in text; Presents $1.1 trillion and 300 million jobs central claims based on weak upstream sources as established facts; Accuracy depends on upstream unsupported claims that were not flagged or qualified in writing; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Presents illustrative Goldman Sachs 38% M&A result as concrete proof point without illustrative caveat",
+          "Repeats unsupported >60% potential value uncaptured claim with no citation in text",
+          "Presents $1.1 trillion and 300 million jobs central claims based on weak upstream sources as established facts",
+          "Accuracy depends on upstream unsupported claims that were not flagged or qualified in writing"
+        ]
+      },
+      {
+        "number": 2,
+        "depends_on": {
+          "research": 2,
+          "analysis": 2
+        },
+        "score": 70,
+        "approved": false,
+        "feedback": "Writing rubric: clarity 21/25, accuracy 21/25, outline adherence 20/25, length/format 8/25. Strengths: clear markdown structure, all five outline headings in order, and central claims trace to the research/analysis inputs (88%/78%/one-third scaling, 300M jobs/7% GDP/1.5pp, PwC exposure ranking, 53% and 67% wage premiums, -18%/+15% skills figures) with no invented URLs. The upstream outline was correctly sized at 500 words, so the length failure is in writing execution, not inherited. Issues: authoritative Python count is 606 words, exceeding the 550 maximum and 500 target; dense citation strings and the extra Sources list add length; the Goldman Sachs link anchor names Engatica while pointing to the PDF URL; Decision Guide items 2 and 4 add elaborations ('refreshing models regularly', 'timing for investment in automation versus augmentation') beyond the outline points. Revision: cut at least 56 words, ideally to 490-520 words total by tightening the Exposure ranking sentence, Wage Premiums evidence sentence, and Decision Guide elaborations while preserving all headings, points, and citations; fix the Goldman anchor text to match its URL; recount using the same Python method and confirm 450-550 before resubmitting.; Word count 606 exceeds the maximum of 550 words (target 500, range 450-550) per authoritative Python count; Word count 606 is outside 450–550.; Improve quality against the rubric.",
+        "blocking_issues": [
+          "Word count 606 exceeds the maximum of 550 words (target 500, range 450-550) per authoritative Python count",
+          "Word count 606 is outside 450–550."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "research: using best-effort attempt 2 (score 71).",
+    "analysis: using best-effort attempt 2 (score 74).",
+    "writing: using best-effort attempt 2 (score 70)."
+  ]
+}

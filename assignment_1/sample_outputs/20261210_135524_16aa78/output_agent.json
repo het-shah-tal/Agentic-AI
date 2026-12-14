@@ -1,0 +1,144 @@
+{
+  "selected": {},
+  "selected_outputs": {},
+  "attempts": {
+    "research": [
+      {
+        "number": 1,
+        "output": {
+          "notes": {
+            "key_facts": [
+              {
+                "claim": "Goldman Sachs rated AI impact on administrative work at 46%, legal work at 44%, and architecture & engineering at 37% (scale 0-100) in its March 2023 analysis.",
+                "source_url": "https://aiaccelera.com/how-will-ai-impact-your-industry"
+              },
+              {
+                "claim": "Healthcare, finance, military, and retail are among the sectors rapidly adopting AI to enhance operations and decision‑making, according to a 2023 industry report.",
+                "source_url": "https://finance.yahoo.com/news/global-artificial-intelligence-ai-industry-110300059.html"
+              },
+              {
+                "claim": "IT & telecommunications lead AI adoption at 29.5%, closely followed by the legal sector at 29.2%, while hospitality, health, and retail show lower current adoption but high future potential.",
+                "source_url": "https://www.linkedin.com/pulse/mapping-ai-landscape-arabyais-state-2023-report-araby-ai-8spzf"
+              },
+              {
+                "claim": "AI can improve productivity by automating white‑collar tasks and enhancing customer service, marketing, sales, and advertising, and may reshape coding, gaming, and entertainment for firms like Disney, Netflix, Amazon, and Apple.",
+                "source_url": "https://elements.visualcapitalist.com/wp-content/uploads/2023/08/Ai_Industry_Report_2023.pdf"
+              },
+              {
+                "claim": "The World Economic Forum estimates that up to 1.1 billion jobs could be transformed by technology over the next decade, and 86% of businesses expect AI to affect their operations by 2030.",
+                "source_url": "https://the1014.co.nz/wef-ai-global-employment"
+              },
+              {
+                "claim": "McKinsey’s 2023 chart shows office‑support roles are 87% impacted by generative AI, production work 82%, and food services 78%, while health‑related occupations see the least impact (34‑43%).",
+                "source_url": "https://www.mckinsey.com/featured-insights/2023-year-in-review/2023-the-year-in-charts"
+              },
+              {
+                "claim": "Tech companies could capture up to 9% of global industry revenue from generative AI, with banking potentially gaining 5% and pharmaceuticals also seeing notable value.",
+                "source_url": "https://www.aiia-ai.org/h-nd-32.html"
+              }
+            ],
+            "examples": [
+              "In the legal sector, AI tools are used for data analysis, case management, and legal research, reflecting a 29.2% adoption rate (Araby.AI report).",
+              "Office‑support staff experience the highest generative‑AI impact (87%), indicating automation of clerical tasks such as scheduling and document drafting (McKinsey chart).",
+              "Entertainment giants like Disney and Netflix are poised to invest heavily in generative AI for video and streaming content creation (Visual Capitalist report)."
+            ],
+            "tradeoffs": [
+              "Productivity gains from AI automation can boost revenue (e.g., up to 9% for tech firms) but also risk large‑scale job transformation, with 1.1 billion roles potentially altered.",
+              "Sectors with high current adoption (IT, legal) reap immediate efficiency benefits, while lower‑adoption sectors (hospitality, health) face a trade‑off between delayed ROI and high future upside."
+            ],
+            "open_questions": [
+              "How will moderate‑impact sectors such as architecture and engineering (37% score) evolve their workflows as AI capabilities mature?",
+              "What governance frameworks are needed to balance AI‑driven productivity with the displacement of white‑collar occupations?"
+            ]
+          },
+          "sources": [
+            {
+              "title": "How will AI impact your industry? - AI Accelera",
+              "url": "https://aiaccelera.com/how-will-ai-impact-your-industry",
+              "content": "# How will AI impact your industry?\nGoldman Sachs, one of the world’s leading investment banks, published a detailed analysis in March 2023 of the expected impact of Artificial Intelligence on various business sectors. The forecasts from this report, which rated the level of AI impact on each sector on a scale from 0 to 100, are as follows:\n\n### Sectors with high impact.\n\n– Administrative work with a score of 46%.\n\n– Legal work with a score of 44%.\n\n– Architecture and engineering with a score of 37%."
+            },
+            {
+              "title": "Global Artificial Intelligence (AI) Industry Report 2023-2026: Economic Impact of AI, Productivity Gains from AI, Increase in Consumer Demand, Job Loss or New Job Opportunities",
+              "url": "https://finance.yahoo.com/news/global-artificial-intelligence-ai-industry-110300059.html",
+              "content": "Multiple sectors have been rapidly adopting AI technologies to enhance their operations and decision-making processes. Industries such as healthcare, finance, military, and retail have all shown significant interest and investment in AI applications.\n\nWhile North America remains a prominent market for AI, with the United States being a key contributor to the industry, Europe and the Asia Pacific region have also witnessed substantial growth and adoption of AI technologies. [...] Looking ahead, the global AI market is expected to continue its upward trajectory, driven by many emerging technologies. Moreover, the market outlook highlights the potential for AI to reshape industries further, ope"
+            },
+            {
+              "title": "Araby.AI's State of Ai 2023 Report",
+              "url": "https://www.linkedin.com/pulse/mapping-ai-landscape-arabyais-state-2023-report-araby-ai-8spzf",
+              "content": "# Mapping the AI Landscape: Araby.AI’s State of AI 2023 Report\n## IT and Telecommunications:\n- With a 29.5% adoption rate, this sector leads in AI integration, likely due to the direct alignment of AI with core industry functions.\n### Legal Sector:\n- Close behind at 29.2%, showcasing AI's role in data analysis, case management, and legal research. [...] \n## Recommended by LinkedIn\n> Interpretation of Statistics\n- Growth Potential in Lesser-Adopted Sectors: Sectors like hospitality, health, and retail, while currently at lower adoption rates, hold significant potential for AI to revolutionize customer experiences and operational processes.\n- Small and Medium Enterprises (SMEs): The growing ad"
+            },
+            {
+              "title": "Global Artificial Intelligence (AI) Industry Analysis Report 2023: A $62.35 Billion Market in 2020 Set to Grow by a Staggering CAGR of 40% to 2026 - ResearchAndMarkets.com",
+              "url": "https://www.businesswire.com/news/home/20230703982521/en/Global-Artificial-Intelligence-AI-Industry-Analysis-Report-2023-A-62.35-Billion-Market-in-2020-Set-to-Grow-by-a-Staggering-CAGR-of-40-to-2026---ResearchAndMarkets.com",
+              "content": "Multiple sectors have been rapidly adopting AI technologies to enhance their operations and decision-making processes. Industries such as healthcare, finance, military, and retail have all shown significant interest and investment in AI applications.\n\nWhile North America remains a prominent market for AI, with the United States being a key contributor to the industry, Europe and the Asia Pacific region have also witnessed substantial growth and adoption of AI technologies. [...] I.3 Increase in Consumer Demand\n\nI.4 Job Loss or New Job Opportunities?\n\nJ. Global Artificial Intelligence Industry: Regulatory Landscape\n\nK. Global Artificial Intelligence Market Analysis by Application\n\nK.1 Overvie"
+            },
+            {
+              "title": "https://elements.visualcapitalist.com/wp-content/uploads/2023/08/Ai_Industry_Report_2023.pdf",
+              "url": "https://elements.visualcapitalist.com/wp-content/uploads/2023/08/Ai_Industry_Report_2023.pdf",
+              "content": "has the ability to improve productivity, automate some white collar tasks and substantially improve areas like customer service, office tasks, marketing, sales and advertising.\nIts long-term impact on coding, gaming and the future of entertainment may be substantially more lucrative for a few winners forcing the likes of Disney, Netflix, Amazon, Apple and others to invest more in the future of video, movies and streaming on the cutting edge of Generative A.I."
+            },
+            {
+              "title": "AI Job Impact: World Economic Forum Report",
+              "url": "https://the1014.co.nz/wef-ai-global-employment",
+              "content": "Presented in January during discussions that brought together policymakers and corporate leaders, the analysis estimates that up to 1.1 billion jobs could be transformed by technology over the coming decade, and underscores that 86% of businesses could see AI affect operations by 2030. The document situates these shifts within broader economic trends and makes the case for coordinated investment in skills, governance and data quality to steer the future of work and protect the labor force. [...] \n\n# Key findings from the WEF report on AI and the job market\nThe WEF study synthesises survey data, corporate case studies and sectoral modelling to trace where AI delivers gains and where it displa"
+            },
+            {
+              "title": "World Economic Forum 2023: AI Takes Center Stage",
+              "url": "https://staging.madebytribe.com/forum/vezdb0/madebytribe-world-economic-forum-2023-ai-takes-center-stage-1764803041",
+              "content": "# World Economic Forum 2023: AI Takes Center Stage\n## The AI Imperative: Why AI Dominated WEF 2023 Discussions\n### Key Themes Explored at WEF 2023 Regarding AI\nThen there was the crucial topic of AI and societal impact, covering everything from healthcare breakthroughs to educational advancements. Imagine AI helping doctors diagnose diseases faster and more accurately, or personalizing learning experiences for students. The WEF explored these optimistic scenarios, but also delved into the ethical dilemmas surrounding data privacy, algorithmic bias, and the potential for AI to exacerbate existing inequalities. [...] And let’s not forget healthcare. The potential for AI in medicine is mind-blo"
+            },
+            {
+              "title": "Growth Summit 2023: What impact will AI have on growth? | World Economic Forum",
+              "url": "https://www.weforum.org/stories/2023/05/growth-summit-2023-the-impact-of-generative-ai-on-growth-according-to-experts",
+              "content": "# Growth Summit 2023: The impact of AI on growth, according to experts\nLearn more about our impact:\n* Innovative healthcare: Our Medicine from the Sky initiative is using drones to deliver medicine to remote areas in India, completing over 950 successful drone flights.\n* AI for agriculture: We are working with the Government of India to scale up agricultural technology in the country, helping more than 7,000 farmers monitor the health of their crops and soil using AI. [...] \nMany clerical or secretarial roles are seen as likely to decline quickly because of AI, but roles for AI and machine-learning specialists, data analysts and scientists, and digital transformation specialists are expected"
+            },
+            {
+              "title": "The Future of Jobs Report 2023 | World Economic Forum",
+              "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2023",
+              "content": "Big data analytics, climate change and environmental management technologies, and encryption and cybersecurity are expected to be the biggest drivers of job growth. Agriculture technologies, digital platforms and apps, e-commerce and digital trade, and AI are all expected to result in significant labour-market disruption, with substantial proportions of companies forecasting job displacement in their organizations, offset by job growth elsewhere to result in a net positive."
+            },
+            {
+              "title": "World Economic Forum Impact in 2023-2024 | World Economic Forum",
+              "url": "https://www.weforum.org/publications/annual-report-2023-2024/our-impact-2023-2024",
+              "content": "# Our Impact\n## Our Work on Artificial Intelligence Governance\nThe Forum’s work on artificial intelligence (AI) promotes responsible and ethical development. The AI Governance Alliance brings together leaders from various sectors, including business, government, academia and civil society, to create frameworks and guidelines for AI governance. [...] \n### AI Governance Alliance\nThe first workstream, Responsible Applications and Transformation, engages leaders from different industries and sectors, encouraging them to consider strategic implications and the novel opportunities and challenges that come with generative AI solutions. This work impacts how organizations responsibly integrate AI te"
+            },
+            {
+              "title": "The state of AI in 2023: Generative AI’s breakout year | McKinsey - International Artificial Intelligence Industry Alliance ( AIIA )",
+              "url": "https://www.aiia-ai.org/h-nd-32.html",
+              "content": "Survey respondents working in the technology and financial-services industries are the most likely to expect disruptive change from gen AI. Our previous research shows that, while all industries are indeed likely to see some degree of disruption, the level of impact is likely to vary. Industries relying most heavily on knowledge work are likely to see more disruption—and potentially reap more value. [...] While our estimates suggest that tech companies, unsurprisingly, are poised to see the highest impact from gen AI—adding value equivalent to as much as 9 percent of global industry revenue—knowledge-based industries such as banking (up to 5 percent), pharmaceuticals and medical products (al"
+            },
+            {
+              "title": "McKinsey 2023: Generative AI's Impact And Future",
+              "url": "https://dev.ticketing.ncarboretum.org/future-board/mckinsey-2023-generative-ais-impact-and-future-1764797874",
+              "content": "# McKinsey 2023 Generative AI Report: Unveiling the Future\n## Key Findings from the McKinsey Report\nIt’s a call for a balanced approach, one that embraces the potential of generative AI while also addressing its potential pitfalls.\n\n## Industry Impacts: Who’s Feeling the Change?\n\nSo, which industries are going to be most affected by generative AI? According to McKinsey, the impact will be felt across a wide range of sectors, but some stand to gain (or lose) more than others. Industries like retail, healthcare, and financial services are all ripe for disruption. [...] In retail, for example, generative AI can be used to personalize customer experiences, optimize supply chains, and even design"
+            },
+            {
+              "title": "2023: The year in charts | McKinsey",
+              "url": "https://www.mckinsey.com/featured-insights/2023-year-in-review/2023-the-year-in-charts",
+              "content": "# AI takes center stage\nThe top 3 most impacted with gen AI are office support, 87%; production work, 82%; and food services, 78%. The bottom 3 least impacted without gen AI are health aides, technicians, and wellness, 34%; health professionals, 29%; and property maintenance, 29%. The bottom 3 least impacted with gen AI are health aides, technicians, and wellness, 43%; health professionals, 43%; and property maintenance, 38%. An increase in risk of automation for all with gen AI is shown. [...] While STEM, healthcare, builders, and professional fields continue to add jobs, generative AI could change work activities significantly for many occupations.\n\nImage description:\n\nA scatterplot shows "
+            },
+            {
+              "title": "McKinsey's 2023 Report: Generative AI & The Future Of Work | Tecnologia News Report",
+              "url": "https://sadasd22edasasss-08.desco-pontos-naoresponder.tecnologia.ws/tecnologia-news/mckinseys-2023-report-generative-ai-and-the-future-of-work-1764801099",
+              "content": "# McKinsey's 2023 Report: Generative AI & The Future Of Work\n## McKinsey’s 2023 Report: Generative AI & The Future of Work\n#### Table of Contents\n* McKinsey’s 2023 Report: Generative AI & The Future of Work\n* Understanding Generative AI’s Impact on the American Workforce\n* Productivity Gains and Economic Opportunities\n* Job Displacement vs. Job Transformation\n* Key Sectors and Occupations Affected by Generative AI [...] \n## Understanding Generative AI’s Impact on the American Workforce\nThat’s a mind-boggling number, guys! The report also emphasizes that the impact will vary greatly by industry and occupation. Knowledge workers, especially those involved in writing, coding, and creative tasks"
+            },
+            {
+              "title": "2023 year in review images | McKinsey",
+              "url": "https://www.mckinsey.com/featured-insights/2023-year-in-review/2023-the-year-in-images",
+              "content": "# 2023: The year in images\nSince the launch of ChatGPT last year, generative AI has quickly captured the world’s attention. Its potential business value could yield trillions of dollars across sectors, including banking, pharmaceuticals, and retail. While the rewards are plentiful, so are the risks. Without cautious adoption of the new technology, the results could be unmeasured and unpredictable, much like this disproportionate face with outsize features. [...] The economic potential of generative AI: The next productivity frontier\n\nGen AI is poised to redefine productivity—for example, making it easier to personalize sales, marketing, and customer interactions across a range of industries."
+            }
+          ],
+          "tool_calls": 3,
+          "search_errors": []
+        },
+        "depends_on": {},
+        "score": null,
+        "approved": false,
+        "feedback": "",
+        "blocking_issues": []
+      }
+    ],
+    "analysis": [],
+    "writing": []
+  }
+}
