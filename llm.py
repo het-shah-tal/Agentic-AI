@@ -4,12 +4,20 @@ import os
 from pathlib import Path
 
 from dotenv import load_dotenv
+from langchain_core.embeddings import DeterministicFakeEmbedding, Embeddings
 from langchain_core.language_models.chat_models import BaseChatModel
-from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_ollama import ChatOllama
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
+from langchain_ollama import ChatOllama, OllamaEmbeddings
+from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 
 load_dotenv(Path(__file__).resolve().parent / ".env")
+
+
+def _ollama_base_url() -> str:
+    base_url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").strip().rstrip("/")
+    for suffix in ("/api", "/v1"):
+        base_url = base_url.removesuffix(suffix)
+    return base_url
 
 
 def get_llm(
@@ -30,9 +38,7 @@ def get_llm(
             timeout=timeout,
         )
     if selected == "ollama":
-        base_url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").strip().rstrip("/")
-        for suffix in ("/api", "/v1"):
-            base_url = base_url.removesuffix(suffix)
+        base_url = _ollama_base_url()
         api_key = os.getenv("OLLAMA_API_KEY", "").strip()
         client_kwargs = {
             "timeout": timeout,
@@ -69,3 +75,39 @@ def get_llm(
             timeout=timeout,
         )
     raise ValueError(f"Unsupported LLM provider: {selected}")
+
+
+def get_embeddings(
+    provider: str | None = None,
+    model: str | None = None,
+) -> Embeddings:
+    """Return configured embeddings for the selected provider, or DeterministicFakeEmbedding."""
+    selected = (
+        provider or os.getenv("EMBEDDING_PROVIDER") or os.getenv("LLM_PROVIDER", "gemini")
+    ).strip().lower()
+
+    if selected == "fake":
+        return DeterministicFakeEmbedding(size=384)
+    if selected == "gemini" and (os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")):
+        return GoogleGenerativeAIEmbeddings(
+            model=model or os.getenv("GEMINI_EMBEDDING_MODEL", "models/gemini-embedding-001"),
+            google_api_key=os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY"),
+        )
+    if selected in {"openai", "chatgpt"} and os.getenv("OPENAI_API_KEY"):
+        return OpenAIEmbeddings(
+            model=model or os.getenv("OPENAI_EMBEDDING_MODEL", "text-embedding-3-small"),
+            api_key=os.getenv("OPENAI_API_KEY"),
+            base_url=os.getenv("OPENAI_BASE_URL") or None,
+        )
+    if selected == "openrouter" and os.getenv("OPENROUTER_API_KEY"):
+        return OpenAIEmbeddings(
+            model=model or os.getenv("OPENROUTER_EMBEDDING_MODEL", "openai/text-embedding-3-small"),
+            api_key=os.getenv("OPENROUTER_API_KEY"),
+            base_url=os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
+        )
+    if selected == "ollama":
+        return OllamaEmbeddings(
+            model=model or os.getenv("OLLAMA_EMBEDDING_MODEL", "nomic-embed-text"),
+            base_url=_ollama_base_url(),
+        )
+    return DeterministicFakeEmbedding(size=384)
