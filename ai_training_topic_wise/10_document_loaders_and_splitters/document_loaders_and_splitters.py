@@ -12,9 +12,10 @@ from pathlib import Path
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_core.documents import Document
 from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
+from langchain_pymupdf4llm import PyMuPDF4LLMLoader
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "sample_files"
-PDF_PATH = DATA_DIR / "work_from_home_policy.pdf"
+PDF_PATH = DATA_DIR / "work_from_home_policy_clean.pdf"
 MD_PATH = DATA_DIR / "sample.md"
 
 RAG_NOTE = """RAG Config Pick (5-line note):
@@ -27,16 +28,9 @@ RAG_NOTE = """RAG Config Pick (5-line note):
 
 def load_documents() -> tuple[list[Document], Document]:
     """Load the sample PDF (page by page) and Markdown file."""
-
-    """
-    As langchain_community has been depricated, alternate method:
-    from langchain_pymupdf4llm import PyMuPDF4LLMLoader
     
     loader = PyMuPDF4LLMLoader(str(PDF_PATH))
-    documents = loader.load()
-    """
-    pdf_docs = PyPDFLoader(str(PDF_PATH)).load()
-
+    pdf_docs = loader.load()
     """
     Another method: 
     from langchain_community.document_loaders import UnstructuredMarkdownLoader
@@ -75,6 +69,14 @@ def split_markdown_header_config(pdf_docs: list[Document], md_doc: Document) -> 
         pdf_docs
     )
     return md_chunks + pdf_chunks
+
+
+def get_chunks_with_metadata(chunks: list[Document]) -> list[dict]:
+    """Return each chunk's page_content together with its metadata."""
+    return [
+        {"page_content": chunk.page_content, "metadata": dict(chunk.metadata)}
+        for chunk in chunks[:5]
+    ]
 
 
 def summarize(name: str, chunks: list[Document]) -> None:
