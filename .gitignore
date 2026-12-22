@@ -6,4 +6,5 @@ __pycache__/
 venv/
 .venv/
 assignment_1/outputs/
+assignment_2/outputs/
 database/
