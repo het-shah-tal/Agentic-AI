@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "topic": "Will gold price increase?",
+  "winner": "Con",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "supervisor_provider": "openai",
+  "supervisor_model": "gpt-6-luna",
+  "embedding_provider": "openai",
+  "memory_enabled": true,
+  "memory_decision": {
+    "use_memory": false,
+    "search_query": "",
+    "reason": "The gold-price outlook is a financial-market topic, clearly unrelated to the two stored debates about AI in hiring."
+  },
+  "retrieved_memory": [],
+  "saved_memory": {
+    "debate_id": "debate_20261221_131103_daffe0",
+    "topic": "Will gold price increase?",
+    "winner": "Con",
+    "outcome_summary": "Con won by rebutting Pro’s low-real-yield and sovereign-demand claims with more specific arguments about rising yields, dollar strength, and capital shifting to higher-yielding assets. It also argued that expanding mining and recycling supply could cap prices.",
+    "pro_points": [
+      "Persistent inflation risk and low real yields could make gold attractive as a store of value.",
+      "Geopolitical instability may drive investors and reserve holders toward gold as a safe haven.",
+      "Central-bank gold purchases could tighten physical supply and support prices.",
+      "Declining ore grades, higher costs, and long mine-development timelines may constrain supply."
+    ],
+    "con_points": [
+      "Rising real yields make non-yielding gold less attractive than short-term government securities.",
+      "A stronger U.S. dollar and capital flows into cash and bonds can weigh on gold prices.",
+      "Mine expansions and increased recycling could expand supply and offset demand.",
+      "Gold’s elevated valuation and ETF outflows suggest correction risk rather than a sustained rally."
+    ],
+    "created_at": "2026-12-21T13:11:03.911987+00:00"
+  },
+  "novelty_report": {
+    "has_prior_context": false,
+    "compared_topics": [],
+    "avg_max_pro_similarity": null,
+    "avg_max_con_similarity": null,
+    "pro_matches": [],
+    "con_matches": []
+  },
+  "meta_reference_hits": [],
+  "word_counts": [
+    {
+      "round": "opening",
+      "speaker": "pro",
+      "word_count": 234,
+      "target_words": 200
+    },
+    {
+      "round": "opening",
+      "speaker": "con",
+      "word_count": 241,
+      "target_words": 200
+    },
+    {
+      "round": "rebuttal",
+      "speaker": "pro",
+      "word_count": 108,
+      "target_words": 100
+    },
+    {
+      "round": "rebuttal",
+      "speaker": "con",
+      "word_count": 119,
+      "target_words": 100
+    },
+    {
+      "round": "closing",
+      "speaker": "pro",
+      "word_count": 73,
+      "target_words": 75
+    },
+    {
+      "round": "closing",
+      "speaker": "con",
+      "word_count": 87,
+      "target_words": 75
+    }
+  ],
+  "usage": {
+    "llm_calls": 9,
+    "input_tokens": 2319,
+    "output_tokens": 267,
+    "total_tokens": 2586
+  },
+  "notes": []
+}
