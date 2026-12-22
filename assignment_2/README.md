@@ -51,9 +51,3 @@ flowchart TD
 | `agents.py` | Multi-provider streaming LLMs, 429 retry backoff, memory decision/extraction |
 | `workflow.py` | LangGraph supervisor loop, `InMemorySaver`, `get_stream_writer()`, v2 streaming |
 | `main.py` | Minimal CLI chatbot saving `debate.md` and `report.json` under `outputs/` |
-
-## Self-Check
-
-- **How does the Moderator decide whose turn it is?** Every turn returns to `moderator`. Before Turn 1 it checks whether to route to `retrieve_memory`; then it indexes `len(state["transcript"])` into `TURN_SCHEDULE` (or `"verdict"` after 6 turns) and routes via `add_conditional_edges`.
-- **How do you stop agents repeating past arguments?** `save_memory` persists key Pro/Con points and the outcome in ChromaDB. Related future debates retrieve them into Pro/Con system prompts as hidden context forbidding both repetition and explicit meta-references.
-- **Which stream mode gives tokens vs. node updates?** `stream_mode=["updates", "messages", "custom"], version="v2"`: `messages` streams tokens (filtered to `pro`, `con`, `verdict`), `updates` emits `{node: state_delta}` after each node, and `custom` pushes status lines via `get_stream_writer()`.
