@@ -1,0 +1,5 @@
+{
+  "INC-101": {"title": "VPN login error 403", "status": "In Progress", "owner": "NetOps"},
+  "INC-102": {"title": "Laptop battery replacement", "status": "Resolved", "owner": "IT Support"},
+  "INC-103": {"title": "Database read-replica lag", "status": "Open", "owner": "DBA Team"}
+}
